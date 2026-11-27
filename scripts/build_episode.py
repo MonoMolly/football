@@ -29,6 +29,24 @@ KEEP_DAYS = CONFIG.get("keep_days", 30)
 PAUSE_RE = re.compile(r"\[пауза\s*(\d+(?:[.,]\d+)?)?\]", re.IGNORECASE)
 
 
+STRESS = "\u0301"
+
+
+def apply_pronunciation(text: str) -> str:
+    """Ставит ударения в иностранных названиях по словарю pronunciation.json.
+
+    Ключ — основа слова без ударения («Бенфик» подходит к «Бенфика», «Бенфике»),
+    значение — та же основа со знаком ударения (U+0301) после ударной гласной.
+    """
+    path = ROOT / "pronunciation.json"
+    if not path.exists():
+        return text
+    rules = json.loads(path.read_text(encoding="utf-8"))
+    for plain in sorted(rules, key=len, reverse=True):
+        text = re.sub(rf"(?<![\w\u0301]){re.escape(plain)}(?!\u0301)", rules[plain], text)
+    return text
+
+
 def parse_script(path: Path):
     text = path.read_text(encoding="utf-8")
     meta = {}
@@ -44,6 +62,7 @@ def parse_script(path: Path):
     text = re.sub(r"<!--.*?-->", "", text, flags=re.S)
     # Обращение к слушателю хранится в секрете CHILD_NAME, в публичных текстах только {ИМЯ}.
     text = text.replace("{ИМЯ}", os.environ.get("CHILD_NAME") or "дружище")
+    text = apply_pronunciation(text)
     return meta, text.strip()
 
 

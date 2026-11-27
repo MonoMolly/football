@@ -39,6 +39,7 @@ _loaded = {}
 def _piper(text: str, out_wav: Path, voice: dict):
     from piper import PiperVoice  # noqa: PLC0415
 
+    text = text.replace("\u0301", "")  # офлайн-голос знаки ударения не понимает
     model = _piper_model(voice["name"], voice.get("quality", "medium"))
     if model not in _loaded:
         _loaded[model] = PiperVoice.load(str(model))
