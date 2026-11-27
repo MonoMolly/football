@@ -78,7 +78,7 @@ def to_wav(src: Path, out: Path):
     ff("-i", str(src), "-ar", "24000", "-ac", "1", "-c:a", "pcm_s16le", str(out))
 
 
-def build_audio(segments, out_mp3: Path):
+def build_audio(segments, out_mp3: Path, voice: dict):
     with tempfile.TemporaryDirectory() as tmp:
         tmp = Path(tmp)
         parts = []
@@ -91,7 +91,7 @@ def build_audio(segments, out_mp3: Path):
                 silence(val, p)
             else:
                 p = tmp / f"{i:03d}.wav"
-                speak(val, p, CONFIG["voice"])
+                speak(val, p, voice)
             parts.append(p)
         if jingle.exists():
             parts.append(jingle)
@@ -170,7 +170,13 @@ def main():
     segments = split_segments(text)
     out = DOCS / "episodes" / f"{day}.mp3"
     print(f"Озвучиваю {path.name}: {sum(1 for k, _ in segments if k == 'say')} кусков")
-    build_audio(segments, out)
+    try:
+        build_audio(segments, out, CONFIG["voice"])
+    except Exception as e:  # noqa: BLE001
+        # Основной голос (Edge) неофициальный и иногда не отвечает: тогда весь выпуск
+        # переозвучиваем запасным офлайн-голосом, чтобы он точно вышел к утру.
+        print(f"Основной голос не сработал ({type(e).__name__}: {e}), беру запасной")
+        build_audio(segments, out, CONFIG["fallback_voice"])
 
     index_path = DOCS / "episodes.json"
     episodes = json.loads(index_path.read_text(encoding="utf-8")) if index_path.exists() else []
