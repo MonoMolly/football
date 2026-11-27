@@ -7,6 +7,7 @@
 """
 import asyncio
 import subprocess
+import time
 import urllib.request
 import wave
 from pathlib import Path
@@ -73,10 +74,12 @@ def _edge(text: str, out_wav: Path, voice: dict):
 def speak(text: str, out_wav: Path, voice: dict):
     engine = voice.get("engine", "piper")
     last = None
-    for attempt in range(3):
+    tries = 6 if engine == "edge" else 3
+    for attempt in range(tries):
         try:
             return (_piper if engine == "piper" else _edge)(text, out_wav, voice)
         except Exception as e:  # noqa: BLE001
             last = e
             print(f"  повтор озвучки ({type(e).__name__}: {e})")
+            time.sleep(2 * (attempt + 1))
     raise last
