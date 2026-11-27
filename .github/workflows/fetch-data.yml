@@ -1,0 +1,28 @@
+# 1) Ночью забирает футбольные данные и кладёт в data/ДАТА.json.
+name: Сбор данных
+on:
+  schedule:
+    - cron: "40 3 * * *"   # 03:40 UTC = 03:40 зимой / 04:40 летом по местному времени
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: { group: repo-write, cancel-in-progress: false }
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -r requirements.txt
+      - run: python scripts/fetch_data.py
+        env:
+          FOOTBALL_DATA_KEY: ${{ secrets.FOOTBALL_DATA_KEY }}
+          API_FOOTBALL_KEY: ${{ secrets.API_FOOTBALL_KEY }}
+      - name: Сохранить
+        run: |
+          git config user.name "podcast-bot"
+          git config user.email "podcast-bot@users.noreply.github.com"
+          git add data
+          git commit -m "Данные за $(TZ=Europe/London date +%F)" || exit 0
+          git pull --rebase && git push

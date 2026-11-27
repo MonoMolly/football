@@ -1,0 +1,1811 @@
+{
+  "episode_date": "2026-11-27",
+  "results_date": "2026-11-26",
+  "generated_at": "2026-11-27T23:18:55+00:00",
+  "favorites": [
+    "Sporting CP",
+    "FC Porto"
+  ],
+  "results": {
+    "espn": [
+      {
+        "competition": "Лига Европы",
+        "local_time": "2026-11-26T17:45Z",
+        "status": "Full Time",
+        "completed": true,
+        "home": "Besiktas",
+        "away": "Hapoel Be'er",
+        "score": {
+          "home": "2",
+          "away": "1"
+        },
+        "venue": "Batumi Stadium (Adjarabet Arena)",
+        "events": [
+          {
+            "minute": "75'",
+            "team": "Besiktas",
+            "player": "Junior Olaitan",
+            "type": "Goal",
+            "detail": "Goal"
+          },
+          {
+            "minute": "90'",
+            "team": "Besiktas",
+            "player": "Orkun Kökçü",
+            "type": "Goal",
+            "detail": "Goal"
+          },
+          {
+            "minute": "90'+3'",
+            "team": "Hapoel Be'er",
+            "player": "Javon East",
+            "type": "Goal",
+            "detail": "Goal"
+          }
+        ]
+      },
+      {
+        "competition": "Лига Европы",
+        "local_time": "2026-11-26T17:45Z",
+        "status": "Full Time",
+        "completed": true,
+        "home": "Celta Vigo",
+        "away": "AFC Bournemouth",
+        "score": {
+          "home": "1",
+          "away": "2"
+        },
+        "venue": "Balaidos",
+        "events": [
+          {
+            "minute": "19'",
+            "team": "Celta Vigo",
+            "player": "Iago Aspas",
+            "type": "Goal",
+            "detail": "Goal"
+          },
+          {
+            "minute": "23'",
+            "team": "AFC Bournemouth",
+            "player": "Bafodé Diakité",
+            "type": "Card",
+            "detail": "Red Card"
+          },
+          {
+            "minute": "47'",
+            "team": "AFC Bournemouth",
+            "player": "Álvaro Rodríguez",
+            "type": "Goal",
+            "detail": "Goal - Header"
+          },
+          {
+            "minute": "78'",
+            "team": "AFC Bournemouth",
+            "player": "Rayan",
+            "type": "Goal",
+            "detail": "Goal"
+          }
+        ]
+      },
+      {
+        "competition": "Лига Европы",
+        "local_time": "2026-11-26T17:45Z",
+        "status": "Full Time",
+        "completed": true,
+        "home": "Dinamo Zagreb",
+        "away": "Bayer Leverkusen",
+        "score": {
+          "home": "0",
+          "away": "2"
+        },
+        "venue": "Maksimir Stadium",
+        "events": [
+          {
+            "minute": "10'",
+            "team": "Bayer Leverkusen",
+            "player": "Malik Tillman",
+            "type": "Goal",
+            "detail": "Goal"
+          },
+          {
+            "minute": "45'",
+            "team": "Bayer Leverkusen",
+            "player": "Jarell Quansah",
+            "type": "Goal",
+            "detail": "Goal"
+          }
+        ]
+      },
+      {
+        "competition": "Лига Европы",
+        "local_time": "2026-11-26T17:45Z",
+        "status": "Full Time",
+        "completed": true,
+        "home": "Marseille",
+        "away": "Levski Sofia",
+        "score": {
+          "home": "1",
+          "away": "0"
+        },
+        "venue": "Stade Vélodrome",
+        "events": [
+          {
+            "minute": "28'",
+            "team": "Marseille",
+            "player": "Amine Gouiri",
+            "type": "Goal",
+            "detail": "Penalty - Scored (пенальти)"
+          }
+        ]
+      },
+      {
+        "competition": "Лига Европы",
+        "local_time": "2026-11-26T17:45Z",
+        "status": "Full Time",
+        "completed": true,
+        "home": "Olympiacos",
+        "away": "AC Milan",
+        "score": {
+          "home": "2",
+          "away": "4"
+        },
+        "venue": "Georgios Karaiskakis Stadium",
+        "events": [
+          {
+            "minute": "31'",
+            "team": "Olympiacos",
+            "player": "Mike Maignan",
+            "type": "Goal",
+            "detail": "Own Goal (автогол)"
+          },
+          {
+            "minute": "49'",
+            "team": "Olympiacos",
+            "player": "Jota Silva",
+            "type": "Goal",
+            "detail": "Goal"
+          },
+          {
+            "minute": "56'",
+            "team": "AC Milan",
+            "player": "Omari Hutchinson",
+            "type": "Goal",
+            "detail": "Goal"
+          },
+          {
+            "minute": "63'",
+            "team": "AC Milan",
+            "player": "Alphadjo Cissè",
+            "type": "Goal",
+            "detail": "Goal - Header"
+          },
+          {
+            "minute": "71'",
+            "team": "AC Milan",
+            "player": "Christian Pulisic",
+            "type": "Goal",
+            "detail": "Goal"
+          },
+          {
+            "minute": "90'+5'",
+            "team": "AC Milan",
+            "player": "Diego Moreira",
+            "type": "Goal",
+            "detail": "Goal"
+          }
+        ]
+      },
+      {
+        "competition": "Лига Европы",
+        "local_time": "2026-11-26T17:45Z",
+        "status": "Full Time",
+        "completed": true,
+        "home": "RB Salzburg",
+        "away": "Ararat-Armenia",
+        "score": {
+          "home": "2",
+          "away": "0"
+        },
+        "venue": "Red Bull Arena Salzburg",
+        "events": [
+          {
+            "minute": "47'",
+            "team": "RB Salzburg",
+            "player": "Bartosz Mazurek",
+            "type": "Goal",
+            "detail": "Goal"
+          },
+          {
+            "minute": "51'",
+            "team": "RB Salzburg",
+            "player": "Bartosz Mazurek",
+            "type": "Goal",
+            "detail": "Goal"
+          }
+        ]
+      },
+      {
+        "competition": "Лига Европы",
+        "local_time": "2026-11-26T17:45Z",
+        "status": "Full Time",
+        "completed": true,
+        "home": "Union St.-Gilloise",
+        "away": "Lech Poznan",
+        "score": {
+          "home": "2",
+          "away": "2"
+        },
+        "venue": "King Power at Den Dreef Stadion",
+        "events": [
+          {
+            "minute": "15'",
+            "team": "Lech Poznan",
+            "player": "Yannick Agnero",
+            "type": "Goal",
+            "detail": "Goal"
+          },
+          {
+            "minute": "18'",
+            "team": "Lech Poznan",
+            "player": "Luis Palma",
+            "type": "Goal",
+            "detail": "Goal"
+          },
+          {
+            "minute": "54'",
+            "team": "Union St.-Gilloise",
+            "player": "Raul Florucz",
+            "type": "Goal",
+            "detail": "Goal"
+          },
+          {
+            "minute": "66'",
+            "team": "Union St.-Gilloise",
+            "player": "Kevin Rodríguez",
+            "type": "Goal",
+            "detail": "Goal"
+          }
+        ]
+      },
+      {
+        "competition": "Лига Европы",
+        "local_time": "2026-11-26T17:45Z",
+        "status": "Full Time",
+        "completed": true,
+        "home": "Viktoria Plzen",
+        "away": "Benfica",
+        "score": {
+          "home": "4",
+          "away": "0"
+        },
+        "venue": "Doosan Arena",
+        "events": [
+          {
+            "minute": "30'",
+            "team": "Viktoria Plzen",
+            "player": "Patrik Hrosovský",
+            "type": "Goal",
+            "detail": "Goal"
+          },
+          {
+            "minute": "43'",
+            "team": "Viktoria Plzen",
+            "player": "Prince Adu",
+            "type": "Goal",
+            "detail": "Goal"
+          },
+          {
+            "minute": "44'",
+            "team": "Viktoria Plzen",
+            "player": "Christophe Kabongo",
+            "type": "Goal",
+            "detail": "Goal"
+          },
+          {
+            "minute": "46'",
+            "team": "Viktoria Plzen",
+            "player": "Christophe Kabongo",
+            "type": "Goal",
+            "detail": "Goal"
+          }
+        ]
+      },
+      {
+        "competition": "Лига Европы",
+        "local_time": "2026-11-26T20:00Z",
+        "status": "Full Time",
+        "completed": true,
+        "home": "Crystal Palace",
+        "away": "Real Sociedad",
+        "score": {
+          "home": "2",
+          "away": "1"
+        },
+        "venue": "Selhurst Park",
+        "events": [
+          {
+            "minute": "66'",
+            "team": "Real Sociedad",
+            "player": "Mamadou Sarr",
+            "type": "Goal",
+            "detail": "Goal"
+          },
+          {
+            "minute": "71'",
+            "team": "Real Sociedad",
+            "player": "Jon Martín",
+            "type": "Card",
+            "detail": "Red Card"
+          },
+          {
+            "minute": "73'",
+            "team": "Crystal Palace",
+            "player": "Jean-Philippe Mateta",
+            "type": "Goal",
+            "detail": "Penalty - Scored (пенальти)"
+          },
+          {
+            "minute": "81'",
+            "team": "Crystal Palace",
+            "player": "Dwight McNeil",
+            "type": "Goal",
+            "detail": "Goal"
+          }
+        ]
+      },
+      {
+        "competition": "Лига Европы",
+        "local_time": "2026-11-26T20:00Z",
+        "status": "Full Time",
+        "completed": true,
+        "home": "Ferencvaros",
+        "away": "NK Celje",
+        "score": {
+          "home": "0",
+          "away": "0"
+        },
+        "venue": "Groupama Arena",
+        "events": []
+      },
+      {
+        "competition": "Лига Европы",
+        "local_time": "2026-11-26T20:00Z",
+        "status": "Full Time",
+        "completed": true,
+        "home": "Juventus",
+        "away": "Omonia Nicosia",
+        "score": {
+          "home": "4",
+          "away": "1"
+        },
+        "venue": "Allianz Stadium",
+        "events": [
+          {
+            "minute": "15'",
+            "team": "Omonia Nicosia",
+            "player": "Lubomir Satka",
+            "type": "Goal",
+            "detail": "Goal - Header"
+          },
+          {
+            "minute": "37'",
+            "team": "Juventus",
+            "player": "Andrea Cambiaso",
+            "type": "Goal",
+            "detail": "Goal"
+          },
+          {
+            "minute": "43'",
+            "team": "Juventus",
+            "player": "Jeff Ekhator",
+            "type": "Goal",
+            "detail": "Goal"
+          },
+          {
+            "minute": "68'",
+            "team": "Juventus",
+            "player": "Francisco Conceição",
+            "type": "Goal",
+            "detail": "Goal"
+          },
+          {
+            "minute": "73'",
+            "team": "Juventus",
+            "player": "Jérémie Boga",
+            "type": "Goal",
+            "detail": "Goal"
+          }
+        ]
+      },
+      {
+        "competition": "Лига Европы",
+        "local_time": "2026-11-26T20:00Z",
+        "status": "Full Time",
+        "completed": true,
+        "home": "Lyon",
+        "away": "Lillestrom",
+        "score": {
+          "home": "0",
+          "away": "0"
+        },
+        "venue": "Groupama Stadium",
+        "events": []
+      },
+      {
+        "competition": "Лига Европы",
+        "local_time": "2026-11-26T20:00Z",
+        "status": "Full Time",
+        "completed": true,
+        "home": "NEC Nijmegen",
+        "away": "Stade Rennais",
+        "score": {
+          "home": "3",
+          "away": "1"
+        },
+        "venue": "Goffertstadion",
+        "events": [
+          {
+            "minute": "29'",
+            "team": "NEC Nijmegen",
+            "player": "Bryan Linssen",
+            "type": "Goal",
+            "detail": "Goal"
+          },
+          {
+            "minute": "36'",
+            "team": "Stade Rennais",
+            "player": "Adrien Thomasson",
+            "type": "Goal",
+            "detail": "Goal"
+          },
+          {
+            "minute": "81'",
+            "team": "NEC Nijmegen",
+            "player": "Tjaronn Chery",
+            "type": "Goal",
+            "detail": "Penalty - Scored (пенальти)"
+          },
+          {
+            "minute": "89'",
+            "team": "NEC Nijmegen",
+            "player": "Clement Bischoff",
+            "type": "Goal",
+            "detail": "Goal - Volley"
+          }
+        ]
+      },
+      {
+        "competition": "Лига Европы",
+        "local_time": "2026-11-26T20:00Z",
+        "status": "Full Time",
+        "completed": true,
+        "home": "OFI Crete",
+        "away": "Anderlecht",
+        "score": {
+          "home": "1",
+          "away": "3"
+        },
+        "venue": "Pankritio Stadium",
+        "events": [
+          {
+            "minute": "20'",
+            "team": "Anderlecht",
+            "player": "Tawfik Bentayeb",
+            "type": "Goal",
+            "detail": "Goal"
+          },
+          {
+            "minute": "39'",
+            "team": "Anderlecht",
+            "player": "Thelo Aasgaard",
+            "type": "Goal",
+            "detail": "Goal"
+          },
+          {
+            "minute": "54'",
+            "team": "OFI Crete",
+            "player": "Taxiarchis Fountas",
+            "type": "Goal",
+            "detail": "Penalty - Scored (пенальти)"
+          },
+          {
+            "minute": "90'+5'",
+            "team": "Anderlecht",
+            "player": "Adriano Bertaccini",
+            "type": "Goal",
+            "detail": "Goal"
+          }
+        ]
+      },
+      {
+        "competition": "Лига Европы",
+        "local_time": "2026-11-26T20:00Z",
+        "status": "Full Time",
+        "completed": true,
+        "home": "Sparta Prague",
+        "away": "AZ Alkmaar",
+        "score": {
+          "home": "2",
+          "away": "4"
+        },
+        "venue": "Generali Arena",
+        "events": [
+          {
+            "minute": "4'",
+            "team": "Sparta Prague",
+            "player": "Jonatan Brunes",
+            "type": "Goal",
+            "detail": "Goal - Header"
+          },
+          {
+            "minute": "27'",
+            "team": "Sparta Prague",
+            "player": "Patrik Vydra",
+            "type": "Goal",
+            "detail": "Goal"
+          },
+          {
+            "minute": "52'",
+            "team": "AZ Alkmaar",
+            "player": "Peer Koopmeiners",
+            "type": "Goal",
+            "detail": "Goal"
+          },
+          {
+            "minute": "68'",
+            "team": "AZ Alkmaar",
+            "player": "Ro-Zangelo Daal",
+            "type": "Goal",
+            "detail": "Goal"
+          },
+          {
+            "minute": "73'",
+            "team": "AZ Alkmaar",
+            "player": "Ayoub Oufkir",
+            "type": "Goal",
+            "detail": "Goal"
+          },
+          {
+            "minute": "84'",
+            "team": "AZ Alkmaar",
+            "player": "Ayoub Oufkir",
+            "type": "Goal",
+            "detail": "Goal"
+          }
+        ]
+      },
+      {
+        "competition": "Лига Европы",
+        "local_time": "2026-11-26T20:00Z",
+        "status": "Full Time",
+        "completed": true,
+        "home": "Sunderland",
+        "away": "Jagiellonia Bialystok",
+        "score": {
+          "home": "1",
+          "away": "1"
+        },
+        "venue": "Stadium of Light",
+        "events": [
+          {
+            "minute": "47'",
+            "team": "Sunderland",
+            "player": "Tymur Tutierov",
+            "type": "Goal",
+            "detail": "Goal - Header"
+          },
+          {
+            "minute": "52'",
+            "team": "Jagiellonia Bialystok",
+            "player": "Kamil Jozwiak",
+            "type": "Goal",
+            "detail": "Goal"
+          }
+        ]
+      },
+      {
+        "competition": "Лига Европы",
+        "local_time": "2026-11-26T20:00Z",
+        "status": "Full Time",
+        "completed": true,
+        "home": "Torreense",
+        "away": "Celtic",
+        "score": {
+          "home": "1",
+          "away": "2"
+        },
+        "venue": "Estádio Dr. Magalhaes Pessoa",
+        "events": [
+          {
+            "minute": "9'",
+            "team": "Celtic",
+            "player": "Javier Vazquez",
+            "type": "Goal",
+            "detail": "Own Goal (автогол)"
+          },
+          {
+            "minute": "19'",
+            "team": "Torreense",
+            "player": "Dany Jean",
+            "type": "Goal",
+            "detail": "Goal"
+          },
+          {
+            "minute": "84'",
+            "team": "Celtic",
+            "player": "Camilo Durán",
+            "type": "Goal",
+            "detail": "Goal - Header"
+          }
+        ]
+      },
+      {
+        "competition": "Лига Европы",
+        "local_time": "2026-11-26T20:00Z",
+        "status": "Full Time",
+        "completed": true,
+        "home": "TSG Hoffenheim",
+        "away": "SK Sturm Graz",
+        "score": {
+          "home": "3",
+          "away": "1"
+        },
+        "venue": "PreZero Arena",
+        "events": [
+          {
+            "minute": "43'",
+            "team": "SK Sturm Graz",
+            "player": "Oumar Diakité",
+            "type": "Goal",
+            "detail": "Goal"
+          },
+          {
+            "minute": "72'",
+            "team": "TSG Hoffenheim",
+            "player": "Adam Hlozek",
+            "type": "Goal",
+            "detail": "Goal"
+          },
+          {
+            "minute": "80'",
+            "team": "TSG Hoffenheim",
+            "player": "Bambasé Conté",
+            "type": "Goal",
+            "detail": "Goal"
+          },
+          {
+            "minute": "90'",
+            "team": "TSG Hoffenheim",
+            "player": "Max Moerstedt",
+            "type": "Goal",
+            "detail": "Goal"
+          }
+        ]
+      },
+      {
+        "competition": "Лига конференций",
+        "local_time": "2026-11-26T15:30Z",
+        "status": "Full Time",
+        "completed": true,
+        "home": "Kairat Almaty",
+        "away": "Mjällby AIF",
+        "score": {
+          "home": "1",
+          "away": "0"
+        },
+        "venue": "Almaty Ortalyk Stadium",
+        "events": [
+          {
+            "minute": "14'",
+            "team": "Kairat Almaty",
+            "player": "Erkin Tapalov",
+            "type": "Goal",
+            "detail": "Goal"
+          }
+        ]
+      },
+      {
+        "competition": "Лига конференций",
+        "local_time": "2026-11-26T17:45Z",
+        "status": "Full Time",
+        "completed": true,
+        "home": "Ajax Amsterdam",
+        "away": "FC Thun",
+        "score": {
+          "home": "4",
+          "away": "0"
+        },
+        "venue": "Johan Cruijff Arena",
+        "events": [
+          {
+            "minute": "6'",
+            "team": "Ajax Amsterdam",
+            "player": "Rayane Bounida",
+            "type": "Goal",
+            "detail": "Goal"
+          },
+          {
+            "minute": "41'",
+            "team": "Ajax Amsterdam",
+            "player": "Marcos Leonardo",
+            "type": "Goal",
+            "detail": "Goal"
+          },
+          {
+            "minute": "70'",
+            "team": "Ajax Amsterdam",
+            "player": "Rayane Bounida",
+            "type": "Goal",
+            "detail": "Goal - Free-kick"
+          },
+          {
+            "minute": "89'",
+            "team": "Ajax Amsterdam",
+            "player": "Steven Berghuis",
+            "type": "Goal",
+            "detail": "Goal"
+          }
+        ]
+      },
+      {
+        "competition": "Лига конференций",
+        "local_time": "2026-11-26T17:45Z",
+        "status": "Full Time",
+        "completed": true,
+        "home": "Brighton & Hove Albion",
+        "away": "Universitatea Craiova",
+        "score": {
+          "home": "4",
+          "away": "0"
+        },
+        "venue": "American Express Stadium",
+        "events": [
+          {
+            "minute": "3'",
+            "team": "Brighton & Hove Albion",
+            "player": "Ibrahim Osman",
+            "type": "Goal",
+            "detail": "Goal"
+          },
+          {
+            "minute": "33'",
+            "team": "Brighton & Hove Albion",
+            "player": "Maxim De Cuyper",
+            "type": "Goal",
+            "detail": "Goal"
+          },
+          {
+            "minute": "39'",
+            "team": "Universitatea Craiova",
+            "player": "Vladimir Screciu",
+            "type": "Card",
+            "detail": "Red Card"
+          },
+          {
+            "minute": "61'",
+            "team": "Brighton & Hove Albion",
+            "player": "Charalambos Kostoulas",
+            "type": "Goal",
+            "detail": "Goal"
+          },
+          {
+            "minute": "63'",
+            "team": "Brighton & Hove Albion",
+            "player": "Ibrahim Osman",
+            "type": "Goal",
+            "detail": "Goal"
+          }
+        ]
+      },
+      {
+        "competition": "Лига конференций",
+        "local_time": "2026-11-26T17:45Z",
+        "status": "Full Time",
+        "completed": true,
+        "home": "Egnatia",
+        "away": "Lincoln Red Imps",
+        "score": {
+          "home": "2",
+          "away": "1"
+        },
+        "venue": "Air Albania Stadium",
+        "events": [
+          {
+            "minute": "47'",
+            "team": "Egnatia",
+            "player": "Alessandro Albanese",
+            "type": "Goal",
+            "detail": "Goal"
+          },
+          {
+            "minute": "79'",
+            "team": "Lincoln Red Imps",
+            "player": "Yussef Flalhi Idrissi",
+            "type": "Goal",
+            "detail": "Goal"
+          },
+          {
+            "minute": "81'",
+            "team": "Egnatia",
+            "player": "Fernando Medeiros",
+            "type": "Goal",
+            "detail": "Goal"
+          }
+        ]
+      },
+      {
+        "competition": "Лига конференций",
+        "local_time": "2026-11-26T17:45Z",
+        "status": "Full Time",
+        "completed": true,
+        "home": "Heart of Midlothian",
+        "away": "AS Monaco",
+        "score": {
+          "home": "2",
+          "away": "3"
+        },
+        "venue": "Tynecastle Park",
+        "events": [
+          {
+            "minute": "15'",
+            "team": "Heart of Midlothian",
+            "player": "Jordi Altena",
+            "type": "Goal",
+            "detail": "Goal"
+          },
+          {
+            "minute": "25'",
+            "team": "AS Monaco",
+            "player": "Folarin Balogun",
+            "type": "Goal",
+            "detail": "Penalty - Scored (пенальти)"
+          },
+          {
+            "minute": "41'",
+            "team": "AS Monaco",
+            "player": "Edan Diop",
+            "type": "Goal",
+            "detail": "Goal"
+          },
+          {
+            "minute": "44'",
+            "team": "Heart of Midlothian",
+            "player": "Sabah Kerjota",
+            "type": "Goal",
+            "detail": "Goal"
+          },
+          {
+            "minute": "90'+4'",
+            "team": "AS Monaco",
+            "player": "Folarin Balogun",
+            "type": "Goal",
+            "detail": "Goal"
+          }
+        ]
+      },
+      {
+        "competition": "Лига конференций",
+        "local_time": "2026-11-26T17:45Z",
+        "status": "Full Time",
+        "completed": true,
+        "home": "Iberia 1999",
+        "away": "Getafe",
+        "score": {
+          "home": "1",
+          "away": "0"
+        },
+        "venue": "Mikheil Meskhi Stadioni",
+        "events": [
+          {
+            "minute": "25'",
+            "team": "Iberia 1999",
+            "player": "Giorgi Kobuladze",
+            "type": "Goal",
+            "detail": "Goal"
+          },
+          {
+            "minute": "59'",
+            "team": "Getafe",
+            "player": "Orel Mangala",
+            "type": "Card",
+            "detail": "Red Card"
+          }
+        ]
+      },
+      {
+        "competition": "Лига конференций",
+        "local_time": "2026-11-26T17:45Z",
+        "status": "Full Time",
+        "completed": true,
+        "home": "Jablonec",
+        "away": "FC Lugano",
+        "score": {
+          "home": "2",
+          "away": "0"
+        },
+        "venue": "Stadion Strelnice",
+        "events": [
+          {
+            "minute": "70'",
+            "team": "Jablonec",
+            "player": "Martin Cedidla",
+            "type": "Goal",
+            "detail": "Goal"
+          },
+          {
+            "minute": "85'",
+            "team": "Jablonec",
+            "player": "Lamin Jawo",
+            "type": "Goal",
+            "detail": "Goal"
+          }
+        ]
+      },
+      {
+        "competition": "Лига конференций",
+        "local_time": "2026-11-26T17:45Z",
+        "status": "Full Time",
+        "completed": true,
+        "home": "Kauno Zalgiris",
+        "away": "Riga FC",
+        "score": {
+          "home": "2",
+          "away": "0"
+        },
+        "venue": "S. Darius and S. Gireno Stadium",
+        "events": [
+          {
+            "minute": "40'",
+            "team": "Riga FC",
+            "player": "Iago Siqueira",
+            "type": "Card",
+            "detail": "Red Card"
+          },
+          {
+            "minute": "45'+4'",
+            "team": "Riga FC",
+            "player": "Kenan Piric",
+            "type": "Card",
+            "detail": "Red Card"
+          },
+          {
+            "minute": "56'",
+            "team": "Kauno Zalgiris",
+            "player": "Anthony Kalik",
+            "type": "Goal",
+            "detail": "Goal"
+          },
+          {
+            "minute": "61'",
+            "team": "Kauno Zalgiris",
+            "player": "Gabriel Debeljuh",
+            "type": "Goal",
+            "detail": "Penalty - Scored (пенальти)"
+          }
+        ]
+      },
+      {
+        "competition": "Лига конференций",
+        "local_time": "2026-11-26T17:45Z",
+        "status": "Full Time",
+        "completed": true,
+        "home": "Pafos",
+        "away": "FC Midtjylland",
+        "score": {
+          "home": "0",
+          "away": "2"
+        },
+        "venue": "Alphamega Stadium",
+        "events": [
+          {
+            "minute": "43'",
+            "team": "FC Midtjylland",
+            "player": "Mileta Rajovic",
+            "type": "Goal",
+            "detail": "Goal"
+          },
+          {
+            "minute": "82'",
+            "team": "FC Midtjylland",
+            "player": "Mikel Gogorza",
+            "type": "Goal",
+            "detail": "Goal"
+          }
+        ]
+      },
+      {
+        "competition": "Лига конференций",
+        "local_time": "2026-11-26T17:45Z",
+        "status": "Full Time",
+        "completed": true,
+        "home": "SK Brann",
+        "away": "AGF",
+        "score": {
+          "home": "1",
+          "away": "4"
+        },
+        "venue": "Brann Stadium",
+        "events": [
+          {
+            "minute": "25'",
+            "team": "AGF",
+            "player": "Tobias Bech",
+            "type": "Goal",
+            "detail": "Goal"
+          },
+          {
+            "minute": "39'",
+            "team": "AGF",
+            "player": "Daniel Grétarsson",
+            "type": "Goal",
+            "detail": "Goal - Header"
+          },
+          {
+            "minute": "51'",
+            "team": "SK Brann",
+            "player": "Niklas Castro",
+            "type": "Goal",
+            "detail": "Penalty - Scored (пенальти)"
+          },
+          {
+            "minute": "56'",
+            "team": "AGF",
+            "player": "Stefen Tchamche",
+            "type": "Goal",
+            "detail": "Goal"
+          },
+          {
+            "minute": "60'",
+            "team": "AGF",
+            "player": "Magnus Knudsen",
+            "type": "Goal",
+            "detail": "Goal"
+          }
+        ]
+      },
+      {
+        "competition": "Лига конференций",
+        "local_time": "2026-11-26T20:00Z",
+        "status": "Full Time",
+        "completed": true,
+        "home": "Borac Banja Luka",
+        "away": "Atalanta",
+        "score": {
+          "home": "2",
+          "away": "3"
+        },
+        "venue": "Gradski Stadion Banja Luka",
+        "events": [
+          {
+            "minute": "22'",
+            "team": "Borac Banja Luka",
+            "player": "Luka Juricic",
+            "type": "Goal",
+            "detail": "Goal"
+          },
+          {
+            "minute": "29'",
+            "team": "Borac Banja Luka",
+            "player": "Matej Deket",
+            "type": "Goal",
+            "detail": "Goal"
+          },
+          {
+            "minute": "75'",
+            "team": "Borac Banja Luka",
+            "player": "Abel Pascual",
+            "type": "Card",
+            "detail": "Red Card"
+          },
+          {
+            "minute": "86'",
+            "team": "Atalanta",
+            "player": "Nikola Krstovic",
+            "type": "Goal",
+            "detail": "Goal - Header"
+          },
+          {
+            "minute": "88'",
+            "team": "Borac Banja Luka",
+            "player": "Sebastián Herrera",
+            "type": "Card",
+            "detail": "Red Card"
+          },
+          {
+            "minute": "90'",
+            "team": "Atalanta",
+            "player": "Sead Kolasinac",
+            "type": "Goal",
+            "detail": "Goal"
+          },
+          {
+            "minute": "90'+3'",
+            "team": "Atalanta",
+            "player": "Davide Zappacosta",
+            "type": "Goal",
+            "detail": "Goal"
+          }
+        ]
+      },
+      {
+        "competition": "Лига конференций",
+        "local_time": "2026-11-26T20:00Z",
+        "status": "Full Time",
+        "completed": true,
+        "home": "Braga",
+        "away": "KuPS Kuopio",
+        "score": {
+          "home": "4",
+          "away": "0"
+        },
+        "venue": "Estádio Municipal de Braga",
+        "events": [
+          {
+            "minute": "18'",
+            "team": "Braga",
+            "player": "Pau Víctor",
+            "type": "Goal",
+            "detail": "Goal"
+          },
+          {
+            "minute": "31'",
+            "team": "Braga",
+            "player": "Fran Navarro",
+            "type": "Goal",
+            "detail": "Goal"
+          },
+          {
+            "minute": "71'",
+            "team": "Braga",
+            "player": "Mario Dorgeles",
+            "type": "Goal",
+            "detail": "Goal"
+          },
+          {
+            "minute": "82'",
+            "team": "Braga",
+            "player": "Jovan Milosevic",
+            "type": "Goal",
+            "detail": "Goal"
+          }
+        ]
+      },
+      {
+        "competition": "Лига конференций",
+        "local_time": "2026-11-26T20:00Z",
+        "status": "Full Time",
+        "completed": true,
+        "home": "CSKA Sofia",
+        "away": "Trabzonspor",
+        "score": {
+          "home": "1",
+          "away": "2"
+        },
+        "venue": "Balgarska Armia Stadium",
+        "events": [
+          {
+            "minute": "32'",
+            "team": "CSKA Sofia",
+            "player": "Sidny Lopes Cabral",
+            "type": "Goal",
+            "detail": "Own Goal (автогол)"
+          },
+          {
+            "minute": "69'",
+            "team": "Trabzonspor",
+            "player": "Mohamed Salah",
+            "type": "Goal",
+            "detail": "Goal"
+          },
+          {
+            "minute": "90'+3'",
+            "team": "Trabzonspor",
+            "player": "Noah Saviolo",
+            "type": "Goal",
+            "detail": "Goal"
+          }
+        ]
+      },
+      {
+        "competition": "Лига конференций",
+        "local_time": "2026-11-26T20:00Z",
+        "status": "Full Time",
+        "completed": true,
+        "home": "FC Nordsjælland",
+        "away": "Panathinaikos",
+        "score": {
+          "home": "3",
+          "away": "2"
+        },
+        "venue": "Right to Dream Park",
+        "events": [
+          {
+            "minute": "45'",
+            "team": "Panathinaikos",
+            "player": "Adriano Jagusic",
+            "type": "Goal",
+            "detail": "Goal"
+          },
+          {
+            "minute": "55'",
+            "team": "Panathinaikos",
+            "player": "Elmin Rastoder",
+            "type": "Goal",
+            "detail": "Goal"
+          },
+          {
+            "minute": "61'",
+            "team": "FC Nordsjælland",
+            "player": "Alexander Lind",
+            "type": "Goal",
+            "detail": "Goal"
+          },
+          {
+            "minute": "78'",
+            "team": "FC Nordsjælland",
+            "player": "Victor Kristiansen",
+            "type": "Goal",
+            "detail": "Own Goal (автогол)"
+          },
+          {
+            "minute": "80'",
+            "team": "FC Nordsjælland",
+            "player": "Alexander Lind",
+            "type": "Goal",
+            "detail": "Goal"
+          }
+        ]
+      },
+      {
+        "competition": "Лига конференций",
+        "local_time": "2026-11-26T20:00Z",
+        "status": "Full Time",
+        "completed": true,
+        "home": "Hajduk Split",
+        "away": "Sint-Truidense",
+        "score": {
+          "home": "0",
+          "away": "2"
+        },
+        "venue": "Stadion Poljud",
+        "events": [
+          {
+            "minute": "45'+1'",
+            "team": "Sint-Truidense",
+            "player": "Samed Bazdar",
+            "type": "Goal",
+            "detail": "Goal"
+          },
+          {
+            "minute": "51'",
+            "team": "Sint-Truidense",
+            "player": "Shion Shinkawa",
+            "type": "Goal",
+            "detail": "Goal"
+          }
+        ]
+      },
+      {
+        "competition": "Лига конференций",
+        "local_time": "2026-11-26T20:00Z",
+        "status": "Full Time",
+        "completed": true,
+        "home": "Inter D'Escaldes",
+        "away": "F.C. København",
+        "score": {
+          "home": "2",
+          "away": "0"
+        },
+        "venue": "Estadi de la FAF d'Encamp",
+        "events": [
+          {
+            "minute": "19'",
+            "team": "Inter D'Escaldes",
+            "player": "David López",
+            "type": "Goal",
+            "detail": "Goal"
+          },
+          {
+            "minute": "54'",
+            "team": "F.C. København",
+            "player": "Thomas Delaney",
+            "type": "Card",
+            "detail": "Red Card"
+          },
+          {
+            "minute": "57'",
+            "team": "F.C. København",
+            "player": "Ákos Markgráf",
+            "type": "Card",
+            "detail": "Red Card"
+          },
+          {
+            "minute": "59'",
+            "team": "Inter D'Escaldes",
+            "player": "Faysal Choaib",
+            "type": "Goal",
+            "detail": "Penalty - Scored (пенальти)"
+          }
+        ]
+      },
+      {
+        "competition": "Лига конференций",
+        "local_time": "2026-11-26T20:00Z",
+        "status": "Full Time",
+        "completed": true,
+        "home": "KAA Gent",
+        "away": "Red Star Belgrade",
+        "score": {
+          "home": "1",
+          "away": "1"
+        },
+        "venue": "Ghelamco Arena",
+        "events": [
+          {
+            "minute": "26'",
+            "team": "KAA Gent",
+            "player": "Tiago Araújo",
+            "type": "Goal",
+            "detail": "Goal"
+          },
+          {
+            "minute": "85'",
+            "team": "Red Star Belgrade",
+            "player": "Matej Gashtarov",
+            "type": "Goal",
+            "detail": "Goal"
+          }
+        ]
+      },
+      {
+        "competition": "Лига конференций",
+        "local_time": "2026-11-26T20:00Z",
+        "status": "Full Time",
+        "completed": true,
+        "home": "SC Freiburg",
+        "away": "FC Twente",
+        "score": {
+          "home": "2",
+          "away": "1"
+        },
+        "venue": "Europa-Park Stadion",
+        "events": [
+          {
+            "minute": "11'",
+            "team": "SC Freiburg",
+            "player": "Cyriaque Irié",
+            "type": "Goal",
+            "detail": "Goal"
+          },
+          {
+            "minute": "62'",
+            "team": "FC Twente",
+            "player": "Younes Taha",
+            "type": "Goal",
+            "detail": "Goal - Free-kick"
+          },
+          {
+            "minute": "90'+3'",
+            "team": "SC Freiburg",
+            "player": "Niklas Beste",
+            "type": "Goal",
+            "detail": "Goal"
+          }
+        ]
+      }
+    ],
+    "football_data": [],
+    "api_football": []
+  },
+  "upcoming": {
+    "football_data": [
+      {
+        "competition": "Primeira Liga",
+        "stage": "REGULAR_SEASON",
+        "matchday": 12,
+        "utc": "2026-11-29T20:30:00Z",
+        "status": "TIMED",
+        "home": "FC Porto",
+        "away": "Sporting Clube de Portugal",
+        "score": {
+          "home": null,
+          "away": null
+        },
+        "goals": []
+      },
+      {
+        "competition": "Primeira Liga",
+        "stage": "REGULAR_SEASON",
+        "matchday": 13,
+        "utc": "2026-12-04T20:15:00Z",
+        "status": "TIMED",
+        "home": "Sporting Clube de Portugal",
+        "away": "CS Marítimo",
+        "score": {
+          "home": null,
+          "away": null
+        },
+        "goals": []
+      },
+      {
+        "competition": "Primeira Liga",
+        "stage": "REGULAR_SEASON",
+        "matchday": 12,
+        "utc": "2026-11-29T20:30:00Z",
+        "status": "TIMED",
+        "home": "FC Porto",
+        "away": "Sporting Clube de Portugal",
+        "score": {
+          "home": null,
+          "away": null
+        },
+        "goals": []
+      },
+      {
+        "competition": "Primeira Liga",
+        "stage": "REGULAR_SEASON",
+        "matchday": 13,
+        "utc": "2026-12-05T18:00:00Z",
+        "status": "TIMED",
+        "home": "CD Santa Clara",
+        "away": "FC Porto",
+        "score": {
+          "home": null,
+          "away": null
+        },
+        "goals": []
+      }
+    ],
+    "api_football": []
+  },
+  "next_days_espn": [
+    {
+      "competition": "Лига Португалии",
+      "local_time": "2026-11-28T15:30Z",
+      "status": "Scheduled",
+      "completed": false,
+      "home": "Arouca",
+      "away": "Rio Ave",
+      "score": {
+        "home": "0",
+        "away": "0"
+      },
+      "venue": "Estádio Municipal de Arouca",
+      "events": []
+    },
+    {
+      "competition": "Лига Португалии",
+      "local_time": "2026-11-28T15:30Z",
+      "status": "Scheduled",
+      "completed": false,
+      "home": "Moreirense",
+      "away": "Santa Clara",
+      "score": {
+        "home": "0",
+        "away": "0"
+      },
+      "venue": "Estádio Comendador Joaquim de Almeida Freitas",
+      "events": []
+    },
+    {
+      "competition": "Лига Португалии",
+      "local_time": "2026-11-28T18:00Z",
+      "status": "Scheduled",
+      "completed": false,
+      "home": "Académico de Viseu",
+      "away": "Alverca",
+      "score": {
+        "home": "0",
+        "away": "0"
+      },
+      "venue": "Estádio do Fontelo",
+      "events": []
+    },
+    {
+      "competition": "Лига Португалии",
+      "local_time": "2026-11-28T20:30Z",
+      "status": "Scheduled",
+      "completed": false,
+      "home": "Vitória de Guimaraes",
+      "away": "Estrela",
+      "score": {
+        "home": "0",
+        "away": "0"
+      },
+      "venue": "Estádio D. Afonso Henriques",
+      "events": []
+    },
+    {
+      "competition": "Лига Португалии",
+      "local_time": "2026-11-29T18:00Z",
+      "status": "Scheduled",
+      "completed": false,
+      "home": "Gil Vicente",
+      "away": "Estoril",
+      "score": {
+        "home": "0",
+        "away": "0"
+      },
+      "venue": "Estádio Cidade de Barcelos",
+      "events": []
+    },
+    {
+      "competition": "Лига Португалии",
+      "local_time": "2026-11-29T20:30Z",
+      "status": "Scheduled",
+      "completed": false,
+      "home": "FC Porto",
+      "away": "Sporting CP",
+      "score": {
+        "home": "0",
+        "away": "0"
+      },
+      "venue": "Estádio do Dragão",
+      "events": []
+    },
+    {
+      "competition": "Лига Португалии",
+      "local_time": "2026-11-30T20:15Z",
+      "status": "Scheduled",
+      "completed": false,
+      "home": "Benfica",
+      "away": "FC Famalicao",
+      "score": {
+        "home": "0",
+        "away": "0"
+      },
+      "venue": "Estádio da Luz",
+      "events": []
+    },
+    {
+      "competition": "Лига Португалии",
+      "local_time": "2026-11-30T20:15Z",
+      "status": "Scheduled",
+      "completed": false,
+      "home": "Casa Pia",
+      "away": "Braga",
+      "score": {
+        "home": "0",
+        "away": "0"
+      },
+      "venue": "Estádio Municipal de Rio Maior",
+      "events": []
+    }
+  ],
+  "standings": {
+    "Лига Португалии": [
+      {
+        "pos": 1,
+        "team": "FC Porto",
+        "played": 11,
+        "won": 11,
+        "draw": 0,
+        "lost": 0,
+        "gf": 27,
+        "ga": 5,
+        "points": 33
+      },
+      {
+        "pos": 2,
+        "team": "Sport Lisboa e Benfica",
+        "played": 11,
+        "won": 9,
+        "draw": 1,
+        "lost": 1,
+        "gf": 30,
+        "ga": 10,
+        "points": 28
+      },
+      {
+        "pos": 3,
+        "team": "Sporting Clube de Portugal",
+        "played": 11,
+        "won": 7,
+        "draw": 3,
+        "lost": 1,
+        "gf": 24,
+        "ga": 11,
+        "points": 24
+      },
+      {
+        "pos": 4,
+        "team": "CD Santa Clara",
+        "played": 11,
+        "won": 6,
+        "draw": 3,
+        "lost": 2,
+        "gf": 16,
+        "ga": 8,
+        "points": 21
+      },
+      {
+        "pos": 5,
+        "team": "FC Arouca",
+        "played": 11,
+        "won": 6,
+        "draw": 2,
+        "lost": 3,
+        "gf": 13,
+        "ga": 8,
+        "points": 20
+      },
+      {
+        "pos": 6,
+        "team": "Académico de Viseu FC",
+        "played": 11,
+        "won": 6,
+        "draw": 2,
+        "lost": 3,
+        "gf": 15,
+        "ga": 13,
+        "points": 20
+      },
+      {
+        "pos": 7,
+        "team": "Gil Vicente FC",
+        "played": 11,
+        "won": 5,
+        "draw": 3,
+        "lost": 3,
+        "gf": 10,
+        "ga": 8,
+        "points": 18
+      },
+      {
+        "pos": 8,
+        "team": "Sporting Clube de Braga",
+        "played": 11,
+        "won": 5,
+        "draw": 2,
+        "lost": 4,
+        "gf": 13,
+        "ga": 11,
+        "points": 17
+      },
+      {
+        "pos": 9,
+        "team": "Moreirense FC",
+        "played": 11,
+        "won": 4,
+        "draw": 2,
+        "lost": 5,
+        "gf": 13,
+        "ga": 18,
+        "points": 14
+      },
+      {
+        "pos": 10,
+        "team": "FC Famalicão",
+        "played": 11,
+        "won": 3,
+        "draw": 4,
+        "lost": 4,
+        "gf": 15,
+        "ga": 14,
+        "points": 13
+      },
+      {
+        "pos": 11,
+        "team": "CD Nacional",
+        "played": 12,
+        "won": 4,
+        "draw": 1,
+        "lost": 7,
+        "gf": 13,
+        "ga": 20,
+        "points": 13
+      },
+      {
+        "pos": 12,
+        "team": "FC Alverca",
+        "played": 11,
+        "won": 3,
+        "draw": 3,
+        "lost": 5,
+        "gf": 14,
+        "ga": 15,
+        "points": 12
+      },
+      {
+        "pos": 13,
+        "team": "CF Estrela da Amadora",
+        "played": 11,
+        "won": 2,
+        "draw": 4,
+        "lost": 5,
+        "gf": 17,
+        "ga": 22,
+        "points": 10
+      },
+      {
+        "pos": 14,
+        "team": "Vitória SC",
+        "played": 11,
+        "won": 2,
+        "draw": 3,
+        "lost": 6,
+        "gf": 11,
+        "ga": 12,
+        "points": 9
+      },
+      {
+        "pos": 15,
+        "team": "CS Marítimo",
+        "played": 11,
+        "won": 2,
+        "draw": 2,
+        "lost": 7,
+        "gf": 10,
+        "ga": 23,
+        "points": 8
+      },
+      {
+        "pos": 16,
+        "team": "Casa Pia AC",
+        "played": 11,
+        "won": 2,
+        "draw": 2,
+        "lost": 7,
+        "gf": 6,
+        "ga": 20,
+        "points": 8
+      },
+      {
+        "pos": 17,
+        "team": "Rio Ave FC",
+        "played": 11,
+        "won": 2,
+        "draw": 1,
+        "lost": 8,
+        "gf": 9,
+        "ga": 24,
+        "points": 7
+      },
+      {
+        "pos": 18,
+        "team": "GD Estoril Praia",
+        "played": 10,
+        "won": 0,
+        "draw": 2,
+        "lost": 8,
+        "gf": 5,
+        "ga": 19,
+        "points": 2
+      }
+    ]
+  },
+  "top_scorers": {
+    "Лига Португалии": [
+      {
+        "player": "Vangelis Pavlidis",
+        "team": "Sport Lisboa e Benfica",
+        "goals": 11
+      },
+      {
+        "player": "Luis Suárez",
+        "team": "Sporting Clube de Portugal",
+        "goals": 9
+      },
+      {
+        "player": "Gianluca Prestianni",
+        "team": "Sport Lisboa e Benfica",
+        "goals": 7
+      },
+      {
+        "player": "Borja Sainz",
+        "team": "FC Porto",
+        "goals": 6
+      },
+      {
+        "player": "Georgios Koutsias",
+        "team": "FC Famalicão",
+        "goals": 5
+      }
+    ]
+  },
+  "errors": [],
+  "window": {
+    "from": "2026-11-26",
+    "to": "2026-12-04"
+  }
+}

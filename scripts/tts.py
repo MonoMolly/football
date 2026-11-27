@@ -1,0 +1,82 @@
+"""Озвучка одного куска текста в WAV (24 кГц, моно).
+
+Движки:
+  - "piper": бесплатный офлайн-синтез (github.com/rhasspy/piper), русские голоса irina, denis, dmitri, ruslan.
+    Мультяшность получается сдвигом высоты голоса через ffmpeg (pitch), без изменения темпа.
+  - "edge": онлайн-голоса Microsoft Edge через edge-tts (неофициально, может быть недоступно).
+"""
+import asyncio
+import subprocess
+import urllib.request
+import wave
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+VOICES_DIR = ROOT / ".voices"
+HF = "https://huggingface.co/rhasspy/piper-voices/resolve/main/ru/ru_RU"
+
+
+def ff(*args):
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", *args], check=True)
+
+
+def _piper_model(name: str, quality: str = "medium") -> Path:
+    VOICES_DIR.mkdir(exist_ok=True)
+    model = VOICES_DIR / f"ru_RU-{name}-{quality}.onnx"
+    for suffix in ("", ".json"):
+        p = Path(str(model) + suffix)
+        if not p.exists():
+            url = f"{HF}/{name}/{quality}/ru_RU-{name}-{quality}.onnx{suffix}"
+            print("  скачиваю голос", url)
+            urllib.request.urlretrieve(url, p)
+    return model
+
+
+_loaded = {}
+
+
+def _piper(text: str, out_wav: Path, voice: dict):
+    from piper import PiperVoice  # noqa: PLC0415
+
+    model = _piper_model(voice["name"], voice.get("quality", "medium"))
+    if model not in _loaded:
+        _loaded[model] = PiperVoice.load(str(model))
+    pv = _loaded[model]
+    raw = out_wav.with_suffix(".raw.wav")
+    with wave.open(str(raw), "wb") as wf:
+        if hasattr(pv, "synthesize_wav"):
+            pv.synthesize_wav(text, wf)
+        else:  # старые версии piper-tts
+            pv.synthesize(text, wf)
+    pitch = float(voice.get("pitch", 1.0))  # 1.0 = как есть, 1.25 = на четверть выше
+    speed = float(voice.get("speed", 1.0))  # 1.1 = на 10% быстрее
+    sr = pv.config.sample_rate
+    filt = f"asetrate={int(sr * pitch)},aresample=24000,atempo={speed / pitch:.4f}"
+    ff("-i", str(raw), "-af", filt, "-ac", "1", "-c:a", "pcm_s16le", str(out_wav))
+    raw.unlink(missing_ok=True)
+
+
+def _edge(text: str, out_wav: Path, voice: dict):
+    import edge_tts  # noqa: PLC0415
+
+    mp3 = out_wav.with_suffix(".mp3")
+
+    async def run():
+        await edge_tts.Communicate(text, voice["name"], rate=voice.get("rate", "+0%"),
+                                   pitch=voice.get("pitch", "+0Hz")).save(str(mp3))
+
+    asyncio.run(run())
+    ff("-i", str(mp3), "-ar", "24000", "-ac", "1", "-c:a", "pcm_s16le", str(out_wav))
+    mp3.unlink(missing_ok=True)
+
+
+def speak(text: str, out_wav: Path, voice: dict):
+    engine = voice.get("engine", "piper")
+    last = None
+    for attempt in range(3):
+        try:
+            return (_piper if engine == "piper" else _edge)(text, out_wav, voice)
+        except Exception as e:  # noqa: BLE001
+            last = e
+            print(f"  повтор озвучки ({type(e).__name__}: {e})")
+    raise last

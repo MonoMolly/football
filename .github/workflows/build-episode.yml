@@ -1,0 +1,40 @@
+# 3) Когда появляется сценарий (от Claude или страховки) — озвучка, mp3 и лента подкаста.
+name: Озвучка выпуска
+on:
+  push:
+    branches: [main, "claude/**"]
+    paths: ["episodes/**"]
+  workflow_dispatch:
+    inputs:
+      date: { description: "Дата выпуска ГГГГ-ММ-ДД (пусто = последний)", required: false }
+permissions:
+  contents: write
+concurrency: { group: repo-write, cancel-in-progress: false }
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main, fetch-depth: 0 }
+      - name: Забрать сценарий с ветки Claude
+        if: github.ref != 'refs/heads/main' && github.event_name == 'push'
+        run: |
+          git fetch origin "${GITHUB_SHA}"
+          git checkout "${GITHUB_SHA}" -- episodes
+          git checkout "${GITHUB_SHA}" -- facts_used.txt 2>/dev/null || true
+      - uses: actions/cache@v4
+        with: { path: .voices, key: piper-voices-v1 }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - run: pip install -r requirements.txt
+      - run: python scripts/build_episode.py ${{ inputs.date }}
+        env:
+          CHILD_NAME: ${{ secrets.CHILD_NAME }}
+      - name: Опубликовать
+        run: |
+          git config user.name "podcast-bot"
+          git config user.email "podcast-bot@users.noreply.github.com"
+          git add episodes facts_used.txt docs
+          git commit -m "Выпуск $(ls episodes | tail -1 | cut -d. -f1)" || exit 0
+          git pull --rebase && git push
