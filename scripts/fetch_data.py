@@ -53,6 +53,8 @@ ESPN_LEAGUES = {
     "uefa.europa": "Лига Европы",
     "uefa.europa.conf": "Лига конференций",
     "por.taca.portugal": "Кубок Португалии",
+    "esp.1": "Ла Лига (Испания)",
+    "eng.1": "АПЛ (Англия)",
     "uefa.nations": "Лига наций",
     "fifa.worldq.uefa": "Отбор ЧМ (Европа)",
     "fifa.world": "Чемпионат мира",

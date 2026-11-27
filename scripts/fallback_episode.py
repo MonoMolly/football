@@ -39,7 +39,7 @@ def name(x):
 
 
 def template(data, day):
-    lines = [f"Доброе утро, {{ИМЯ}}! С тобой Мячик Пиначик! Сегодня короткий выпуск, но самое главное я расскажу."]
+    lines = [f"Доброе утро, {{ИМЯ}}! С тобой Мячик Валерчик! Сегодня короткий выпуск, но самое главное я расскажу."]
     res = data.get("results", {}).get("espn") or data.get("results", {}).get("api_football") or []
     fav = [m for m in res if FAVS & {m["home"], m["away"]}]
     other = [m for m in res if m not in fav][:4]

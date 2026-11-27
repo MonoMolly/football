@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>Футбольное утро с Мячиком Пиначиком</title>
+    <title>Футбольное утро с Мячиком Валерчиком</title>
     <link>https://monomolly.github.io/football/</link>
     <atom:link href="https://monomolly.github.io/football/feed.xml" rel="self" type="application/rss+xml"/>
     <language>ru</language>
     <description>Каждое утро пять минут о футболе: матчи Спортинга и Порту, Лига Португалии, Лига чемпионов, Лига Европы, сборные, викторина и интересный факт.</description>
-    <itunes:author>Мячик Пиначик</itunes:author>
+    <itunes:author>Мячик Валерчик</itunes:author>
     <itunes:summary>Каждое утро пять минут о футболе: матчи Спортинга и Порту, Лига Португалии, Лига чемпионов, Лига Европы, сборные, викторина и интересный факт.</itunes:summary>
     <itunes:image href="https://monomolly.github.io/football/cover.jpg"/>
     <itunes:category text="Kids &amp; Family"/>
