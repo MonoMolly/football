@@ -1,8 +1,6 @@
-# Разовый запуск: образцы голоса появятся по адресу .../samples/
+# Разовый запуск: образцы голоса (без имени) сохраняются как вложение запуска на 1 день, в репозиторий не попадают.
 name: Образцы голоса
 on: { workflow_dispatch: {} }
-permissions: { contents: write }
-concurrency: { group: repo-write, cancel-in-progress: false }
 jobs:
   samples:
     runs-on: ubuntu-latest
@@ -14,9 +12,5 @@ jobs:
         with: { python-version: "3.12" }
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
       - run: pip install -r requirements.txt && python scripts/voice_samples.py
-        env:
-          CHILD_NAME: ${{ secrets.CHILD_NAME }}
-      - run: |
-          git config user.name "podcast-bot"
-          git config user.email "podcast-bot@users.noreply.github.com"
-          git add docs/samples && git commit -m "Образцы голоса" && git pull --rebase && git push
+      - uses: actions/upload-artifact@v4
+        with: { name: voice-samples, path: samples/*.mp3, retention-days: 1 }
