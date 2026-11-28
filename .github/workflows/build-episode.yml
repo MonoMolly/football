@@ -22,7 +22,6 @@ jobs:
           git fetch origin "${GITHUB_SHA}"
           git checkout "${GITHUB_SHA}" -- episodes
           git checkout "${GITHUB_SHA}" -- facts_used.txt 2>/dev/null || true
-          git checkout "${GITHUB_SHA}" -- pronunciation.json 2>/dev/null || true
       - uses: actions/cache@v4
         with: { path: .voices, key: piper-voices-v1 }
       - uses: actions/setup-python@v5
