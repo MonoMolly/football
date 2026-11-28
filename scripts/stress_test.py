@@ -3,6 +3,7 @@
 Собирает stress/variants.mp3. Имени слушателя тут нет."""
 import asyncio
 import subprocess
+import time
 from pathlib import Path
 
 import edge_tts
@@ -23,12 +24,16 @@ async def synth(text, mp3):
 
 def say(text, wav):
     mp3 = wav.with_suffix(".mp3")
-    for attempt in range(8):
+    for attempt in range(10):
         try:
             asyncio.run(synth(text, mp3))
             break
         except Exception as e:  # noqa: BLE001
             print("retry", text, e)
+            time.sleep(3 * (attempt + 1))
+    else:
+        raise SystemExit(f"Не озвучилось: {text}")
+    time.sleep(0.5)
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(mp3), "-ar", "24000", "-ac", "1", str(wav)], check=True)
 
 
