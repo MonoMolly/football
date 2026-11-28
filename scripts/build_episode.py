@@ -142,13 +142,15 @@ def write_feed(episodes):
     items = []
     for ep in sorted(episodes, key=lambda e: e["date"], reverse=True):
         pub = datetime.combine(datetime.fromisoformat(ep["date"]).date(), time(6, 0), TZ)
-        mp3_url = f"{url}episodes/{ep['date']}.mp3"
+        # Версия в адресе и guid меняется при каждой пересборке, чтобы Apple Podcasts
+        # увидел обновлённый выпуск, а не держал старую копию.
+        mp3_url = f"{url}episodes/{ep['date']}.mp3?v={ep['bytes']}"
         items.append(f"""    <item>
       <title>{escape(ep['title'])}</title>
       <description>{escape(ep.get('summary', ''))}</description>
       <itunes:summary>{escape(ep.get('summary', ''))}</itunes:summary>
       <enclosure url="{mp3_url}" length="{ep['bytes']}" type="audio/mpeg"/>
-      <guid isPermaLink="false">{escape(show['slug'])}-{ep['date']}</guid>
+      <guid isPermaLink="false">{escape(show['slug'])}-{ep['date']}-{ep['bytes']}</guid>
       <pubDate>{format_datetime(pub)}</pubDate>
       <itunes:duration>{ep['duration']}</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
