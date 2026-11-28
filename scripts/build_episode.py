@@ -30,6 +30,7 @@ PAUSE_RE = re.compile(r"\[пауза\s*(\d+(?:[.,]\d+)?)?\]", re.IGNORECASE)
 
 
 STRESS = "\u0301"
+ENDINGS = ["а", "я", "у", "ю", "е", "и", "ы", "ом", "ем", "ой", "ей", "ам", "ям", "ами", "ями", "ах", "ях", "ов", "ев", "ою", "ью", "ь"]
 
 
 def apply_pronunciation(text: str) -> str:
@@ -42,8 +43,12 @@ def apply_pronunciation(text: str) -> str:
     if not path.exists():
         return text
     rules = json.loads(path.read_text(encoding="utf-8"))
+    # Основа совпадает только как целое слово или со стандартным падежным окончанием:
+    # «Бенфик» -> «Бенфика», «Бенфике», но «Порту» не трогает «Португалии».
+    endings = "|".join(sorted(ENDINGS, key=len, reverse=True))
     for plain in sorted(rules, key=len, reverse=True):
-        text = re.sub(rf"(?<![\w\u0301]){re.escape(plain)}(?!\u0301)", rules[plain], text)
+        pattern = rf"(?<![\w\u0301]){re.escape(plain)}(?=(?:{endings})?(?![\w\u0301]))"
+        text = re.sub(pattern, rules[plain], text)
     return text
 
 
