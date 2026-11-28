@@ -9,16 +9,12 @@ import edge_tts
 
 A = "́"
 VOICE = {"name": "ru-RU-SvetlanaNeural", "rate": "+8%", "pitch": "+30Hz"}
-NUM = ["один", "два", "три", "четыре"]
-ORD = ["Первое", "Второе", "Третье", "Четвёртое", "Пятое", "Шестое"]
-WORDS = [
-    ["Спортинг", f"Спо{A}ртинг"],
-    ["Порту", f"По{A}рту", f"Порту{A}", "Порто"],
-    ["Мячик Валерчик", f"Мячик Вале{A}рчик", f"Мячик Ва{A}лерчик"],
-    ["Бенфика", f"Бенфи{A}ка", f"Бе{A}нфика"],
-    ["Роналду", f"Рона{A}лду", f"Ро{A}налду"],
-    ["Ювентус", f"Юве{A}нтус", f"Ю{A}вентус"],
-]
+BENFICA = ["Бэнфика", "Бенфикка", "Бен-фика", "Бенфиика", f"Бэ{A}нфика", f"Бенфи{A}кка"]
+NAMES = ["Брага", "Витория Гимарайнш", "Жил Висенте", "Каза Пия", "Риу Аве", "Эшторил", "Фамаликан",
+         "Морейренсе", "Санта-Клара", "Арока", "Насьонал", "Торренсе", "Реал Мадрид", "Барселона", "Атлетико",
+         "Ливерпуль", "Арсенал", "Манчестер Сити", "Манчестер Юнайтед", "Челси", "Тоттенхэм", "Ньюкасл", "Милан",
+         "Бавария", "Ла Лига", "Премьер-лига", "Олимпиакос", "Селтик", "Аякс", "Криштиану Роналду", "Луиш Фигу",
+         "Пулишич", "Леверкузен", "Дортмунд", "Марсель", "Лион", "Монако", "Лига Европы"]
 
 
 async def synth(text, mp3):
@@ -44,18 +40,22 @@ def main():
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "lavfi", "-i", "anullsrc=r=24000:cl=mono",
                     "-t", "0.7", str(pause)], check=True)
     k = 0
-    for i, variants in enumerate(WORDS):
-        k += 1
-        w = out / f"{k:03d}.wav"
-        say(f"{ORD[i]} слово.", w)
-        parts += [w, pause]
-        for j, v in enumerate(variants):
-            k += 1
-            w = out / f"{k:03d}.wav"
-            say(f"Вариант {NUM[j]}: {v}.", w)
-            parts += [w, pause]
-            print(i + 1, j + 1, v)
-        parts.append(pause)
+
+    def add(text):
+        nonlocal_k[0] += 1
+        w = out / f"{nonlocal_k[0]:03d}.wav"
+        say(text, w)
+        parts.extend([w, pause])
+        print(text)
+
+    nonlocal_k = [0]
+    add("Сначала Бенфика, шесть вариантов.")
+    for j, v in enumerate(BENFICA, 1):
+        add(f"Вариант {j}: {v}.")
+    parts.append(pause)
+    add("Теперь названия по номерам.")
+    for j, v in enumerate(NAMES, 1):
+        add(f"Номер {j}: {v}.")
     lst = out / "list.txt"
     lst.write_text("".join(f"file '{p.resolve()}'\n" for p in parts), encoding="utf-8")
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", str(lst),
