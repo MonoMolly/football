@@ -14,6 +14,17 @@
     <itunes:block>Yes</itunes:block>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Завтра дерби Порту — Спортинг! Футбольное утро, 28 ноября</title>
+      <description>Дерби Мадейры, Ноттингем обыграл Челси, анонс большого матча Порту — Спортинг, викторина про Роналду и факт про вратаря-бомбардира.</description>
+      <itunes:summary>Дерби Мадейры, Ноттингем обыграл Челси, анонс большого матча Порту — Спортинг, викторина про Роналду и факт про вратаря-бомбардира.</itunes:summary>
+      <enclosure url="https://monomolly.github.io/football/episodes/2026-11-28.mp3?v=4329369" length="4329369" type="audio/mpeg"/>
+      <guid isPermaLink="false">futbolnoe-utro-2026-11-28-4329369</guid>
+      <pubDate>Sat, 28 Nov 2026 06:00:00 +0000</pubDate>
+      <itunes:duration>360</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
       <title>Скоро дерби Порту — Спортинг! Пробный выпуск</title>
       <description>Пробный выпуск: викторина про звезду Спортинга, итоги Лиги Европы, таблица Лиги Португалии и анонс дерби.</description>
       <itunes:summary>Пробный выпуск: викторина про звезду Спортинга, итоги Лиги Европы, таблица Лиги Португалии и анонс дерби.</itunes:summary>
