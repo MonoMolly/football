@@ -15,14 +15,17 @@ LAT = {"о": "ó", "а": "á", "е": "é", "и": "í", "у": "ú", "О": "Ó", "
 VOICE = {"name": "ru-RU-SvetlanaNeural", "rate": "+8%", "pitch": "+30Hz"}
 WORDS = [("Спортинг", 1), ("Порту", 1), ("Валерчик", 2), ("Бенфика", 2), ("Роналду", 2), ("Милан", 2),
          ("Селтик", 1), ("Ювентус", 2), ("Брага", 1), ("Барселона", 3), ("Атлетико", 2), ("Олимпиакос", 5),
-         ("Фигу", 1), ("Криштиану", 2), ("кошка", 1), ("окно", 2), ("молоко", 3), ("дорога", 2)]
-HOWS = ["plain", "after", "before", "latin"]
+         ("Фигу", 1), ("Криштиану", 2), ("Мячик Валерчик", 3), ("Пулишич", 2), ("Манчестер", 1), ("Арсенал", 3), ("Торренсе", 2), ("кошка", 1), ("окно", 2), ("молоко", 3), ("дорога", 2)]
+HOWS = ["plain", "prev", "plus", "ipa", "apos"]
 
 
 def mark(w, n, how):
     idx = [i for i, c in enumerate(w) if c in VOW][n - 1]
-    return {"plain": w, "after": w[:idx + 1] + ACC + w[idx + 1:], "before": w[:idx] + ACC + w[idx:],
-            "latin": w[:idx] + LAT.get(w[idx], w[idx]) + w[idx + 1:]}[how]
+    vows = [i for i, c in enumerate(w) if c in VOW]
+    if how == "prev":  # знак после предыдущей гласной (голос ставит ударение на гласную после знака)
+        return (w[:vows[n - 2] + 1] + ACC + w[vows[n - 2] + 1:]) if n > 1 else ACC + w
+    return {"plain": w, "plus": w[:idx] + "+" + w[idx:], "ipa": w[:idx] + "\u02c8" + w[idx:],
+            "apos": w[:idx] + "'" + w[idx:]}[how]
 
 
 async def synth(text, mp3):
@@ -39,7 +42,7 @@ def main():
             mp3 = out / f"{w}-{how}.mp3"
             for attempt in range(6):
                 try:
-                    asyncio.run(synth(f"{text}.", mp3))
+                    asyncio.run(synth(f"Сегодня {text}.", mp3))
                     break
                 except Exception as e:  # noqa: BLE001
                     print("retry", w, how, e)
