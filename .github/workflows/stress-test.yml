@@ -9,8 +9,8 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
-      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg espeak-ng
-      - run: pip install "edge-tts>=7.2,<8" numpy transformers phonemizer torch --index-url https://download.pytorch.org/whl/cpu --extra-index-url https://pypi.org/simple && python scripts/stress_test.py
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - run: pip install "edge-tts>=7.2,<8" && python scripts/stress_test.py
       - name: Положить в ветку stress-test
         run: |
           cd stress && git init -q -b stress-test && git add .
