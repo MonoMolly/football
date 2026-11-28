@@ -1,72 +1,66 @@
 #!/usr/bin/env python3
-"""Тест способов ставить ударение для голоса Edge: тег <phoneme> (IPA) против текста.
-Кладёт mp3 в папку stress/. Имени слушателя тут нет."""
+"""Тест способов ставить ударение для голоса Edge.
+Синтезирует слова в нескольких вариантах и распознаёт фонемы (IPA) моделью wav2vec2:
+по редукции безударных гласных видно, куда голос поставил ударение. Имени слушателя тут нет."""
 import asyncio
 import json
+import subprocess
 from pathlib import Path
-from xml.sax.saxutils import escape, quoteattr
 
 import edge_tts
 
+ACC = "́"
+VOW = "аеёиоуыэюяАЕЁИОУЫЭЮЯ"
+LAT = {"о": "ó", "а": "á", "е": "é", "и": "í", "у": "ú", "О": "Ó", "А": "Á", "Е": "É", "И": "Í", "У": "Ú"}
 VOICE = {"name": "ru-RU-SvetlanaNeural", "rate": "+8%", "pitch": "+30Hz"}
-# слово: (правильное IPA, неправильное IPA)
-WORDS = {
-    "Порту": ("ˈportu", "pɐrˈtu"),
-    "Спортинг": ("ˈsportʲɪnk", "spɐrˈtʲink"),
-    "Валерчик": ("vɐˈlʲertɕɪk", "vəlʲɪrˈtɕik"),
-    "Бенфика": ("bʲɪnˈfʲikə", "bʲɪnfʲɪˈka"),
-    "кошка": ("ˈkoʂkə", "kɐʂˈka"),
-}
+WORDS = [("Спортинг", 1), ("Порту", 1), ("Валерчик", 2), ("Бенфика", 2), ("Роналду", 2), ("Милан", 2),
+         ("Селтик", 1), ("Ювентус", 2), ("Брага", 1), ("Барселона", 3), ("Атлетико", 2), ("Олимпиакос", 5),
+         ("Фигу", 1), ("Криштиану", 2), ("кошка", 1), ("окно", 2), ("молоко", 3), ("дорога", 2)]
+HOWS = ["plain", "after", "before", "latin"]
 
 
-class Raw(edge_tts.Communicate):
-    """Как Communicate, но текст уже готовый фрагмент SSML."""
-
-    def __init__(self, ssml_fragment, *a, **kw):
-        super().__init__("x", *a, **kw)
-        self.texts = [ssml_fragment.encode("utf-8")]
+def mark(w, n, how):
+    idx = [i for i, c in enumerate(w) if c in VOW][n - 1]
+    return {"plain": w, "after": w[:idx + 1] + ACC + w[idx + 1:], "before": w[:idx] + ACC + w[idx:],
+            "latin": w[:idx] + LAT.get(w[idx], w[idx]) + w[idx + 1:]}[how]
 
 
-async def synth(fragment, mp3):
-    c = Raw(fragment, VOICE["name"], rate=VOICE["rate"], pitch=VOICE["pitch"])
-    n = 0
-    with open(mp3, "wb") as f:
-        async for ch in c.stream():
-            if ch["type"] == "audio":
-                f.write(ch["data"])
-                n += len(ch["data"])
-    return n
-
-
-def ph(word, ipa, alphabet="ipa"):
-    return f"<phoneme alphabet={quoteattr(alphabet)} ph={quoteattr(ipa)}>{escape(word)}</phoneme>"
+async def synth(text, mp3):
+    await edge_tts.Communicate(text, VOICE["name"], rate=VOICE["rate"], pitch=VOICE["pitch"]).save(str(mp3))
 
 
 def main():
     out = Path("stress")
     out.mkdir(exist_ok=True)
-    jobs = {}
-    for w, (good, bad) in WORDS.items():
-        for k in range(2):  # два прогона plain, чтобы видеть разброс
-            jobs[f"{w}-plain{k}"] = escape(w) + "."
-        jobs[f"{w}-acc"] = escape(w.replace("о", "о́", 1) if w in ("Порту", "Спортинг", "кошка")
-                                  else w.replace("е", "е́", 1) if w == "Валерчик" else w.replace("и", "и́", 1)) + "."
-        jobs[f"{w}-good"] = ph(w, good) + "."
-        jobs[f"{w}-bad"] = ph(w, bad) + "."
-    jobs["sent-plain"] = "Вчера Спортинг играл с Порту, а Мячик Валерчик смотрел."
-    jobs["sent-ipa"] = (f"Вчера {ph('Спортинг', WORDS['Спортинг'][0])} играл с {ph('Порту', WORDS['Порту'][0])}, "
-                        f"а Мячик {ph('Валерчик', WORDS['Валерчик'][0])} смотрел.")
-    res = {}
-    for name, frag in jobs.items():
-        for attempt in range(6):
-            try:
-                res[name] = asyncio.run(synth(frag, out / f"{name}.mp3"))
-                break
-            except Exception as e:  # noqa: BLE001
-                res[name] = f"ERR {type(e).__name__}: {e}"
-        print(name, res[name])
-    (out / "result.json").write_text(json.dumps({"jobs": jobs, "res": res}, ensure_ascii=False, indent=1),
-                                     encoding="utf-8")
+    items = []
+    for w, n in WORDS:
+        for how in HOWS:
+            text = mark(w, n, how)
+            mp3 = out / f"{w}-{how}.mp3"
+            for attempt in range(6):
+                try:
+                    asyncio.run(synth(f"{text}.", mp3))
+                    break
+                except Exception as e:  # noqa: BLE001
+                    print("retry", w, how, e)
+            items.append({"word": w, "stress": n, "how": how, "text": text, "file": mp3.name})
+
+    import numpy as np  # noqa: PLC0415
+    import torch  # noqa: PLC0415
+    from transformers import AutoProcessor, Wav2Vec2ForCTC  # noqa: PLC0415
+    mid = "facebook/wav2vec2-xlsr-53-espeak-cv-ft"
+    proc = AutoProcessor.from_pretrained(mid)
+    model = Wav2Vec2ForCTC.from_pretrained(mid).eval()
+    for it in items:
+        raw = subprocess.run(["ffmpeg", "-loglevel", "error", "-i", str(out / it["file"]), "-f", "s16le",
+                              "-ac", "1", "-ar", "16000", "-"], capture_output=True, check=True).stdout
+        audio = np.frombuffer(raw, np.int16).astype(np.float32) / 32768
+        inp = proc(audio, sampling_rate=16000, return_tensors="pt")
+        with torch.no_grad():
+            ids = model(inp.input_values).logits.argmax(-1)
+        it["ipa"] = proc.batch_decode(ids)[0]
+        print(f'{it["word"]:12} {it["how"]:7} {it["text"]:14} {it["ipa"]}')
+    (out / "result.json").write_text(json.dumps(items, ensure_ascii=False, indent=1), encoding="utf-8")
 
 
 if __name__ == "__main__":
