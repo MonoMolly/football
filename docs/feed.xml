@@ -14,6 +14,17 @@
     <itunes:block>Yes</itunes:block>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Сегодня дерби Порту — Спортинг! Футбольное утро, 29 ноября</title>
+      <description>Сегодня большой матч Порту — Спортинг, Брентфорд разгромил Манчестер Юнайтед, Алавес обыграл Реал, викторина и факт о первых мячах.</description>
+      <itunes:summary>Сегодня большой матч Порту — Спортинг, Брентфорд разгромил Манчестер Юнайтед, Алавес обыграл Реал, викторина и факт о первых мячах.</itunes:summary>
+      <enclosure url="https://monomolly.github.io/football/episodes/2026-11-29.mp3?v=4346924" length="4346924" type="audio/mpeg"/>
+      <guid isPermaLink="false">futbolnoe-utro-2026-11-29-4346924</guid>
+      <pubDate>Sun, 29 Nov 2026 06:00:00 +0000</pubDate>
+      <itunes:duration>362</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
       <title>Завтра дерби Порту — Спортинг! Футбольное утро, 28 ноября</title>
       <description>Дерби Мадейры, Ноттингем обыграл Челси, анонс большого матча Порту — Спортинг, викторина про Роналду и факт про вратаря-бомбардира.</description>
       <itunes:summary>Дерби Мадейры, Ноттингем обыграл Челси, анонс большого матча Порту — Спортинг, викторина про Роналду и факт про вратаря-бомбардира.</itunes:summary>
