@@ -14,6 +14,17 @@
     <itunes:block>Yes</itunes:block>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Порту выиграл дерби. Футбольное утро, 30 ноября</title>
+      <description>Порту обыграл Спортинг два — ноль, Рафинья забил три гола, Арсенал и Манчестер Сити сыграли вничью, викторина и факт о первом чемпионате мира.</description>
+      <itunes:summary>Порту обыграл Спортинг два — ноль, Рафинья забил три гола, Арсенал и Манчестер Сити сыграли вничью, викторина и факт о первом чемпионате мира.</itunes:summary>
+      <enclosure url="https://monomolly.github.io/football/episodes/2026-11-30.mp3?v=4358522" length="4358522" type="audio/mpeg"/>
+      <guid isPermaLink="false">futbolnoe-utro-2026-11-30-4358522</guid>
+      <pubDate>Mon, 30 Nov 2026 06:00:00 +0000</pubDate>
+      <itunes:duration>363</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
       <title>Сегодня дерби Порту — Спортинг! Футбольное утро, 29 ноября</title>
       <description>Сегодня большой матч Порту — Спортинг, Брентфорд разгромил Манчестер Юнайтед, Алавес обыграл Реал, викторина и факт о первых мячах.</description>
       <itunes:summary>Сегодня большой матч Порту — Спортинг, Брентфорд разгромил Манчестер Юнайтед, Алавес обыграл Реал, викторина и факт о первых мячах.</itunes:summary>
