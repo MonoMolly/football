@@ -14,6 +14,17 @@
     <itunes:block>Yes</itunes:block>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Вечер больших матчей. Футбольное утро, 2 декабря</title>
+      <description>Два гола Томаса-Асанте за Ковентри, анонс матчей Спортинга и Порту, большой футбольный вечер в Англии и Испании, викторина про Месси и факт о жёлтых и красных карточках.</description>
+      <itunes:summary>Два гола Томаса-Асанте за Ковентри, анонс матчей Спортинга и Порту, большой футбольный вечер в Англии и Испании, викторина про Месси и факт о жёлтых и красных карточках.</itunes:summary>
+      <enclosure url="https://monomolly.github.io/football/episodes/2026-12-02.mp3?v=4596132" length="4596132" type="audio/mpeg"/>
+      <guid isPermaLink="false">futbolnoe-utro-2026-12-02-4596132</guid>
+      <pubDate>Wed, 02 Dec 2026 06:00:00 +0000</pubDate>
+      <itunes:duration>382</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
       <title>Бенфика забила четыре гола. Футбольное утро, 1 декабря</title>
       <description>Бенфика обыграла Фамаликан четыре — ноль, Брага спаслась в последнюю минуту, анонс матча Спортинга, викторина про Луиша Фигу и факт о футбольном мяче.</description>
       <itunes:summary>Бенфика обыграла Фамаликан четыре — ноль, Брага спаслась в последнюю минуту, анонс матча Спортинга, викторина про Луиша Фигу и факт о футбольном мяче.</itunes:summary>
