@@ -5,8 +5,8 @@ import subprocess
 
 from tts import speak
 
-TEXT = ("Доброе утро! С тобой Мячик Валерчик! Вчера Спортинг забил два гола, "
-        "и я летал прямо в сетку! Гол-гол-гол! А теперь угадай, кто это?")
+TEXT = ("Доброе утро! С тобой Хомячик Валерчик! Вчера Спортинг забил два гола, "
+        "и я прыгал на трибуне! Гол-гол-гол! А теперь угадай, кто это?")
 VARIANTS = {
     "1-irina-veselaya": {"engine": "piper", "name": "irina", "pitch": 1.2, "speed": 1.08},
     "2-irina-multyashnaya": {"engine": "piper", "name": "irina", "pitch": 1.4, "speed": 1.12},
