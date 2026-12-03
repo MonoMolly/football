@@ -175,7 +175,7 @@ def write_feed(episodes):
     <description>{escape(show['description'])}</description>
     <itunes:author>{escape(show['author'])}</itunes:author>
     <itunes:summary>{escape(show['description'])}</itunes:summary>
-    <itunes:image href="{url}cover.jpg"/>
+    <itunes:image href="{url}cover-2.jpg"/>
     <itunes:category text="Kids &amp; Family"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
