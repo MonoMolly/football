@@ -1,18 +1,29 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>Футбольное утро с Мячиком Валерчиком</title>
+    <title>Футбольное утро с Хомячиком Валерчиком</title>
     <link>https://monomolly.github.io/football/</link>
     <atom:link href="https://monomolly.github.io/football/feed.xml" rel="self" type="application/rss+xml"/>
     <language>ru</language>
     <description>Каждое утро пять минут о футболе: матчи Спортинга и Порту, Лига Португалии, Лига чемпионов, Лига Европы, сборные, викторина и интересный факт.</description>
-    <itunes:author>Мячик Валерчик</itunes:author>
+    <itunes:author>Хомячик Валерчик</itunes:author>
     <itunes:summary>Каждое утро пять минут о футболе: матчи Спортинга и Порту, Лига Португалии, Лига чемпионов, Лига Европы, сборные, викторина и интересный факт.</itunes:summary>
-    <itunes:image href="https://monomolly.github.io/football/cover.jpg"/>
+    <itunes:image href="https://monomolly.github.io/football/cover-2.jpg"/>
     <itunes:category text="Kids &amp; Family"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>Сегодня играет Спортинг! Футбольное утро, 4 декабря</title>
+      <description>Спортинг вечером встречает Маритиму, Порту идёт за рекордом, анонс выходных, викторина и факт о том, как вратари ловили мяч руками.</description>
+      <itunes:summary>Спортинг вечером встречает Маритиму, Порту идёт за рекордом, анонс выходных, викторина и факт о том, как вратари ловили мяч руками.</itunes:summary>
+      <enclosure url="https://monomolly.github.io/football/episodes/2026-12-04.mp3?v=4272318" length="4272318" type="audio/mpeg"/>
+      <guid isPermaLink="false">futbolnoe-utro-2026-12-04-4272318</guid>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <itunes:duration>355</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Барселона обыграла Атлетико. Футбольное утро, 3 декабря</title>
       <description>Победы Барселоны и Реала, гол Барколы в самом конце за Ливерпуль, анонс матчей Спортинга и Порту, викторина и факт о футбольной сетке.</description>
