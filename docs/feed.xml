@@ -14,6 +14,17 @@
     <itunes:block>Yes</itunes:block>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Спортинг победил вдесятером! Футбольное утро, 5 декабря</title>
+      <description>Спортинг вдесятером обыграл Маритиму три — два, Порту идёт за рекордом, анонс выходных, викторина и факт о том, когда в футболе появились замены.</description>
+      <itunes:summary>Спортинг вдесятером обыграл Маритиму три — два, Порту идёт за рекордом, анонс выходных, викторина и факт о том, когда в футболе появились замены.</itunes:summary>
+      <enclosure url="https://monomolly.github.io/football/episodes/2026-12-05.mp3?v=4454757" length="4454757" type="audio/mpeg"/>
+      <guid isPermaLink="false">futbolnoe-utro-2026-12-05-4454757</guid>
+      <pubDate>Sat, 05 Dec 2026 06:00:00 +0000</pubDate>
+      <itunes:duration>371</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
       <title>Сегодня играет Спортинг! Футбольное утро, 4 декабря</title>
       <description>Спортинг вечером встречает Маритиму, Порту идёт за рекордом, анонс выходных, викторина и факт о том, как вратари ловили мяч руками.</description>
       <itunes:summary>Спортинг вечером встречает Маритиму, Порту идёт за рекордом, анонс выходных, викторина и факт о том, как вратари ловили мяч руками.</itunes:summary>
