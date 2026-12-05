@@ -1,7 +1,7 @@
 {
   "episode_date": "2026-12-05",
   "results_date": "2026-12-04",
-  "generated_at": "2026-12-05T13:09:04+00:00",
+  "generated_at": "2026-12-05T04:35:38+00:00",
   "favorites": [
     "Sporting CP",
     "FC Porto"
@@ -112,150 +112,6 @@
             "player": "Toni Martínez",
             "type": "Goal",
             "detail": "Penalty - Scored (пенальти)"
-          }
-        ]
-      },
-      {
-        "competition": "Саудовская Про-лига (там играет Роналду, Аль-Наср)",
-        "local_time": "2026-12-04T12:40Z",
-        "status": "Full Time",
-        "completed": true,
-        "home": "Neom SC",
-        "away": "Al Kholood",
-        "score": {
-          "home": "1",
-          "away": "3"
-        },
-        "venue": "King Khalid Sport City Stadium",
-        "events": [
-          {
-            "minute": "37'",
-            "team": "Al Kholood",
-            "player": "Julien Domingues",
-            "type": "Goal",
-            "detail": "Goal"
-          },
-          {
-            "minute": "62'",
-            "team": "Neom SC",
-            "player": "Abdulaziz Al Othman",
-            "type": "Goal",
-            "detail": "Goal"
-          },
-          {
-            "minute": "65'",
-            "team": "Al Kholood",
-            "player": "Antoin Bikoula",
-            "type": "Goal",
-            "detail": "Goal"
-          },
-          {
-            "minute": "68'",
-            "team": "Al Kholood",
-            "player": "Julien Domingues",
-            "type": "Goal",
-            "detail": "Goal"
-          }
-        ]
-      },
-      {
-        "competition": "Саудовская Про-лига (там играет Роналду, Аль-Наср)",
-        "local_time": "2026-12-04T12:55Z",
-        "status": "Full Time",
-        "completed": true,
-        "home": "Al Khaleej",
-        "away": "Al Ittihad",
-        "score": {
-          "home": "2",
-          "away": "2"
-        },
-        "venue": "Prince Mohammed Bin Fahd Stadium",
-        "events": [
-          {
-            "minute": "10'",
-            "team": "Al Khaleej",
-            "player": "Danilo Pereira",
-            "type": "Goal",
-            "detail": "Own Goal (автогол)"
-          },
-          {
-            "minute": "15'",
-            "team": "Al Ittihad",
-            "player": "Youssef En-Nesyri",
-            "type": "Goal",
-            "detail": "Goal"
-          },
-          {
-            "minute": "60'",
-            "team": "Al Khaleej",
-            "player": "Mansour Hamzi",
-            "type": "Goal",
-            "detail": "Goal"
-          },
-          {
-            "minute": "72'",
-            "team": "Al Ittihad",
-            "player": "Youssef En-Nesyri",
-            "type": "Goal",
-            "detail": "Goal"
-          }
-        ]
-      },
-      {
-        "competition": "Саудовская Про-лига (там играет Роналду, Аль-Наср)",
-        "local_time": "2026-12-04T15:15Z",
-        "status": "Full Time",
-        "completed": true,
-        "home": "Al Ahli",
-        "away": "Al Faisaly",
-        "score": {
-          "home": "2",
-          "away": "1"
-        },
-        "venue": "Prince Abdullah Al-Faisal Stadium",
-        "events": [
-          {
-            "minute": "21'",
-            "team": "Al Ahli",
-            "player": "Ivan Toney",
-            "type": "Goal",
-            "detail": "Penalty - Scored (пенальти)"
-          },
-          {
-            "minute": "24'",
-            "team": "Al Ahli",
-            "player": "Ivan Toney",
-            "type": "Goal",
-            "detail": "Penalty - Scored (пенальти)"
-          },
-          {
-            "minute": "80'",
-            "team": "Al Faisaly",
-            "player": "Alexandre Mendy",
-            "type": "Goal",
-            "detail": "Goal"
-          }
-        ]
-      },
-      {
-        "competition": "Саудовская Про-лига (там играет Роналду, Аль-Наср)",
-        "local_time": "2026-12-04T17:30Z",
-        "status": "Full Time",
-        "completed": true,
-        "home": "Al Nassr",
-        "away": "Al Qadsiah",
-        "score": {
-          "home": "1",
-          "away": "0"
-        },
-        "venue": "Al-Awwal Park",
-        "events": [
-          {
-            "minute": "61'",
-            "team": "Al Nassr",
-            "player": "Cristiano Ronaldo",
-            "type": "Goal",
-            "detail": "Goal"
           }
         ]
       }
@@ -566,7 +422,7 @@
     {
       "competition": "Ла Лига (Испания)",
       "local_time": "2026-12-05T13:00Z",
-      "status": "First Half",
+      "status": "Scheduled",
       "completed": false,
       "home": "Racing Santander",
       "away": "Deportivo",
@@ -692,24 +548,16 @@
     {
       "competition": "АПЛ (Англия)",
       "local_time": "2026-12-05T12:30Z",
-      "status": "First Half",
+      "status": "Scheduled",
       "completed": false,
       "home": "Chelsea",
       "away": "Liverpool",
       "score": {
-        "home": "1",
+        "home": "0",
         "away": "0"
       },
       "venue": "Stamford Bridge",
-      "events": [
-        {
-          "minute": "17'",
-          "team": "Chelsea",
-          "player": "Moisés Caicedo",
-          "type": "Goal",
-          "detail": "Goal - Header"
-        }
-      ]
+      "events": []
     },
     {
       "competition": "АПЛ (Англия)",
@@ -835,56 +683,6 @@
         "away": "0"
       },
       "venue": "Tottenham Hotspur Stadium",
-      "events": []
-    },
-    {
-      "competition": "Саудовская Про-лига (там играет Роналду, Аль-Наср)",
-      "local_time": "2026-12-05T12:15Z",
-      "status": "Halftime",
-      "completed": false,
-      "home": "Al Fayha",
-      "away": "Al Fateh",
-      "score": {
-        "home": "0",
-        "away": "1"
-      },
-      "venue": "King Abdullah Sport City Stadium",
-      "events": [
-        {
-          "minute": "6'",
-          "team": "Al Fateh",
-          "player": "Lukás Haraslín",
-          "type": "Goal",
-          "detail": "Goal"
-        }
-      ]
-    },
-    {
-      "competition": "Саудовская Про-лига (там играет Роналду, Аль-Наср)",
-      "local_time": "2026-12-05T14:40Z",
-      "status": "Scheduled",
-      "completed": false,
-      "home": "Al Riyadh",
-      "away": "Al Hazem",
-      "score": {
-        "home": "0",
-        "away": "0"
-      },
-      "venue": "Prince Faisal bin Fahd Stadium",
-      "events": []
-    },
-    {
-      "competition": "Саудовская Про-лига (там играет Роналду, Аль-Наср)",
-      "local_time": "2026-12-07T13:40Z",
-      "status": "Scheduled",
-      "completed": false,
-      "home": "Abha",
-      "away": "Al Kholood",
-      "score": {
-        "home": "0",
-        "away": "0"
-      },
-      "venue": "Prince Sultan bin Abdulaziz Sports City Stadium",
       "events": []
     }
   ],
@@ -1087,206 +885,6 @@
         "gf": 6,
         "ga": 23,
         "points": 2
-      }
-    ],
-    "Саудовская Про-лига": [
-      {
-        "pos": 1,
-        "team": "Al Hilal",
-        "played": 13,
-        "won": 12,
-        "draw": 0,
-        "lost": 1,
-        "gf": 38,
-        "ga": 10,
-        "points": 36
-      },
-      {
-        "pos": 2,
-        "team": "Al Nassr",
-        "played": 14,
-        "won": 11,
-        "draw": 1,
-        "lost": 2,
-        "gf": 31,
-        "ga": 14,
-        "points": 34
-      },
-      {
-        "pos": 3,
-        "team": "Al Qadsiah",
-        "played": 14,
-        "won": 10,
-        "draw": 1,
-        "lost": 3,
-        "gf": 34,
-        "ga": 13,
-        "points": 31
-      },
-      {
-        "pos": 4,
-        "team": "Al Ahli",
-        "played": 14,
-        "won": 10,
-        "draw": 0,
-        "lost": 4,
-        "gf": 36,
-        "ga": 22,
-        "points": 30
-      },
-      {
-        "pos": 5,
-        "team": "Al Ittihad",
-        "played": 13,
-        "won": 8,
-        "draw": 4,
-        "lost": 1,
-        "gf": 24,
-        "ga": 13,
-        "points": 28
-      },
-      {
-        "pos": 6,
-        "team": "Neom SC",
-        "played": 14,
-        "won": 7,
-        "draw": 1,
-        "lost": 6,
-        "gf": 19,
-        "ga": 14,
-        "points": 22
-      },
-      {
-        "pos": 7,
-        "team": "Al Shabab",
-        "played": 13,
-        "won": 5,
-        "draw": 5,
-        "lost": 3,
-        "gf": 22,
-        "ga": 15,
-        "points": 20
-      },
-      {
-        "pos": 8,
-        "team": "Al Ettifaq",
-        "played": 14,
-        "won": 5,
-        "draw": 4,
-        "lost": 5,
-        "gf": 19,
-        "ga": 21,
-        "points": 19
-      },
-      {
-        "pos": 9,
-        "team": "Al Kholood",
-        "played": 13,
-        "won": 5,
-        "draw": 3,
-        "lost": 5,
-        "gf": 22,
-        "ga": 28,
-        "points": 18
-      },
-      {
-        "pos": 10,
-        "team": "Al Khaleej",
-        "played": 14,
-        "won": 3,
-        "draw": 7,
-        "lost": 4,
-        "gf": 17,
-        "ga": 23,
-        "points": 16
-      },
-      {
-        "pos": 11,
-        "team": "Al Diriyah",
-        "played": 14,
-        "won": 4,
-        "draw": 4,
-        "lost": 6,
-        "gf": 12,
-        "ga": 18,
-        "points": 16
-      },
-      {
-        "pos": 12,
-        "team": "Al Riyadh",
-        "played": 12,
-        "won": 3,
-        "draw": 3,
-        "lost": 6,
-        "gf": 11,
-        "ga": 26,
-        "points": 12
-      },
-      {
-        "pos": 13,
-        "team": "Al Fayha",
-        "played": 13,
-        "won": 2,
-        "draw": 5,
-        "lost": 6,
-        "gf": 16,
-        "ga": 22,
-        "points": 11
-      },
-      {
-        "pos": 14,
-        "team": "Al Faisaly",
-        "played": 14,
-        "won": 2,
-        "draw": 5,
-        "lost": 7,
-        "gf": 16,
-        "ga": 28,
-        "points": 11
-      },
-      {
-        "pos": 15,
-        "team": "Al Hazem",
-        "played": 13,
-        "won": 2,
-        "draw": 4,
-        "lost": 7,
-        "gf": 14,
-        "ga": 21,
-        "points": 10
-      },
-      {
-        "pos": 16,
-        "team": "Al Fateh",
-        "played": 13,
-        "won": 2,
-        "draw": 3,
-        "lost": 8,
-        "gf": 11,
-        "ga": 25,
-        "points": 9
-      },
-      {
-        "pos": 17,
-        "team": "Al Taawoun",
-        "played": 14,
-        "won": 1,
-        "draw": 5,
-        "lost": 8,
-        "gf": 9,
-        "ga": 24,
-        "points": 8
-      },
-      {
-        "pos": 18,
-        "team": "Abha",
-        "played": 13,
-        "won": 0,
-        "draw": 3,
-        "lost": 10,
-        "gf": 8,
-        "ga": 22,
-        "points": 3
       }
     ]
   },
