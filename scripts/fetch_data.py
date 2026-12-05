@@ -3,7 +3,8 @@
 
 Источники:
   - football-data.org (ключ FOOTBALL_DATA_KEY): Лига Португалии, ЛЧ, ЧМ, Евро, таблица.
-  - ESPN (без ключа, неофициально): Лига Европы, ЛЧ, Португалия, сборные, авторы голов.
+  - ESPN (без ключа, неофициально): Лига Европы, ЛЧ, Португалия, сборные, Саудовская
+    Про-лига (матчи и таблица), авторы голов.
   - API-Football (ключ API_FOOTBALL_KEY, необязательно): запасной источник.
 
 Любой источник может упасть: скрипт сохраняет всё, что получилось, и список ошибок.
@@ -46,6 +47,9 @@ AF_LEAGUES = {
 
 TIMEOUT = 25
 
+# ESPN: таблицы лиг, которых нет в бесплатном football-data.org.
+ESPN_STANDINGS = {"ksa.1": "Саудовская Про-лига"}
+
 # ESPN: коды турниров.
 ESPN_LEAGUES = {
     "por.1": "Лига Португалии",
@@ -55,6 +59,7 @@ ESPN_LEAGUES = {
     "por.taca.portugal": "Кубок Португалии",
     "esp.1": "Ла Лига (Испания)",
     "eng.1": "АПЛ (Англия)",
+    "ksa.1": "Саудовская Про-лига (там играет Роналду, Аль-Наср)",
     "uefa.nations": "Лига наций",
     "fifa.worldq.uefa": "Отбор ЧМ (Европа)",
     "fifa.world": "Чемпионат мира",
@@ -98,6 +103,28 @@ def espn_day(league: str, day: date):
             "events": events,
         })
     return out
+
+
+def espn_standings(league: str):
+    r = requests.get(
+        f"https://site.api.espn.com/apis/v2/sports/soccer/{league}/standings", timeout=TIMEOUT,
+        headers={"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0 Safari/537.36"},
+    )
+    r.raise_for_status()
+    data = r.json()
+    groups = data.get("children") or [data]
+    entries = ((groups[0].get("standings") or {}).get("entries")) or []
+    table = []
+    for e in entries:
+        st = {s.get("name"): s.get("value") for s in e.get("stats", []) or []}
+        num = lambda k: int(st[k]) if isinstance(st.get(k), (int, float)) else None  # noqa: E731
+        table.append({
+            "pos": num("rank"), "team": (e.get("team") or {}).get("displayName"),
+            "played": num("gamesPlayed"), "won": num("wins"), "draw": num("ties"), "lost": num("losses"),
+            "gf": num("pointsFor"), "ga": num("pointsAgainst"), "points": num("points"),
+        })
+    table.sort(key=lambda r: r["pos"] if r["pos"] is not None else 99)
+    return table
 
 
 def fd_get(path, params=None):
@@ -242,6 +269,12 @@ def collect(episode_day: date):
                                           if not m.get("completed")]
             except Exception:  # noqa: BLE001
                 pass
+
+    for league, title in ESPN_STANDINGS.items():
+        try:
+            out["standings"][title] = espn_standings(league)
+        except Exception as e:  # noqa: BLE001
+            out["errors"].append(f"espn standings {league}: {e}")
 
     # --- API-Football (необязательно) ---
     if not os.environ.get("API_FOOTBALL_KEY"):
