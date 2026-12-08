@@ -22,6 +22,7 @@ jobs:
           git fetch origin "${GITHUB_SHA}"
           git checkout "${GITHUB_SHA}" -- episodes
           git checkout "${GITHUB_SHA}" -- facts_used.txt 2>/dev/null || true
+          git checkout "${GITHUB_SHA}" -- quiz_used.txt 2>/dev/null || true
       - uses: actions/cache@v4
         with: { path: .voices, key: piper-voices-v1 }
       - uses: actions/setup-python@v5
@@ -35,6 +36,6 @@ jobs:
         run: |
           git config user.name "podcast-bot"
           git config user.email "podcast-bot@users.noreply.github.com"
-          git add episodes facts_used.txt pronunciation.json docs
+          git add episodes facts_used.txt quiz_used.txt pronunciation.json docs
           git commit -m "Выпуск $(ls episodes | tail -1 | cut -d. -f1)" || exit 0
           git pull --rebase && git push
