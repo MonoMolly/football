@@ -1,0 +1,1233 @@
+{
+  "episode_date": "2026-12-08",
+  "results_date": "2026-12-07",
+  "generated_at": "2026-12-08T04:38:31+00:00",
+  "favorites": [
+    "Sporting CP",
+    "FC Porto"
+  ],
+  "results": {
+    "espn": [
+      {
+        "competition": "Лига Португалии",
+        "local_time": "2026-12-07T20:15Z",
+        "status": "Full Time",
+        "completed": true,
+        "home": "Alverca",
+        "away": "Moreirense",
+        "score": {
+          "home": "4",
+          "away": "2"
+        },
+        "venue": "Complexo Desportivo FC Alverca",
+        "events": [
+          {
+            "minute": "28'",
+            "team": "Alverca",
+            "player": "André Vidigal",
+            "type": "Goal",
+            "detail": "Goal"
+          },
+          {
+            "minute": "36'",
+            "team": "Alverca",
+            "player": "Dawda Camara",
+            "type": "Goal",
+            "detail": "Goal - Header"
+          },
+          {
+            "minute": "46'",
+            "team": "Alverca",
+            "player": "Lucas Figueiredo",
+            "type": "Goal",
+            "detail": "Goal"
+          },
+          {
+            "minute": "54'",
+            "team": "Moreirense",
+            "player": "Tiago Andrade",
+            "type": "Goal",
+            "detail": "Goal"
+          },
+          {
+            "minute": "74'",
+            "team": "Moreirense",
+            "player": "Leonardo Vonic",
+            "type": "Goal",
+            "detail": "Goal"
+          },
+          {
+            "minute": "79'",
+            "team": "Alverca",
+            "player": "Matheus França",
+            "type": "Goal",
+            "detail": "Goal"
+          }
+        ]
+      },
+      {
+        "competition": "Ла Лига (Испания)",
+        "local_time": "2026-12-07T20:00Z",
+        "status": "Full Time",
+        "completed": true,
+        "home": "Sevilla",
+        "away": "Málaga",
+        "score": {
+          "home": "6",
+          "away": "1"
+        },
+        "venue": "Ramón Sánchez Pizjuán Stadium",
+        "events": [
+          {
+            "minute": "8'",
+            "team": "Sevilla",
+            "player": "Rubén Vargas",
+            "type": "Goal",
+            "detail": "Goal"
+          },
+          {
+            "minute": "13'",
+            "team": "Málaga",
+            "player": "Enrique Salas",
+            "type": "Goal",
+            "detail": "Own Goal (автогол)"
+          },
+          {
+            "minute": "30'",
+            "team": "Sevilla",
+            "player": "Gabriel Suazo",
+            "type": "Goal",
+            "detail": "Goal"
+          },
+          {
+            "minute": "50'",
+            "team": "Sevilla",
+            "player": "Youssouf Fofana",
+            "type": "Goal",
+            "detail": "Goal"
+          },
+          {
+            "minute": "68'",
+            "team": "Sevilla",
+            "player": "Rubén Vargas",
+            "type": "Goal",
+            "detail": "Goal"
+          },
+          {
+            "minute": "81'",
+            "team": "Sevilla",
+            "player": "Peque",
+            "type": "Goal",
+            "detail": "Goal"
+          },
+          {
+            "minute": "85'",
+            "team": "Sevilla",
+            "player": "Isaac Romero",
+            "type": "Goal",
+            "detail": "Goal - Volley"
+          }
+        ]
+      }
+    ],
+    "football_data": [],
+    "api_football": []
+  },
+  "upcoming": {
+    "football_data": [
+      {
+        "competition": "UEFA Champions League",
+        "stage": "LEAGUE_STAGE",
+        "matchday": 6,
+        "utc": "2026-12-08T20:00:00Z",
+        "status": "TIMED",
+        "home": "AS Roma",
+        "away": "Sporting Clube de Portugal",
+        "score": {
+          "home": null,
+          "away": null
+        },
+        "goals": []
+      },
+      {
+        "competition": "Primeira Liga",
+        "stage": "REGULAR_SEASON",
+        "matchday": 14,
+        "utc": "2026-12-12T20:30:00Z",
+        "status": "TIMED",
+        "home": "Gil Vicente FC",
+        "away": "Sporting Clube de Portugal",
+        "score": {
+          "home": null,
+          "away": null
+        },
+        "goals": []
+      },
+      {
+        "competition": "UEFA Champions League",
+        "stage": "LEAGUE_STAGE",
+        "matchday": 6,
+        "utc": "2026-12-09T20:00:00Z",
+        "status": "TIMED",
+        "home": "Liverpool FC",
+        "away": "FC Porto",
+        "score": {
+          "home": null,
+          "away": null
+        },
+        "goals": []
+      },
+      {
+        "competition": "Primeira Liga",
+        "stage": "REGULAR_SEASON",
+        "matchday": 14,
+        "utc": "2026-12-13T20:30:00Z",
+        "status": "TIMED",
+        "home": "FC Porto",
+        "away": "CF Estrela da Amadora",
+        "score": {
+          "home": null,
+          "away": null
+        },
+        "goals": []
+      }
+    ],
+    "api_football": []
+  },
+  "next_days_espn": [
+    {
+      "competition": "Лига Португалии",
+      "local_time": "2026-12-11T20:15Z",
+      "status": "Scheduled",
+      "completed": false,
+      "home": "Académico de Viseu",
+      "away": "Arouca",
+      "score": {
+        "home": "0",
+        "away": "0"
+      },
+      "venue": "Estádio do Fontelo",
+      "events": []
+    },
+    {
+      "competition": "Лига чемпионов",
+      "local_time": "2026-12-08T17:45Z",
+      "status": "Scheduled",
+      "completed": false,
+      "home": "Viking FK",
+      "away": "Feyenoord Rotterdam",
+      "score": {
+        "home": "0",
+        "away": "0"
+      },
+      "venue": "Viking Stadion",
+      "events": []
+    },
+    {
+      "competition": "Лига чемпионов",
+      "local_time": "2026-12-08T17:45Z",
+      "status": "Scheduled",
+      "completed": false,
+      "home": "Villarreal",
+      "away": "Sabah FK",
+      "score": {
+        "home": "0",
+        "away": "0"
+      },
+      "venue": "Estadio de la Cerámica",
+      "events": []
+    },
+    {
+      "competition": "Лига чемпионов",
+      "local_time": "2026-12-08T20:00Z",
+      "status": "Scheduled",
+      "completed": false,
+      "home": "AEK Athens",
+      "away": "Galatasaray",
+      "score": {
+        "home": "0",
+        "away": "0"
+      },
+      "venue": "OPAP Arena",
+      "events": []
+    },
+    {
+      "competition": "Лига чемпионов",
+      "local_time": "2026-12-08T20:00Z",
+      "status": "Scheduled",
+      "completed": false,
+      "home": "AS Roma",
+      "away": "Sporting CP",
+      "score": {
+        "home": "0",
+        "away": "0"
+      },
+      "venue": "Olimpico",
+      "events": []
+    },
+    {
+      "competition": "Лига чемпионов",
+      "local_time": "2026-12-08T20:00Z",
+      "status": "Scheduled",
+      "completed": false,
+      "home": "Aston Villa",
+      "away": "Paris Saint-Germain",
+      "score": {
+        "home": "0",
+        "away": "0"
+      },
+      "venue": "Villa Park",
+      "events": []
+    },
+    {
+      "competition": "Лига чемпионов",
+      "local_time": "2026-12-08T20:00Z",
+      "status": "Scheduled",
+      "completed": false,
+      "home": "Barcelona",
+      "away": "Manchester City",
+      "score": {
+        "home": "0",
+        "away": "0"
+      },
+      "venue": "Spotify Camp Nou",
+      "events": []
+    },
+    {
+      "competition": "Лига чемпионов",
+      "local_time": "2026-12-08T20:00Z",
+      "status": "Scheduled",
+      "completed": false,
+      "home": "Bayern Munich",
+      "away": "Slavia Prague",
+      "score": {
+        "home": "0",
+        "away": "0"
+      },
+      "venue": "Allianz Arena",
+      "events": []
+    },
+    {
+      "competition": "Лига чемпионов",
+      "local_time": "2026-12-08T20:00Z",
+      "status": "Scheduled",
+      "completed": false,
+      "home": "Manchester United",
+      "away": "RB Leipzig",
+      "score": {
+        "home": "0",
+        "away": "0"
+      },
+      "venue": "Old Trafford",
+      "events": []
+    },
+    {
+      "competition": "Лига чемпионов",
+      "local_time": "2026-12-08T20:00Z",
+      "status": "Scheduled",
+      "completed": false,
+      "home": "Napoli",
+      "away": "Club Brugge",
+      "score": {
+        "home": "0",
+        "away": "0"
+      },
+      "venue": "Stadio Diego Armando Maradona",
+      "events": []
+    },
+    {
+      "competition": "Лига чемпионов",
+      "local_time": "2026-12-09T17:45Z",
+      "status": "Scheduled",
+      "completed": false,
+      "home": "Real Betis",
+      "away": "Como",
+      "score": {
+        "home": "0",
+        "away": "0"
+      },
+      "venue": "Estadio La Cartuja",
+      "events": []
+    },
+    {
+      "competition": "Лига чемпионов",
+      "local_time": "2026-12-09T17:45Z",
+      "status": "Scheduled",
+      "completed": false,
+      "home": "Slovan Bratislava",
+      "away": "Shakhtar Donetsk",
+      "score": {
+        "home": "0",
+        "away": "0"
+      },
+      "venue": "Národny Futbalovy Stadión",
+      "events": []
+    },
+    {
+      "competition": "Лига чемпионов",
+      "local_time": "2026-12-09T20:00Z",
+      "status": "Scheduled",
+      "completed": false,
+      "home": "Arsenal",
+      "away": "Real Madrid",
+      "score": {
+        "home": "0",
+        "away": "0"
+      },
+      "venue": "Emirates Stadium",
+      "events": []
+    },
+    {
+      "competition": "Лига чемпионов",
+      "local_time": "2026-12-09T20:00Z",
+      "status": "Scheduled",
+      "completed": false,
+      "home": "Borussia Dortmund",
+      "away": "Internazionale",
+      "score": {
+        "home": "0",
+        "away": "0"
+      },
+      "venue": "Signal Iduna Park",
+      "events": []
+    },
+    {
+      "competition": "Лига чемпионов",
+      "local_time": "2026-12-09T20:00Z",
+      "status": "Scheduled",
+      "completed": false,
+      "home": "LASK Linz",
+      "away": "Fenerbahce",
+      "score": {
+        "home": "0",
+        "away": "0"
+      },
+      "venue": "Raiffeisen Arena (Linz)",
+      "events": []
+    },
+    {
+      "competition": "Лига чемпионов",
+      "local_time": "2026-12-09T20:00Z",
+      "status": "Scheduled",
+      "completed": false,
+      "home": "Lens",
+      "away": "Bodo/Glimt",
+      "score": {
+        "home": "0",
+        "away": "0"
+      },
+      "venue": "Stade Bollaert-Delelis",
+      "events": []
+    },
+    {
+      "competition": "Лига чемпионов",
+      "local_time": "2026-12-09T20:00Z",
+      "status": "Scheduled",
+      "completed": false,
+      "home": "Liverpool",
+      "away": "FC Porto",
+      "score": {
+        "home": "0",
+        "away": "0"
+      },
+      "venue": "Anfield",
+      "events": []
+    },
+    {
+      "competition": "Лига чемпионов",
+      "local_time": "2026-12-09T20:00Z",
+      "status": "Scheduled",
+      "completed": false,
+      "home": "PSV Eindhoven",
+      "away": "Atlético Madrid",
+      "score": {
+        "home": "0",
+        "away": "0"
+      },
+      "venue": "Philips Stadion",
+      "events": []
+    },
+    {
+      "competition": "Лига чемпионов",
+      "local_time": "2026-12-09T20:00Z",
+      "status": "Scheduled",
+      "completed": false,
+      "home": "VfB Stuttgart",
+      "away": "Lille",
+      "score": {
+        "home": "0",
+        "away": "0"
+      },
+      "venue": "MHPArena",
+      "events": []
+    },
+    {
+      "competition": "Лига Европы",
+      "local_time": "2026-12-10T17:45Z",
+      "status": "Scheduled",
+      "completed": false,
+      "home": "Anderlecht",
+      "away": "TSG Hoffenheim",
+      "score": {
+        "home": "0",
+        "away": "0"
+      },
+      "venue": "Lotto Park",
+      "events": []
+    },
+    {
+      "competition": "Лига Европы",
+      "local_time": "2026-12-10T17:45Z",
+      "status": "Scheduled",
+      "completed": false,
+      "home": "Ararat-Armenia",
+      "away": "NEC Nijmegen",
+      "score": {
+        "home": "0",
+        "away": "0"
+      },
+      "venue": "Vazgen Sargsyan Republican Stadium",
+      "events": []
+    },
+    {
+      "competition": "Лига Европы",
+      "local_time": "2026-12-10T17:45Z",
+      "status": "Scheduled",
+      "completed": false,
+      "home": "AZ Alkmaar",
+      "away": "SK Sturm Graz",
+      "score": {
+        "home": "0",
+        "away": "0"
+      },
+      "venue": "AFAS Stadion",
+      "events": []
+    },
+    {
+      "competition": "Лига Европы",
+      "local_time": "2026-12-10T17:45Z",
+      "status": "Scheduled",
+      "completed": false,
+      "home": "Hapoel Be'er",
+      "away": "Juventus",
+      "score": {
+        "home": "0",
+        "away": "0"
+      },
+      "venue": "Giulesti Stadium",
+      "events": []
+    },
+    {
+      "competition": "Лига Европы",
+      "local_time": "2026-12-10T17:45Z",
+      "status": "Scheduled",
+      "completed": false,
+      "home": "Jagiellonia Bialystok",
+      "away": "Crystal Palace",
+      "score": {
+        "home": "0",
+        "away": "0"
+      },
+      "venue": "Stadion Miejski Bialystok",
+      "events": []
+    },
+    {
+      "competition": "Лига Европы",
+      "local_time": "2026-12-10T17:45Z",
+      "status": "Scheduled",
+      "completed": false,
+      "home": "Marseille",
+      "away": "Celta Vigo",
+      "score": {
+        "home": "0",
+        "away": "0"
+      },
+      "venue": "Stade Vélodrome",
+      "events": []
+    },
+    {
+      "competition": "Лига Европы",
+      "local_time": "2026-12-10T17:45Z",
+      "status": "Scheduled",
+      "completed": false,
+      "home": "NK Celje",
+      "away": "Olympiacos",
+      "score": {
+        "home": "0",
+        "away": "0"
+      },
+      "venue": "Stadion Z'dezele",
+      "events": []
+    },
+    {
+      "competition": "Лига Европы",
+      "local_time": "2026-12-10T17:45Z",
+      "status": "Scheduled",
+      "completed": false,
+      "home": "Omonia Nicosia",
+      "away": "Celtic",
+      "score": {
+        "home": "0",
+        "away": "0"
+      },
+      "venue": "GSP Stadium",
+      "events": []
+    },
+    {
+      "competition": "Лига Европы",
+      "local_time": "2026-12-10T17:45Z",
+      "status": "Scheduled",
+      "completed": false,
+      "home": "Stade Rennais",
+      "away": "Dinamo Zagreb",
+      "score": {
+        "home": "0",
+        "away": "0"
+      },
+      "venue": "Roazhon Park",
+      "events": []
+    },
+    {
+      "competition": "Лига Европы",
+      "local_time": "2026-12-10T20:00Z",
+      "status": "Scheduled",
+      "completed": false,
+      "home": "AC Milan",
+      "away": "Sunderland",
+      "score": {
+        "home": "0",
+        "away": "0"
+      },
+      "venue": "San Siro",
+      "events": []
+    },
+    {
+      "competition": "Лига Европы",
+      "local_time": "2026-12-10T20:00Z",
+      "status": "Scheduled",
+      "completed": false,
+      "home": "AFC Bournemouth",
+      "away": "Viktoria Plzen",
+      "score": {
+        "home": "0",
+        "away": "0"
+      },
+      "venue": "Vitality Stadium",
+      "events": []
+    },
+    {
+      "competition": "Лига Европы",
+      "local_time": "2026-12-10T20:00Z",
+      "status": "Scheduled",
+      "completed": false,
+      "home": "Bayer Leverkusen",
+      "away": "Besiktas",
+      "score": {
+        "home": "0",
+        "away": "0"
+      },
+      "venue": "BayArena",
+      "events": []
+    },
+    {
+      "competition": "Лига Европы",
+      "local_time": "2026-12-10T20:00Z",
+      "status": "Scheduled",
+      "completed": false,
+      "home": "Benfica",
+      "away": "OFI Crete",
+      "score": {
+        "home": "0",
+        "away": "0"
+      },
+      "venue": "Estádio da Luz",
+      "events": []
+    },
+    {
+      "competition": "Лига Европы",
+      "local_time": "2026-12-10T20:00Z",
+      "status": "Scheduled",
+      "completed": false,
+      "home": "Lech Poznan",
+      "away": "Ferencvaros",
+      "score": {
+        "home": "0",
+        "away": "0"
+      },
+      "venue": "Municipal Stadium-Poznan",
+      "events": []
+    },
+    {
+      "competition": "Лига Европы",
+      "local_time": "2026-12-10T20:00Z",
+      "status": "Scheduled",
+      "completed": false,
+      "home": "Levski Sofia",
+      "away": "Lillestrom",
+      "score": {
+        "home": "0",
+        "away": "0"
+      },
+      "venue": "Vasil Levski National Stadium",
+      "events": []
+    },
+    {
+      "competition": "Лига Европы",
+      "local_time": "2026-12-10T20:00Z",
+      "status": "Scheduled",
+      "completed": false,
+      "home": "Lyon",
+      "away": "Union St.-Gilloise",
+      "score": {
+        "home": "0",
+        "away": "0"
+      },
+      "venue": "Groupama Stadium",
+      "events": []
+    },
+    {
+      "competition": "Лига Европы",
+      "local_time": "2026-12-10T20:00Z",
+      "status": "Scheduled",
+      "completed": false,
+      "home": "RB Salzburg",
+      "away": "Sparta Prague",
+      "score": {
+        "home": "0",
+        "away": "0"
+      },
+      "venue": "Red Bull Arena Salzburg",
+      "events": []
+    },
+    {
+      "competition": "Лига Европы",
+      "local_time": "2026-12-10T20:00Z",
+      "status": "Scheduled",
+      "completed": false,
+      "home": "Real Sociedad",
+      "away": "Torreense",
+      "score": {
+        "home": "0",
+        "away": "0"
+      },
+      "venue": "Reale Arena",
+      "events": []
+    },
+    {
+      "competition": "Лига конференций",
+      "local_time": "2026-12-10T15:30Z",
+      "status": "Scheduled",
+      "completed": false,
+      "home": "Kairat Almaty",
+      "away": "Universitatea Craiova",
+      "score": {
+        "home": "0",
+        "away": "0"
+      },
+      "venue": "Almaty Ortalyk Stadium",
+      "events": []
+    },
+    {
+      "competition": "Лига конференций",
+      "local_time": "2026-12-10T17:45Z",
+      "status": "Scheduled",
+      "completed": false,
+      "home": "F.C. København",
+      "away": "FC Lugano",
+      "score": {
+        "home": "0",
+        "away": "0"
+      },
+      "venue": "Parken Stadium",
+      "events": []
+    },
+    {
+      "competition": "Лига конференций",
+      "local_time": "2026-12-10T17:45Z",
+      "status": "Scheduled",
+      "completed": false,
+      "home": "Getafe",
+      "away": "Inter D'Escaldes",
+      "score": {
+        "home": "0",
+        "away": "0"
+      },
+      "venue": "Estadio Coliseum",
+      "events": []
+    },
+    {
+      "competition": "Лига конференций",
+      "local_time": "2026-12-10T17:45Z",
+      "status": "Scheduled",
+      "completed": false,
+      "home": "Iberia 1999",
+      "away": "Red Star Belgrade",
+      "score": {
+        "home": "0",
+        "away": "0"
+      },
+      "venue": "Mikheil Meskhi Stadioni",
+      "events": []
+    },
+    {
+      "competition": "Лига конференций",
+      "local_time": "2026-12-10T17:45Z",
+      "status": "Scheduled",
+      "completed": false,
+      "home": "KuPS Kuopio",
+      "away": "CSKA Sofia",
+      "score": {
+        "home": "0",
+        "away": "0"
+      },
+      "venue": "Tammelan Stadion",
+      "events": []
+    },
+    {
+      "competition": "Лига конференций",
+      "local_time": "2026-12-10T17:45Z",
+      "status": "Scheduled",
+      "completed": false,
+      "home": "Lincoln Red Imps",
+      "away": "FC Midtjylland",
+      "score": {
+        "home": "0",
+        "away": "0"
+      },
+      "venue": "Europa Point Stadium",
+      "events": []
+    },
+    {
+      "competition": "Лига конференций",
+      "local_time": "2026-12-10T17:45Z",
+      "status": "Scheduled",
+      "completed": false,
+      "home": "Riga FC",
+      "away": "Atalanta",
+      "score": {
+        "home": "0",
+        "away": "0"
+      },
+      "venue": "Skonto Stadions",
+      "events": []
+    },
+    {
+      "competition": "Лига конференций",
+      "local_time": "2026-12-10T17:45Z",
+      "status": "Scheduled",
+      "completed": false,
+      "home": "SC Freiburg",
+      "away": "Panathinaikos",
+      "score": {
+        "home": "0",
+        "away": "0"
+      },
+      "venue": "Europa-Park Stadion",
+      "events": []
+    },
+    {
+      "competition": "Лига конференций",
+      "local_time": "2026-12-10T17:45Z",
+      "status": "Scheduled",
+      "completed": false,
+      "home": "SK Brann",
+      "away": "Braga",
+      "score": {
+        "home": "0",
+        "away": "0"
+      },
+      "venue": "Brann Stadium",
+      "events": []
+    },
+    {
+      "competition": "Лига конференций",
+      "local_time": "2026-12-10T17:45Z",
+      "status": "Scheduled",
+      "completed": false,
+      "home": "Trabzonspor",
+      "away": "Jablonec",
+      "score": {
+        "home": "0",
+        "away": "0"
+      },
+      "venue": "Papara Park",
+      "events": []
+    },
+    {
+      "competition": "Лига конференций",
+      "local_time": "2026-12-10T20:00Z",
+      "status": "Scheduled",
+      "completed": false,
+      "home": "AGF",
+      "away": "FC Twente",
+      "score": {
+        "home": "0",
+        "away": "0"
+      },
+      "venue": "Cepheus Park Randers",
+      "events": []
+    },
+    {
+      "competition": "Лига конференций",
+      "local_time": "2026-12-10T20:00Z",
+      "status": "Scheduled",
+      "completed": false,
+      "home": "Brighton & Hove Albion",
+      "away": "AS Monaco",
+      "score": {
+        "home": "0",
+        "away": "0"
+      },
+      "venue": "American Express Stadium",
+      "events": []
+    },
+    {
+      "competition": "Лига конференций",
+      "local_time": "2026-12-10T20:00Z",
+      "status": "Scheduled",
+      "completed": false,
+      "home": "Egnatia",
+      "away": "Kauno Zalgiris",
+      "score": {
+        "home": "0",
+        "away": "0"
+      },
+      "venue": "Air Albania Stadium",
+      "events": []
+    },
+    {
+      "competition": "Лига конференций",
+      "local_time": "2026-12-10T20:00Z",
+      "status": "Scheduled",
+      "completed": false,
+      "home": "FC Thun",
+      "away": "KAA Gent",
+      "score": {
+        "home": "0",
+        "away": "0"
+      },
+      "venue": "Stockhorn Arena",
+      "events": []
+    },
+    {
+      "competition": "Лига конференций",
+      "local_time": "2026-12-10T20:00Z",
+      "status": "Scheduled",
+      "completed": false,
+      "home": "Hajduk Split",
+      "away": "FC Nordsjælland",
+      "score": {
+        "home": "0",
+        "away": "0"
+      },
+      "venue": "Stadion Poljud",
+      "events": []
+    },
+    {
+      "competition": "Лига конференций",
+      "local_time": "2026-12-10T20:00Z",
+      "status": "Scheduled",
+      "completed": false,
+      "home": "Heart of Midlothian",
+      "away": "Borac Banja Luka",
+      "score": {
+        "home": "0",
+        "away": "0"
+      },
+      "venue": "Tynecastle Park",
+      "events": []
+    },
+    {
+      "competition": "Лига конференций",
+      "local_time": "2026-12-10T20:00Z",
+      "status": "Scheduled",
+      "completed": false,
+      "home": "Mjällby AIF",
+      "away": "Pafos",
+      "score": {
+        "home": "0",
+        "away": "0"
+      },
+      "venue": "Olympia",
+      "events": []
+    },
+    {
+      "competition": "Лига конференций",
+      "local_time": "2026-12-10T20:00Z",
+      "status": "Scheduled",
+      "completed": false,
+      "home": "Sint-Truidense",
+      "away": "Ajax Amsterdam",
+      "score": {
+        "home": "0",
+        "away": "0"
+      },
+      "venue": "Daio Wasabi Stayen Stadium",
+      "events": []
+    },
+    {
+      "competition": "Ла Лига (Испания)",
+      "local_time": "2026-12-09T19:00Z",
+      "status": "Scheduled",
+      "completed": false,
+      "home": "Rayo Vallecano",
+      "away": "Athletic Club",
+      "score": {
+        "home": "0",
+        "away": "0"
+      },
+      "venue": "Estadio de Vallecas",
+      "events": []
+    },
+    {
+      "competition": "Ла Лига (Испания)",
+      "local_time": "2026-12-11T20:00Z",
+      "status": "Scheduled",
+      "completed": false,
+      "home": "Elche",
+      "away": "Sevilla",
+      "score": {
+        "home": "0",
+        "away": "0"
+      },
+      "venue": "Estadio Martínez Valero",
+      "events": []
+    }
+  ],
+  "standings": {
+    "Лига Португалии": [
+      {
+        "pos": 1,
+        "team": "FC Porto",
+        "played": 13,
+        "won": 12,
+        "draw": 1,
+        "lost": 0,
+        "gf": 31,
+        "ga": 7,
+        "points": 37
+      },
+      {
+        "pos": 2,
+        "team": "Sport Lisboa e Benfica",
+        "played": 13,
+        "won": 11,
+        "draw": 1,
+        "lost": 1,
+        "gf": 38,
+        "ga": 10,
+        "points": 34
+      },
+      {
+        "pos": 3,
+        "team": "Sporting Clube de Portugal",
+        "played": 13,
+        "won": 8,
+        "draw": 3,
+        "lost": 2,
+        "gf": 27,
+        "ga": 15,
+        "points": 27
+      },
+      {
+        "pos": 4,
+        "team": "CD Santa Clara",
+        "played": 13,
+        "won": 7,
+        "draw": 4,
+        "lost": 2,
+        "gf": 20,
+        "ga": 10,
+        "points": 25
+      },
+      {
+        "pos": 5,
+        "team": "FC Arouca",
+        "played": 13,
+        "won": 6,
+        "draw": 3,
+        "lost": 4,
+        "gf": 15,
+        "ga": 11,
+        "points": 21
+      },
+      {
+        "pos": 6,
+        "team": "Gil Vicente FC",
+        "played": 13,
+        "won": 6,
+        "draw": 3,
+        "lost": 4,
+        "gf": 14,
+        "ga": 10,
+        "points": 21
+      },
+      {
+        "pos": 7,
+        "team": "Sporting Clube de Braga",
+        "played": 13,
+        "won": 6,
+        "draw": 3,
+        "lost": 4,
+        "gf": 17,
+        "ga": 14,
+        "points": 21
+      },
+      {
+        "pos": 8,
+        "team": "Académico de Viseu FC",
+        "played": 13,
+        "won": 6,
+        "draw": 2,
+        "lost": 5,
+        "gf": 17,
+        "ga": 18,
+        "points": 20
+      },
+      {
+        "pos": 9,
+        "team": "FC Alverca",
+        "played": 13,
+        "won": 5,
+        "draw": 3,
+        "lost": 5,
+        "gf": 20,
+        "ga": 18,
+        "points": 18
+      },
+      {
+        "pos": 10,
+        "team": "FC Famalicão",
+        "played": 13,
+        "won": 4,
+        "draw": 4,
+        "lost": 5,
+        "gf": 18,
+        "ga": 19,
+        "points": 16
+      },
+      {
+        "pos": 11,
+        "team": "CF Estrela da Amadora",
+        "played": 13,
+        "won": 3,
+        "draw": 5,
+        "lost": 5,
+        "gf": 19,
+        "ga": 23,
+        "points": 14
+      },
+      {
+        "pos": 12,
+        "team": "Moreirense FC",
+        "played": 13,
+        "won": 4,
+        "draw": 2,
+        "lost": 7,
+        "gf": 15,
+        "ga": 24,
+        "points": 14
+      },
+      {
+        "pos": 13,
+        "team": "CD Nacional",
+        "played": 13,
+        "won": 4,
+        "draw": 1,
+        "lost": 8,
+        "gf": 13,
+        "ga": 24,
+        "points": 13
+      },
+      {
+        "pos": 14,
+        "team": "Vitória SC",
+        "played": 13,
+        "won": 2,
+        "draw": 5,
+        "lost": 6,
+        "gf": 12,
+        "ga": 13,
+        "points": 11
+      },
+      {
+        "pos": 15,
+        "team": "Casa Pia AC",
+        "played": 13,
+        "won": 2,
+        "draw": 4,
+        "lost": 7,
+        "gf": 9,
+        "ga": 23,
+        "points": 10
+      },
+      {
+        "pos": 16,
+        "team": "Rio Ave FC",
+        "played": 13,
+        "won": 2,
+        "draw": 3,
+        "lost": 8,
+        "gf": 11,
+        "ga": 26,
+        "points": 9
+      },
+      {
+        "pos": 17,
+        "team": "CS Marítimo",
+        "played": 12,
+        "won": 2,
+        "draw": 2,
+        "lost": 8,
+        "gf": 12,
+        "ga": 26,
+        "points": 8
+      },
+      {
+        "pos": 18,
+        "team": "GD Estoril Praia",
+        "played": 12,
+        "won": 0,
+        "draw": 3,
+        "lost": 9,
+        "gf": 6,
+        "ga": 23,
+        "points": 3
+      }
+    ]
+  },
+  "top_scorers": {
+    "Лига Португалии": [
+      {
+        "player": "Vangelis Pavlidis",
+        "team": "Sport Lisboa e Benfica",
+        "goals": 16
+      },
+      {
+        "player": "Luis Suárez",
+        "team": "Sporting Clube de Portugal",
+        "goals": 9
+      },
+      {
+        "player": "Gianluca Prestianni",
+        "team": "Sport Lisboa e Benfica",
+        "goals": 8
+      },
+      {
+        "player": "Georgios Koutsias",
+        "team": "FC Famalicão",
+        "goals": 7
+      },
+      {
+        "player": "Gabriel Veiga",
+        "team": "FC Porto",
+        "goals": 7
+      }
+    ]
+  },
+  "errors": [],
+  "window": {
+    "from": "2026-12-07",
+    "to": "2026-12-15"
+  }
+}
