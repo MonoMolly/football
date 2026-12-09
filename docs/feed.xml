@@ -14,6 +14,17 @@
     <itunes:block>Yes</itunes:block>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Спортинг сыграл вничью в Риме! Футбольное утро, 9 декабря</title>
+      <description>Ничья Спортинга с Ромой, вечером Порту играет в Ливерпуле, пять голов Славии в Мюнхене, викторина «Правда или выдумка» и факт про два мяча в одном финале.</description>
+      <itunes:summary>Ничья Спортинга с Ромой, вечером Порту играет в Ливерпуле, пять голов Славии в Мюнхене, викторина «Правда или выдумка» и факт про два мяча в одном финале.</itunes:summary>
+      <enclosure url="https://monomolly.github.io/football/episodes/2026-12-09.mp3?v=4591430" length="4591430" type="audio/mpeg"/>
+      <guid isPermaLink="false">futbolnoe-utro-2026-12-09-4591430</guid>
+      <pubDate>Wed, 09 Dec 2026 06:00:00 +0000</pubDate>
+      <itunes:duration>382</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
       <title>Спортинг едет в Рим! Футбольное утро, 8 декабря</title>
       <description>Сегодня Спортинг играет с Ромой в Лиге чемпионов. Шесть голов Севильи, победа Алверки, викторина и факт о самом большом стадионе.</description>
       <itunes:summary>Сегодня Спортинг играет с Ромой в Лиге чемпионов. Шесть голов Севильи, победа Алверки, викторина и факт о самом большом стадионе.</itunes:summary>
