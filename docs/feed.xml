@@ -14,6 +14,17 @@
     <itunes:block>Yes</itunes:block>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Порту победил в Ливерпуле! Футбольное утро, 10 декабря</title>
+      <description>Историческая победа Порту на Энфилде, шесть голов в Лондоне, Роналду и Саудовская лига, загадка про футболиста, игра «Посчитай вместе с Валерчиком» и факт про чёрно-белый мяч.</description>
+      <itunes:summary>Историческая победа Порту на Энфилде, шесть голов в Лондоне, Роналду и Саудовская лига, загадка про футболиста, игра «Посчитай вместе с Валерчиком» и факт про чёрно-белый мяч.</itunes:summary>
+      <enclosure url="https://monomolly.github.io/football/episodes/2026-12-10.mp3?v=4799573" length="4799573" type="audio/mpeg"/>
+      <guid isPermaLink="false">futbolnoe-utro-2026-12-10-4799573</guid>
+      <pubDate>Thu, 10 Dec 2026 06:00:00 +0000</pubDate>
+      <itunes:duration>399</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
       <title>Спортинг сыграл вничью в Риме! Футбольное утро, 9 декабря</title>
       <description>Ничья Спортинга с Ромой, вечером Порту играет в Ливерпуле, пять голов Славии в Мюнхене, викторина «Правда или выдумка» и факт про два мяча в одном финале.</description>
       <itunes:summary>Ничья Спортинга с Ромой, вечером Порту играет в Ливерпуле, пять голов Славии в Мюнхене, викторина «Правда или выдумка» и факт про два мяча в одном финале.</itunes:summary>
