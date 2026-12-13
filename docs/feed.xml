@@ -14,6 +14,17 @@
     <itunes:block>Yes</itunes:block>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Спортинг забил четыре! Футбольное утро, 13 декабря</title>
+      <description>Разгром от Спортинга в Барселуше, Роналду снова забивает, первая победа Эшторила, загадка про футболиста, игра «Вспомни выпуск» и факт про судейский свисток.</description>
+      <itunes:summary>Разгром от Спортинга в Барселуше, Роналду снова забивает, первая победа Эшторила, загадка про футболиста, игра «Вспомни выпуск» и факт про судейский свисток.</itunes:summary>
+      <enclosure url="https://monomolly.github.io/football/episodes/2026-12-13.mp3?v=5018375" length="5018375" type="audio/mpeg"/>
+      <guid isPermaLink="false">futbolnoe-utro-2026-12-13-5018375</guid>
+      <pubDate>Sun, 13 Dec 2026 06:00:00 +0000</pubDate>
+      <itunes:duration>418</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
       <title>Спортинг играет сегодня! Футбольное утро, 12 декабря</title>
       <description>Спортинг сегодня вечером в гостях у Жил Висенте, ничья Аруки, приключения Аль-Хиляля и Роналду, загадка про футболиста, игра «Правда или выдумка» и факт про самый старый футбольный клуб.</description>
       <itunes:summary>Спортинг сегодня вечером в гостях у Жил Висенте, ничья Аруки, приключения Аль-Хиляля и Роналду, загадка про футболиста, игра «Правда или выдумка» и факт про самый старый футбольный клуб.</itunes:summary>
