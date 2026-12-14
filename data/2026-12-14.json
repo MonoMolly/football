@@ -1,0 +1,1521 @@
+{
+  "episode_date": "2026-12-14",
+  "results_date": "2026-12-13",
+  "generated_at": "2026-12-14T05:25:31+00:00",
+  "favorites": [
+    "Sporting CP",
+    "FC Porto"
+  ],
+  "results": {
+    "espn": [
+      {
+        "competition": "Лига Португалии",
+        "local_time": "2026-12-13T15:30Z",
+        "status": "Full Time",
+        "completed": true,
+        "home": "Casa Pia",
+        "away": "C.D. Nacional",
+        "score": {
+          "home": "0",
+          "away": "1"
+        },
+        "venue": "Estádio Municipal de Rio Maior",
+        "events": [
+          {
+            "minute": "45'",
+            "team": "C.D. Nacional",
+            "player": "Markus Jensen",
+            "type": "Goal",
+            "detail": "Goal"
+          }
+        ]
+      },
+      {
+        "competition": "Лига Португалии",
+        "local_time": "2026-12-13T15:30Z",
+        "status": "Full Time",
+        "completed": true,
+        "home": "Moreirense",
+        "away": "FC Famalicao",
+        "score": {
+          "home": "2",
+          "away": "2"
+        },
+        "venue": "Estádio Comendador Joaquim de Almeida Freitas",
+        "events": [
+          {
+            "minute": "9'",
+            "team": "Moreirense",
+            "player": "Songa Chipyoka",
+            "type": "Goal",
+            "detail": "Goal"
+          },
+          {
+            "minute": "11'",
+            "team": "FC Famalicao",
+            "player": "Georgios Koutsias",
+            "type": "Goal",
+            "detail": "Goal - Header"
+          },
+          {
+            "minute": "45'+2'",
+            "team": "Moreirense",
+            "player": "Leonardo Vonic",
+            "type": "Goal",
+            "detail": "Goal"
+          },
+          {
+            "minute": "59'",
+            "team": "FC Famalicao",
+            "player": "Víctor Rofino",
+            "type": "Goal",
+            "detail": "Goal - Header"
+          }
+        ]
+      },
+      {
+        "competition": "Лига Португалии",
+        "local_time": "2026-12-13T18:00Z",
+        "status": "Full Time",
+        "completed": true,
+        "home": "Vitória de Guimaraes",
+        "away": "Alverca",
+        "score": {
+          "home": "2",
+          "away": "1"
+        },
+        "venue": "Estádio D. Afonso Henriques",
+        "events": [
+          {
+            "minute": "10'",
+            "team": "Vitória de Guimaraes",
+            "player": "Gonçalo Nogueira",
+            "type": "Goal",
+            "detail": "Goal"
+          },
+          {
+            "minute": "37'",
+            "team": "Vitória de Guimaraes",
+            "player": "Samu",
+            "type": "Goal",
+            "detail": "Goal"
+          },
+          {
+            "minute": "52'",
+            "team": "Alverca",
+            "player": "Dawda Camara",
+            "type": "Goal",
+            "detail": "Goal"
+          },
+          {
+            "minute": "90'+7'",
+            "team": "Vitória de Guimaraes",
+            "player": "Matija Mitrovic",
+            "type": "Card",
+            "detail": "Red Card"
+          }
+        ]
+      },
+      {
+        "competition": "Лига Португалии",
+        "local_time": "2026-12-13T20:30Z",
+        "status": "Full Time",
+        "completed": true,
+        "home": "FC Porto",
+        "away": "Estrela",
+        "score": {
+          "home": "3",
+          "away": "2"
+        },
+        "venue": "Estádio do Dragão",
+        "events": [
+          {
+            "minute": "30'",
+            "team": "Estrela",
+            "player": "Kevin Höög Jansson",
+            "type": "Goal",
+            "detail": "Goal"
+          },
+          {
+            "minute": "39'",
+            "team": "FC Porto",
+            "player": "Victor Froholdt",
+            "type": "Goal",
+            "detail": "Goal - Header"
+          },
+          {
+            "minute": "48'",
+            "team": "FC Porto",
+            "player": "Victor Froholdt",
+            "type": "Goal",
+            "detail": "Goal"
+          },
+          {
+            "minute": "67'",
+            "team": "Estrela",
+            "player": "Ianis Stoica",
+            "type": "Goal",
+            "detail": "Goal"
+          },
+          {
+            "minute": "85'",
+            "team": "FC Porto",
+            "player": "Samu Aghehowa",
+            "type": "Goal",
+            "detail": "Goal"
+          }
+        ]
+      },
+      {
+        "competition": "Ла Лига (Испания)",
+        "local_time": "2026-12-13T13:00Z",
+        "status": "Full Time",
+        "completed": true,
+        "home": "Atlético Madrid",
+        "away": "Valencia",
+        "score": {
+          "home": "2",
+          "away": "2"
+        },
+        "venue": "Riyadh Air Metropolitano",
+        "events": [
+          {
+            "minute": "18'",
+            "team": "Atlético Madrid",
+            "player": "Copete",
+            "type": "Goal",
+            "detail": "Own Goal (автогол)"
+          },
+          {
+            "minute": "29'",
+            "team": "Valencia",
+            "player": "Umar Sadiq",
+            "type": "Goal",
+            "detail": "Goal"
+          },
+          {
+            "minute": "34'",
+            "team": "Atlético Madrid",
+            "player": "Alejandro Grimaldo",
+            "type": "Goal",
+            "detail": "Goal - Free-kick"
+          },
+          {
+            "minute": "44'",
+            "team": "Valencia",
+            "player": "Arnaut Danjuma",
+            "type": "Goal",
+            "detail": "Goal"
+          },
+          {
+            "minute": "87'",
+            "team": "Valencia",
+            "player": "Hugo Duro",
+            "type": "Card",
+            "detail": "Red Card"
+          }
+        ]
+      },
+      {
+        "competition": "Ла Лига (Испания)",
+        "local_time": "2026-12-13T15:15Z",
+        "status": "Full Time",
+        "completed": true,
+        "home": "Deportivo",
+        "away": "Athletic Club",
+        "score": {
+          "home": "1",
+          "away": "1"
+        },
+        "venue": "Riazor",
+        "events": [
+          {
+            "minute": "19'",
+            "team": "Deportivo",
+            "player": "Bil Nsongo",
+            "type": "Goal",
+            "detail": "Goal"
+          },
+          {
+            "minute": "85'",
+            "team": "Athletic Club",
+            "player": "Diego Villares",
+            "type": "Goal",
+            "detail": "Own Goal (автогол)"
+          }
+        ]
+      },
+      {
+        "competition": "Ла Лига (Испания)",
+        "local_time": "2026-12-13T17:30Z",
+        "status": "Full Time",
+        "completed": true,
+        "home": "Real Sociedad",
+        "away": "Getafe",
+        "score": {
+          "home": "2",
+          "away": "0"
+        },
+        "venue": "Reale Arena",
+        "events": [
+          {
+            "minute": "36'",
+            "team": "Real Sociedad",
+            "player": "Carlos Soler",
+            "type": "Goal",
+            "detail": "Goal"
+          },
+          {
+            "minute": "63'",
+            "team": "Real Sociedad",
+            "player": "Mikel Oyarzabal",
+            "type": "Goal",
+            "detail": "Penalty - Scored (пенальти)"
+          },
+          {
+            "minute": "88'",
+            "team": "Getafe",
+            "player": "Davinchi",
+            "type": "Card",
+            "detail": "Red Card"
+          }
+        ]
+      },
+      {
+        "competition": "Ла Лига (Испания)",
+        "local_time": "2026-12-13T20:00Z",
+        "status": "Full Time",
+        "completed": true,
+        "home": "Real Madrid",
+        "away": "Osasuna",
+        "score": {
+          "home": "5",
+          "away": "0"
+        },
+        "venue": "Santiago Bernabéu",
+        "events": [
+          {
+            "minute": "23'",
+            "team": "Real Madrid",
+            "player": "Kylian Mbappé",
+            "type": "Goal",
+            "detail": "Penalty - Scored (пенальти)"
+          },
+          {
+            "minute": "51'",
+            "team": "Real Madrid",
+            "player": "Bernardo Silva",
+            "type": "Goal",
+            "detail": "Goal"
+          },
+          {
+            "minute": "69'",
+            "team": "Real Madrid",
+            "player": "Arda Güler",
+            "type": "Goal",
+            "detail": "Goal"
+          },
+          {
+            "minute": "77'",
+            "team": "Real Madrid",
+            "player": "Vinícius Júnior",
+            "type": "Goal",
+            "detail": "Goal"
+          },
+          {
+            "minute": "87'",
+            "team": "Real Madrid",
+            "player": "Carlos Espí",
+            "type": "Goal",
+            "detail": "Goal"
+          }
+        ]
+      },
+      {
+        "competition": "АПЛ (Англия)",
+        "local_time": "2026-12-13T14:00Z",
+        "status": "Full Time",
+        "completed": true,
+        "home": "Arsenal",
+        "away": "AFC Bournemouth",
+        "score": {
+          "home": "4",
+          "away": "1"
+        },
+        "venue": "Emirates Stadium",
+        "events": [
+          {
+            "minute": "9'",
+            "team": "Arsenal",
+            "player": "Kai Havertz",
+            "type": "Goal",
+            "detail": "Penalty - Scored (пенальти)"
+          },
+          {
+            "minute": "32'",
+            "team": "AFC Bournemouth",
+            "player": "James Hill",
+            "type": "Goal",
+            "detail": "Goal - Header"
+          },
+          {
+            "minute": "52'",
+            "team": "Arsenal",
+            "player": "Martin Ødegaard",
+            "type": "Goal",
+            "detail": "Penalty - Scored (пенальти)"
+          },
+          {
+            "minute": "56'",
+            "team": "Arsenal",
+            "player": "Bruno Guimarães",
+            "type": "Goal",
+            "detail": "Goal"
+          },
+          {
+            "minute": "75'",
+            "team": "Arsenal",
+            "player": "Martin Ødegaard",
+            "type": "Goal",
+            "detail": "Goal"
+          }
+        ]
+      },
+      {
+        "competition": "АПЛ (Англия)",
+        "local_time": "2026-12-13T14:00Z",
+        "status": "Full Time",
+        "completed": true,
+        "home": "Brighton & Hove Albion",
+        "away": "Everton",
+        "score": {
+          "home": "2",
+          "away": "1"
+        },
+        "venue": "American Express Stadium",
+        "events": [
+          {
+            "minute": "21'",
+            "team": "Brighton & Hove Albion",
+            "player": "Pascal Gross",
+            "type": "Goal",
+            "detail": "Goal"
+          },
+          {
+            "minute": "61'",
+            "team": "Brighton & Hove Albion",
+            "player": "Charalambos Kostoulas",
+            "type": "Goal",
+            "detail": "Goal"
+          },
+          {
+            "minute": "72'",
+            "team": "Everton",
+            "player": "Tyler Dibling",
+            "type": "Goal",
+            "detail": "Goal"
+          }
+        ]
+      },
+      {
+        "competition": "АПЛ (Англия)",
+        "local_time": "2026-12-13T14:00Z",
+        "status": "Full Time",
+        "completed": true,
+        "home": "Sunderland",
+        "away": "Nottingham Forest",
+        "score": {
+          "home": "2",
+          "away": "2"
+        },
+        "venue": "Stadium of Light",
+        "events": [
+          {
+            "minute": "4'",
+            "team": "Sunderland",
+            "player": "Wilson Isidor",
+            "type": "Goal",
+            "detail": "Goal"
+          },
+          {
+            "minute": "45'+2'",
+            "team": "Nottingham Forest",
+            "player": "Dan Ndoye",
+            "type": "Goal",
+            "detail": "Goal"
+          },
+          {
+            "minute": "52'",
+            "team": "Nottingham Forest",
+            "player": "Liam Delap",
+            "type": "Goal",
+            "detail": "Goal"
+          },
+          {
+            "minute": "61'",
+            "team": "Sunderland",
+            "player": "Luke O'Nien",
+            "type": "Goal",
+            "detail": "Goal"
+          }
+        ]
+      },
+      {
+        "competition": "АПЛ (Англия)",
+        "local_time": "2026-12-13T16:30Z",
+        "status": "Full Time",
+        "completed": true,
+        "home": "Coventry City",
+        "away": "Aston Villa",
+        "score": {
+          "home": "0",
+          "away": "6"
+        },
+        "venue": "Coventry Building Society Arena",
+        "events": [
+          {
+            "minute": "13'",
+            "team": "Aston Villa",
+            "player": "Nicolas Jackson",
+            "type": "Goal",
+            "detail": "Goal"
+          },
+          {
+            "minute": "18'",
+            "team": "Aston Villa",
+            "player": "Johan Manzambi",
+            "type": "Goal",
+            "detail": "Goal"
+          },
+          {
+            "minute": "49'",
+            "team": "Aston Villa",
+            "player": "Nicolas Jackson",
+            "type": "Goal",
+            "detail": "Goal"
+          },
+          {
+            "minute": "78'",
+            "team": "Aston Villa",
+            "player": "Alysson",
+            "type": "Goal",
+            "detail": "Goal"
+          },
+          {
+            "minute": "80'",
+            "team": "Aston Villa",
+            "player": "Alysson",
+            "type": "Goal",
+            "detail": "Goal"
+          },
+          {
+            "minute": "89'",
+            "team": "Aston Villa",
+            "player": "Nicolas Jackson",
+            "type": "Goal",
+            "detail": "Goal"
+          }
+        ]
+      },
+      {
+        "competition": "АПЛ (Англия)",
+        "local_time": "2026-12-13T19:00Z",
+        "status": "Full Time",
+        "completed": true,
+        "home": "Crystal Palace",
+        "away": "Manchester United",
+        "score": {
+          "home": "2",
+          "away": "1"
+        },
+        "venue": "Selhurst Park",
+        "events": [
+          {
+            "minute": "35'",
+            "team": "Crystal Palace",
+            "player": "Jean-Philippe Mateta",
+            "type": "Goal",
+            "detail": "Goal"
+          },
+          {
+            "minute": "59'",
+            "team": "Crystal Palace",
+            "player": "Jean-Philippe Mateta",
+            "type": "Goal",
+            "detail": "Goal"
+          },
+          {
+            "minute": "81'",
+            "team": "Manchester United",
+            "player": "Bryan Mbeumo",
+            "type": "Goal",
+            "detail": "Goal"
+          }
+        ]
+      }
+    ],
+    "football_data": [],
+    "api_football": []
+  },
+  "upcoming": {
+    "football_data": [
+      {
+        "competition": "Primeira Liga",
+        "stage": "REGULAR_SEASON",
+        "matchday": 15,
+        "utc": "2026-12-22T20:45:00Z",
+        "status": "TIMED",
+        "home": "Sporting Clube de Portugal",
+        "away": "GD Estoril Praia",
+        "score": {
+          "home": null,
+          "away": null
+        },
+        "goals": []
+      },
+      {
+        "competition": "Primeira Liga",
+        "stage": "REGULAR_SEASON",
+        "matchday": 16,
+        "utc": "2026-12-29T20:45:00Z",
+        "status": "TIMED",
+        "home": "Sport Lisboa e Benfica",
+        "away": "Sporting Clube de Portugal",
+        "score": {
+          "home": null,
+          "away": null
+        },
+        "goals": []
+      },
+      {
+        "competition": "Primeira Liga",
+        "stage": "REGULAR_SEASON",
+        "matchday": 15,
+        "utc": "2026-12-21T20:45:00Z",
+        "status": "TIMED",
+        "home": "FC Famalicão",
+        "away": "FC Porto",
+        "score": {
+          "home": null,
+          "away": null
+        },
+        "goals": []
+      },
+      {
+        "competition": "Primeira Liga",
+        "stage": "REGULAR_SEASON",
+        "matchday": 16,
+        "utc": "2026-12-28T20:45:00Z",
+        "status": "TIMED",
+        "home": "FC Porto",
+        "away": "CD Nacional",
+        "score": {
+          "home": null,
+          "away": null
+        },
+        "goals": []
+      }
+    ],
+    "api_football": []
+  },
+  "next_days_espn": [
+    {
+      "competition": "Лига Португалии",
+      "local_time": "2026-12-14T20:15Z",
+      "status": "Scheduled",
+      "completed": false,
+      "home": "Benfica",
+      "away": "Braga",
+      "score": {
+        "home": "0",
+        "away": "0"
+      },
+      "venue": "Estádio da Luz",
+      "events": []
+    },
+    {
+      "competition": "Лига конференций",
+      "local_time": "2026-12-17T20:00Z",
+      "status": "Scheduled",
+      "completed": false,
+      "home": "Ajax Amsterdam",
+      "away": "Getafe",
+      "score": {
+        "home": "0",
+        "away": "0"
+      },
+      "venue": "Johan Cruijff Arena",
+      "events": []
+    },
+    {
+      "competition": "Лига конференций",
+      "local_time": "2026-12-17T20:00Z",
+      "status": "Scheduled",
+      "completed": false,
+      "home": "AS Monaco",
+      "away": "Lincoln Red Imps",
+      "score": {
+        "home": "0",
+        "away": "0"
+      },
+      "venue": "Stade Louis II",
+      "events": []
+    },
+    {
+      "competition": "Лига конференций",
+      "local_time": "2026-12-17T20:00Z",
+      "status": "Scheduled",
+      "completed": false,
+      "home": "Atalanta",
+      "away": "Mjällby AIF",
+      "score": {
+        "home": "0",
+        "away": "0"
+      },
+      "venue": "New Balance Arena",
+      "events": []
+    },
+    {
+      "competition": "Лига конференций",
+      "local_time": "2026-12-17T20:00Z",
+      "status": "Scheduled",
+      "completed": false,
+      "home": "Borac Banja Luka",
+      "away": "Riga FC",
+      "score": {
+        "home": "0",
+        "away": "0"
+      },
+      "venue": "Gradski Stadion Banja Luka",
+      "events": []
+    },
+    {
+      "competition": "Лига конференций",
+      "local_time": "2026-12-17T20:00Z",
+      "status": "Scheduled",
+      "completed": false,
+      "home": "Braga",
+      "away": "Egnatia",
+      "score": {
+        "home": "0",
+        "away": "0"
+      },
+      "venue": "Estádio Municipal de Braga",
+      "events": []
+    },
+    {
+      "competition": "Лига конференций",
+      "local_time": "2026-12-17T20:00Z",
+      "status": "Scheduled",
+      "completed": false,
+      "home": "CSKA Sofia",
+      "away": "FC Thun",
+      "score": {
+        "home": "0",
+        "away": "0"
+      },
+      "venue": "Balgarska Armia Stadium",
+      "events": []
+    },
+    {
+      "competition": "Лига конференций",
+      "local_time": "2026-12-17T20:00Z",
+      "status": "Scheduled",
+      "completed": false,
+      "home": "FC Lugano",
+      "away": "Sint-Truidense",
+      "score": {
+        "home": "0",
+        "away": "0"
+      },
+      "venue": "AIL Arena",
+      "events": []
+    },
+    {
+      "competition": "Лига конференций",
+      "local_time": "2026-12-17T20:00Z",
+      "status": "Scheduled",
+      "completed": false,
+      "home": "FC Midtjylland",
+      "away": "Hajduk Split",
+      "score": {
+        "home": "0",
+        "away": "0"
+      },
+      "venue": "MCH Arena",
+      "events": []
+    },
+    {
+      "competition": "Лига конференций",
+      "local_time": "2026-12-17T20:00Z",
+      "status": "Scheduled",
+      "completed": false,
+      "home": "FC Nordsjælland",
+      "away": "KuPS Kuopio",
+      "score": {
+        "home": "0",
+        "away": "0"
+      },
+      "venue": "Right to Dream Park",
+      "events": []
+    },
+    {
+      "competition": "Лига конференций",
+      "local_time": "2026-12-17T20:00Z",
+      "status": "Scheduled",
+      "completed": false,
+      "home": "FC Twente",
+      "away": "Kairat Almaty",
+      "score": {
+        "home": "0",
+        "away": "0"
+      },
+      "venue": "De Grolsch Veste",
+      "events": []
+    },
+    {
+      "competition": "Лига конференций",
+      "local_time": "2026-12-17T20:00Z",
+      "status": "Scheduled",
+      "completed": false,
+      "home": "Inter D'Escaldes",
+      "away": "AGF",
+      "score": {
+        "home": "0",
+        "away": "0"
+      },
+      "venue": "Estadi de la FAF d'Encamp",
+      "events": []
+    },
+    {
+      "competition": "Лига конференций",
+      "local_time": "2026-12-17T20:00Z",
+      "status": "Scheduled",
+      "completed": false,
+      "home": "Jablonec",
+      "away": "Iberia 1999",
+      "score": {
+        "home": "0",
+        "away": "0"
+      },
+      "venue": "Stadion Strelnice",
+      "events": []
+    },
+    {
+      "competition": "Лига конференций",
+      "local_time": "2026-12-17T20:00Z",
+      "status": "Scheduled",
+      "completed": false,
+      "home": "KAA Gent",
+      "away": "SK Brann",
+      "score": {
+        "home": "0",
+        "away": "0"
+      },
+      "venue": "Ghelamco Arena",
+      "events": []
+    },
+    {
+      "competition": "Лига конференций",
+      "local_time": "2026-12-17T20:00Z",
+      "status": "Scheduled",
+      "completed": false,
+      "home": "Kauno Zalgiris",
+      "away": "SC Freiburg",
+      "score": {
+        "home": "0",
+        "away": "0"
+      },
+      "venue": "S. Darius and S. Gireno Stadium",
+      "events": []
+    },
+    {
+      "competition": "Лига конференций",
+      "local_time": "2026-12-17T20:00Z",
+      "status": "Scheduled",
+      "completed": false,
+      "home": "Pafos",
+      "away": "Heart of Midlothian",
+      "score": {
+        "home": "0",
+        "away": "0"
+      },
+      "venue": "Alphamega Stadium",
+      "events": []
+    },
+    {
+      "competition": "Лига конференций",
+      "local_time": "2026-12-17T20:00Z",
+      "status": "Scheduled",
+      "completed": false,
+      "home": "Panathinaikos",
+      "away": "Brighton & Hove Albion",
+      "score": {
+        "home": "0",
+        "away": "0"
+      },
+      "venue": "Athens Olympic Stadium",
+      "events": []
+    },
+    {
+      "competition": "Лига конференций",
+      "local_time": "2026-12-17T20:00Z",
+      "status": "Scheduled",
+      "completed": false,
+      "home": "Red Star Belgrade",
+      "away": "Trabzonspor",
+      "score": {
+        "home": "0",
+        "away": "0"
+      },
+      "venue": "Rajko Mitic Stadium",
+      "events": []
+    },
+    {
+      "competition": "Лига конференций",
+      "local_time": "2026-12-17T20:00Z",
+      "status": "Scheduled",
+      "completed": false,
+      "home": "Universitatea Craiova",
+      "away": "F.C. København",
+      "score": {
+        "home": "0",
+        "away": "0"
+      },
+      "venue": "Stadionul Ion Oblemenco",
+      "events": []
+    },
+    {
+      "competition": "Кубок Португалии",
+      "local_time": "2026-12-16T14:00Z",
+      "status": "Scheduled",
+      "completed": false,
+      "home": "Vianense",
+      "away": "Mafra",
+      "score": {
+        "home": "0",
+        "away": "0"
+      },
+      "venue": "Estádio Dr. José de Matos",
+      "events": []
+    },
+    {
+      "competition": "Кубок Португалии",
+      "local_time": "2026-12-16T18:00Z",
+      "status": "Scheduled",
+      "completed": false,
+      "home": "Maritimo",
+      "away": "Lusitania",
+      "score": {
+        "home": "0",
+        "away": "0"
+      },
+      "venue": "Estádio do Marítimo",
+      "events": []
+    },
+    {
+      "competition": "Кубок Португалии",
+      "local_time": "2026-12-16T20:45Z",
+      "status": "Scheduled",
+      "completed": false,
+      "home": "Sporting CP",
+      "away": "Atlético CP",
+      "score": {
+        "home": "0",
+        "away": "0"
+      },
+      "venue": "Estádio José Alvalade",
+      "events": []
+    },
+    {
+      "competition": "Кубок Португалии",
+      "local_time": "2026-12-17T19:00Z",
+      "status": "Scheduled",
+      "completed": false,
+      "home": "Uniao Leiria",
+      "away": "FC Porto",
+      "score": {
+        "home": "0",
+        "away": "0"
+      },
+      "venue": "Estádio Dr. Magalhaes Pessoa",
+      "events": []
+    },
+    {
+      "competition": "Кубок Португалии",
+      "local_time": "2026-12-17T20:45Z",
+      "status": "Scheduled",
+      "completed": false,
+      "home": "Benfica",
+      "away": "Tondela",
+      "score": {
+        "home": "0",
+        "away": "0"
+      },
+      "venue": "Estádio da Luz",
+      "events": []
+    },
+    {
+      "competition": "Ла Лига (Испания)",
+      "local_time": "2026-12-14T20:00Z",
+      "status": "Scheduled",
+      "completed": false,
+      "home": "Espanyol",
+      "away": "Celta Vigo",
+      "score": {
+        "home": "0",
+        "away": "0"
+      },
+      "venue": "RCDE Stadium",
+      "events": []
+    },
+    {
+      "competition": "АПЛ (Англия)",
+      "local_time": "2026-12-14T20:00Z",
+      "status": "Scheduled",
+      "completed": false,
+      "home": "Hull City",
+      "away": "Tottenham Hotspur",
+      "score": {
+        "home": "0",
+        "away": "0"
+      },
+      "venue": "The MKM Stadium",
+      "events": []
+    },
+    {
+      "competition": "Саудовская Про-лига (там играет Роналду, Аль-Наср)",
+      "local_time": "2026-12-15T14:50Z",
+      "status": "Scheduled",
+      "completed": false,
+      "home": "Al Hazem",
+      "away": "Al Qadsiah",
+      "score": {
+        "home": "0",
+        "away": "0"
+      },
+      "venue": "Al-Hazm Club Stadium",
+      "events": []
+    },
+    {
+      "competition": "Саудовская Про-лига (там играет Роналду, Аль-Наср)",
+      "local_time": "2026-12-15T17:30Z",
+      "status": "Scheduled",
+      "completed": false,
+      "home": "Al Ahli",
+      "away": "Al Ettifaq",
+      "score": {
+        "home": "0",
+        "away": "0"
+      },
+      "venue": "Prince Abdullah Al-Faisal Stadium",
+      "events": []
+    },
+    {
+      "competition": "Саудовская Про-лига (там играет Роналду, Аль-Наср)",
+      "local_time": "2026-12-16T14:30Z",
+      "status": "Scheduled",
+      "completed": false,
+      "home": "Al Fateh",
+      "away": "Al Kholood",
+      "score": {
+        "home": "0",
+        "away": "0"
+      },
+      "venue": "Al Fateh Club Stadium",
+      "events": []
+    },
+    {
+      "competition": "Саудовская Про-лига (там играет Роналду, Аль-Наср)",
+      "local_time": "2026-12-16T14:45Z",
+      "status": "Scheduled",
+      "completed": false,
+      "home": "Al Shabab",
+      "away": "Neom SC",
+      "score": {
+        "home": "0",
+        "away": "0"
+      },
+      "venue": "Al-Shabab Club Stadium",
+      "events": []
+    },
+    {
+      "competition": "Саудовская Про-лига (там играет Роналду, Аль-Наср)",
+      "local_time": "2026-12-16T17:30Z",
+      "status": "Scheduled",
+      "completed": false,
+      "home": "Al Fayha",
+      "away": "Al Nassr",
+      "score": {
+        "home": "0",
+        "away": "0"
+      },
+      "venue": "Al Majma'a Sport City Stadium",
+      "events": []
+    },
+    {
+      "competition": "Саудовская Про-лига (там играет Роналду, Аль-Наср)",
+      "local_time": "2026-12-17T14:45Z",
+      "status": "Scheduled",
+      "completed": false,
+      "home": "Al Riyadh",
+      "away": "Al Ittihad",
+      "score": {
+        "home": "0",
+        "away": "0"
+      },
+      "venue": "Prince Faisal bin Fahd Stadium",
+      "events": []
+    },
+    {
+      "competition": "Саудовская Про-лига (там играет Роналду, Аль-Наср)",
+      "local_time": "2026-12-17T17:30Z",
+      "status": "Scheduled",
+      "completed": false,
+      "home": "Al Hilal",
+      "away": "Abha",
+      "score": {
+        "home": "0",
+        "away": "0"
+      },
+      "venue": "Kingdom Arena",
+      "events": []
+    }
+  ],
+  "standings": {
+    "Лига Португалии": [
+      {
+        "pos": 1,
+        "team": "FC Porto",
+        "played": 14,
+        "won": 13,
+        "draw": 1,
+        "lost": 0,
+        "gf": 34,
+        "ga": 9,
+        "points": 40
+      },
+      {
+        "pos": 2,
+        "team": "Sport Lisboa e Benfica",
+        "played": 13,
+        "won": 11,
+        "draw": 1,
+        "lost": 1,
+        "gf": 38,
+        "ga": 10,
+        "points": 34
+      },
+      {
+        "pos": 3,
+        "team": "Sporting Clube de Portugal",
+        "played": 14,
+        "won": 9,
+        "draw": 3,
+        "lost": 2,
+        "gf": 31,
+        "ga": 15,
+        "points": 30
+      },
+      {
+        "pos": 4,
+        "team": "CD Santa Clara",
+        "played": 14,
+        "won": 7,
+        "draw": 4,
+        "lost": 3,
+        "gf": 20,
+        "ga": 12,
+        "points": 25
+      },
+      {
+        "pos": 5,
+        "team": "FC Arouca",
+        "played": 14,
+        "won": 6,
+        "draw": 4,
+        "lost": 4,
+        "gf": 16,
+        "ga": 12,
+        "points": 22
+      },
+      {
+        "pos": 6,
+        "team": "Sporting Clube de Braga",
+        "played": 13,
+        "won": 6,
+        "draw": 3,
+        "lost": 4,
+        "gf": 17,
+        "ga": 14,
+        "points": 21
+      },
+      {
+        "pos": 7,
+        "team": "Gil Vicente FC",
+        "played": 14,
+        "won": 6,
+        "draw": 3,
+        "lost": 5,
+        "gf": 14,
+        "ga": 14,
+        "points": 21
+      },
+      {
+        "pos": 8,
+        "team": "Académico de Viseu FC",
+        "played": 14,
+        "won": 6,
+        "draw": 3,
+        "lost": 5,
+        "gf": 18,
+        "ga": 19,
+        "points": 21
+      },
+      {
+        "pos": 9,
+        "team": "FC Alverca",
+        "played": 14,
+        "won": 5,
+        "draw": 3,
+        "lost": 6,
+        "gf": 21,
+        "ga": 20,
+        "points": 18
+      },
+      {
+        "pos": 10,
+        "team": "FC Famalicão",
+        "played": 14,
+        "won": 4,
+        "draw": 5,
+        "lost": 5,
+        "gf": 20,
+        "ga": 21,
+        "points": 17
+      },
+      {
+        "pos": 11,
+        "team": "CD Nacional",
+        "played": 14,
+        "won": 5,
+        "draw": 1,
+        "lost": 8,
+        "gf": 14,
+        "ga": 24,
+        "points": 16
+      },
+      {
+        "pos": 12,
+        "team": "Moreirense FC",
+        "played": 14,
+        "won": 4,
+        "draw": 3,
+        "lost": 7,
+        "gf": 17,
+        "ga": 26,
+        "points": 15
+      },
+      {
+        "pos": 13,
+        "team": "Vitória SC",
+        "played": 14,
+        "won": 3,
+        "draw": 5,
+        "lost": 6,
+        "gf": 14,
+        "ga": 14,
+        "points": 14
+      },
+      {
+        "pos": 14,
+        "team": "CF Estrela da Amadora",
+        "played": 14,
+        "won": 3,
+        "draw": 5,
+        "lost": 6,
+        "gf": 21,
+        "ga": 26,
+        "points": 14
+      },
+      {
+        "pos": 15,
+        "team": "Rio Ave FC",
+        "played": 14,
+        "won": 3,
+        "draw": 3,
+        "lost": 8,
+        "gf": 13,
+        "ga": 27,
+        "points": 12
+      },
+      {
+        "pos": 16,
+        "team": "Casa Pia AC",
+        "played": 14,
+        "won": 2,
+        "draw": 4,
+        "lost": 8,
+        "gf": 9,
+        "ga": 24,
+        "points": 10
+      },
+      {
+        "pos": 17,
+        "team": "CS Marítimo",
+        "played": 13,
+        "won": 2,
+        "draw": 2,
+        "lost": 9,
+        "gf": 13,
+        "ga": 28,
+        "points": 8
+      },
+      {
+        "pos": 18,
+        "team": "GD Estoril Praia",
+        "played": 13,
+        "won": 1,
+        "draw": 3,
+        "lost": 9,
+        "gf": 8,
+        "ga": 23,
+        "points": 6
+      }
+    ],
+    "Саудовская Про-лига": [
+      {
+        "pos": 1,
+        "team": "Al Hilal",
+        "played": 14,
+        "won": 12,
+        "draw": 1,
+        "lost": 1,
+        "gf": 40,
+        "ga": 12,
+        "points": 37
+      },
+      {
+        "pos": 2,
+        "team": "Al Nassr",
+        "played": 15,
+        "won": 12,
+        "draw": 1,
+        "lost": 2,
+        "gf": 33,
+        "ga": 15,
+        "points": 37
+      },
+      {
+        "pos": 3,
+        "team": "Al Qadsiah",
+        "played": 15,
+        "won": 11,
+        "draw": 1,
+        "lost": 3,
+        "gf": 36,
+        "ga": 14,
+        "points": 34
+      },
+      {
+        "pos": 4,
+        "team": "Al Ahli",
+        "played": 15,
+        "won": 10,
+        "draw": 1,
+        "lost": 4,
+        "gf": 37,
+        "ga": 23,
+        "points": 31
+      },
+      {
+        "pos": 5,
+        "team": "Al Ittihad",
+        "played": 14,
+        "won": 8,
+        "draw": 5,
+        "lost": 1,
+        "gf": 25,
+        "ga": 14,
+        "points": 29
+      },
+      {
+        "pos": 6,
+        "team": "Neom SC",
+        "played": 15,
+        "won": 7,
+        "draw": 2,
+        "lost": 6,
+        "gf": 19,
+        "ga": 14,
+        "points": 23
+      },
+      {
+        "pos": 7,
+        "team": "Al Ettifaq",
+        "played": 15,
+        "won": 6,
+        "draw": 4,
+        "lost": 5,
+        "gf": 21,
+        "ga": 22,
+        "points": 22
+      },
+      {
+        "pos": 8,
+        "team": "Al Shabab",
+        "played": 14,
+        "won": 5,
+        "draw": 5,
+        "lost": 4,
+        "gf": 23,
+        "ga": 17,
+        "points": 20
+      },
+      {
+        "pos": 9,
+        "team": "Al Kholood",
+        "played": 15,
+        "won": 5,
+        "draw": 5,
+        "lost": 5,
+        "gf": 25,
+        "ga": 31,
+        "points": 20
+      },
+      {
+        "pos": 10,
+        "team": "Al Diriyah",
+        "played": 15,
+        "won": 4,
+        "draw": 5,
+        "lost": 6,
+        "gf": 13,
+        "ga": 19,
+        "points": 17
+      },
+      {
+        "pos": 11,
+        "team": "Al Khaleej",
+        "played": 15,
+        "won": 3,
+        "draw": 7,
+        "lost": 5,
+        "gf": 18,
+        "ga": 26,
+        "points": 16
+      },
+      {
+        "pos": 12,
+        "team": "Al Fayha",
+        "played": 15,
+        "won": 3,
+        "draw": 6,
+        "lost": 6,
+        "gf": 20,
+        "ga": 24,
+        "points": 15
+      },
+      {
+        "pos": 13,
+        "team": "Al Faisaly",
+        "played": 15,
+        "won": 3,
+        "draw": 5,
+        "lost": 7,
+        "gf": 19,
+        "ga": 29,
+        "points": 14
+      },
+      {
+        "pos": 14,
+        "team": "Al Hazem",
+        "played": 15,
+        "won": 3,
+        "draw": 4,
+        "lost": 8,
+        "gf": 21,
+        "ga": 25,
+        "points": 13
+      },
+      {
+        "pos": 15,
+        "team": "Al Riyadh",
+        "played": 14,
+        "won": 3,
+        "draw": 4,
+        "lost": 7,
+        "gf": 13,
+        "ga": 32,
+        "points": 13
+      },
+      {
+        "pos": 16,
+        "team": "Al Taawoun",
+        "played": 15,
+        "won": 1,
+        "draw": 6,
+        "lost": 8,
+        "gf": 9,
+        "ga": 24,
+        "points": 9
+      },
+      {
+        "pos": 17,
+        "team": "Al Fateh",
+        "played": 15,
+        "won": 2,
+        "draw": 3,
+        "lost": 10,
+        "gf": 13,
+        "ga": 30,
+        "points": 9
+      },
+      {
+        "pos": 18,
+        "team": "Abha",
+        "played": 15,
+        "won": 0,
+        "draw": 5,
+        "lost": 10,
+        "gf": 9,
+        "ga": 23,
+        "points": 5
+      }
+    ]
+  },
+  "top_scorers": {
+    "Лига Португалии": [
+      {
+        "player": "Vangelis Pavlidis",
+        "team": "Sport Lisboa e Benfica",
+        "goals": 16
+      },
+      {
+        "player": "Luis Suárez",
+        "team": "Sporting Clube de Portugal",
+        "goals": 9
+      },
+      {
+        "player": "Georgios Koutsias",
+        "team": "FC Famalicão",
+        "goals": 8
+      },
+      {
+        "player": "Gianluca Prestianni",
+        "team": "Sport Lisboa e Benfica",
+        "goals": 8
+      },
+      {
+        "player": "Barbero",
+        "team": "FC Arouca",
+        "goals": 7
+      }
+    ]
+  },
+  "errors": [],
+  "window": {
+    "from": "2026-12-13",
+    "to": "2026-12-21"
+  }
+}
