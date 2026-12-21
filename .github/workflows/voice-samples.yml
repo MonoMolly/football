@@ -13,6 +13,8 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
+      - uses: actions/cache@v4
+        with: { path: "${{ env.pythonLocation }}/lib/python3.12/site-packages/silero/model", key: silero-v5-ru }
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
       - run: |
           pip install -q torch --index-url https://download.pytorch.org/whl/cpu
