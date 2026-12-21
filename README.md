@@ -8,7 +8,7 @@
 | --- | --- | --- |
 | 02:15 и 03:40 (с опозданием GitHub) | Сбор счетов, голов, таблиц, расписания → `data/ДАТА.json` | GitHub Actions, `fetch-data.yml` |
 | 05:07 | Claude читает данные, ищет новости, пишет сценарий → `episodes/ДАТА.md` | Ежедневная задача Claude, `ROUTINE.md` |
-| сразу после | Озвучка edge-tts + заставка → `docs/episodes/ДАТА.mp3`, обновление `docs/feed.xml` | GitHub Actions, `build-episode.yml` |
+| сразу после | Озвучка Silero (запасные голоса: Edge, Piper) + заставка → `docs/episodes/ДАТА.mp3`, обновление `docs/feed.xml` | GitHub Actions, `build-episode.yml` |
 | с 05:45 | Страховка: если сценария нет, Gemini или шаблон пишет короткий выпуск | GitHub Actions, `fallback.yml` |
 
 Летом всё, что идёт по расписанию GitHub (сбор данных), происходит на час позже по местному времени, но всё равно до 05:07.

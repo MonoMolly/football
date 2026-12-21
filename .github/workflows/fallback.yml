@@ -27,8 +27,11 @@ jobs:
       - uses: actions/setup-python@v5
         if: steps.when.outputs.go
         with: { python-version: "3.12" }
+      - uses: actions/cache@v4
+        if: steps.when.outputs.go
+        with: { path: "${{ env.pythonLocation }}/lib/python3.12/site-packages/silero/model", key: silero-v5-ru }
       - if: steps.when.outputs.go
-        run: pip install -r requirements.txt && sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+        run: pip install torch --index-url https://download.pytorch.org/whl/cpu && pip install -r requirements.txt -r requirements-voice.txt && sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
       - name: Сценарий, озвучка, публикация
         if: steps.when.outputs.go
         env:

@@ -97,13 +97,13 @@ def split_segments(text: str):
         pos = 0
         for m in PAUSE_RE.finditer(para):
             chunk = para[pos:m.start()].strip()
-            if chunk:
+            if re.search(r"\w", chunk):
                 segments.append(("say", chunk))
             sec = float((m.group(1) or "2").replace(",", "."))
             segments.append(("pause", sec))
             pos = m.end()
         tail = para[pos:].strip()
-        if tail:
+        if re.search(r"\w", tail):
             segments.append(("say", tail))
             segments.append(("pause", CONFIG.get("paragraph_pause", 0.6)))
     return segments
@@ -215,13 +215,17 @@ def main():
     segments = split_segments(text)
     out = DOCS / "episodes" / f"{day}.mp3"
     print(f"Озвучиваю {path.name}: {sum(1 for k, _ in segments if k == 'say')} кусков")
-    try:
-        build_audio(segments, out, CONFIG["voice"])
-    except Exception as e:  # noqa: BLE001
-        # Основной голос (Edge) неофициальный и иногда не отвечает: тогда весь выпуск
-        # переозвучиваем запасным офлайн-голосом, чтобы он точно вышел к утру.
-        print(f"Основной голос не сработал ({type(e).__name__}: {e}), беру запасной")
-        build_audio(segments, out, CONFIG["fallback_voice"])
+    # Если голос не сработал, весь выпуск переозвучиваем следующим, чтобы он точно вышел к утру.
+    voices = [CONFIG["voice"], *CONFIG["fallback_voices"]]
+    for n, voice in enumerate(voices):
+        try:
+            build_audio(segments, out, voice)
+            print(f"Голос: {voice['engine']} {voice['name']}")
+            break
+        except Exception as e:  # noqa: BLE001
+            if n == len(voices) - 1:
+                raise
+            print(f"Голос {voice['engine']} не сработал ({type(e).__name__}: {e}), беру следующий")
 
     index_path = DOCS / "episodes.json"
     episodes = json.loads(index_path.read_text(encoding="utf-8")) if index_path.exists() else []

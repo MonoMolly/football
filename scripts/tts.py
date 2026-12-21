@@ -64,6 +64,9 @@ def _piper(text: str, out_wav: Path, voice: dict):
 def _silero(text: str, out_wav: Path, voice: dict):
     from silero import silero_tts  # noqa: PLC0415
 
+    if re.search(r"[0-9A-Za-z]", text):  # цифры и латиницу модель молча пропускает
+        raise ValueError(f"Silero не читает цифры и латиницу: {text[:60]}")
+
     if "silero" not in _loaded:
         _loaded["silero"], _ = silero_tts(language="ru", speaker=voice.get("model", "v5_ru"))
     # Ударение: у нас знак U+0301 после гласной, у Silero «+» перед ней.

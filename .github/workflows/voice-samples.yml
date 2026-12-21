@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
     inputs:
       file: { description: "Сценарий", default: "examples/vypusk.md" }
-      voices: { description: "Голоса через пробел: svetlana xenia baya kseniya", default: "svetlana" }
+      voices: { description: "Голоса через пробел: main svetlana xenia baya kseniya", default: "main" }
 permissions: { contents: write }
 jobs:
   samples:
@@ -16,7 +16,7 @@ jobs:
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
       - run: |
           pip install -q torch --index-url https://download.pytorch.org/whl/cpu
-          pip install -q silero numpy scipy -r requirements.txt
+          pip install -q -r requirements.txt -r requirements-voice.txt
       - env:
           FILE: ${{ inputs.file }}
           VOICES: ${{ inputs.voices }}

@@ -30,7 +30,9 @@ jobs:
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
-      - run: pip install -r requirements.txt
+      - uses: actions/cache@v4
+        with: { path: "${{ env.pythonLocation }}/lib/python3.12/site-packages/silero/model", key: silero-v5-ru }
+      - run: pip install torch --index-url https://download.pytorch.org/whl/cpu && pip install -r requirements.txt -r requirements-voice.txt
       - run: python scripts/build_episode.py ${{ inputs.date }}
         env:
           CHILD_NAME: ${{ secrets.CHILD_NAME }}
