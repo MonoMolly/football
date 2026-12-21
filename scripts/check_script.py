@@ -87,6 +87,7 @@ def check(day):
     prev = sorted(p for p in (ROOT / "episodes").glob("????-??-??.md") if p.stem < day)[-LOOKBACK:]
     prev += [ROOT / "examples" / "vypusk.md"]  # образец можно читать, но не переписывать
     old = set().union(*(grams(words(body(p))) for p in prev))
+    old_words = {w for p in prev for w in words(body(p))}
     for chunk in repeated(ws, old):
         errors.append(f"уже было в прошлых выпусках: «{chunk}»")
 
@@ -139,6 +140,12 @@ def check(day):
 
     if re.search(r"почему[^?]*\?\s*(\[[^\]]*\])?\s*потому что", low):
         notes.append("шутка вида «Почему? Потому что»: не чаще раза в неделю")
+    known = [k.lower() for k in json.loads((ROOT / "stress_reference.json").read_text(encoding="utf-8"))]
+    new = sorted({w for w in re.findall(r"(?<=[а-яё,] )[А-ЯЁ][а-яё]+(?:-[А-ЯЁ][а-яё]+)*", text)
+                  if sum(c in "аеёиоуыэюя" for c in w.lower()) > 1 and not any(w.lower().startswith(k) for k in known)
+                  and w.lower() not in old_words})
+    if new:
+        notes.append("новые имена без ударения в stress_reference.json: " + ", ".join(new))
     for phrase in ("вчера отдыхал", "вчера не играл", "готовится", "готовятся"):
         if phrase in low:
             notes.append(f"пустой блок? «{phrase}»")
