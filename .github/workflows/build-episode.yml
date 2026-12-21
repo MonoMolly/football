@@ -24,12 +24,15 @@ jobs:
           git checkout "${GITHUB_SHA}" -- facts_used.txt 2>/dev/null || true
           git checkout "${GITHUB_SHA}" -- quiz_used.txt 2>/dev/null || true
           git checkout "${GITHUB_SHA}" -- jokes_used.txt 2>/dev/null || true
+          git checkout "${GITHUB_SHA}" -- stress_reference.json 2>/dev/null || true
       - uses: actions/cache@v4
         with: { path: .voices, key: piper-voices-v1 }
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
-      - run: pip install -r requirements.txt
+      - uses: actions/cache@v4
+        with: { path: "${{ env.pythonLocation }}/lib/python3.12/site-packages/silero/model", key: silero-v5-ru }
+      - run: pip install torch --index-url https://download.pytorch.org/whl/cpu && pip install -r requirements.txt -r requirements-voice.txt
       - run: python scripts/build_episode.py ${{ inputs.date }}
         env:
           CHILD_NAME: ${{ secrets.CHILD_NAME }}
@@ -37,6 +40,6 @@ jobs:
         run: |
           git config user.name "podcast-bot"
           git config user.email "podcast-bot@users.noreply.github.com"
-          git add episodes facts_used.txt quiz_used.txt jokes_used.txt pronunciation.json docs
+          git add episodes facts_used.txt quiz_used.txt jokes_used.txt pronunciation.json stress_reference.json docs
           git commit -m "Выпуск $(ls episodes | tail -1 | cut -d. -f1)" || exit 0
           git pull --rebase && git push

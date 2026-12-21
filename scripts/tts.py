@@ -3,9 +3,12 @@
 Движки:
   - "piper": бесплатный офлайн-синтез (github.com/rhasspy/piper), русские голоса irina, denis, dmitri, ruslan.
     Мультяшность получается сдвигом высоты голоса через ffmpeg (pitch), без изменения темпа.
+  - "silero": бесплатный офлайн-синтез (github.com/snakers4/silero-models), голоса xenia, baya, kseniya, aidar, eugene.
+    Единственный движок, которому ударение можно указать точно.
   - "edge": онлайн-голоса Microsoft Edge через edge-tts (неофициально, может быть недоступно).
 """
 import asyncio
+import re
 import subprocess
 import time
 import urllib.request
@@ -58,6 +61,39 @@ def _piper(text: str, out_wav: Path, voice: dict):
     raw.unlink(missing_ok=True)
 
 
+def _silero(text: str, out_wav: Path, voice: dict):
+    from silero import silero_tts  # noqa: PLC0415
+
+    if re.search(r"[0-9A-Za-z]", text):  # цифры и латиницу модель молча пропускает
+        raise ValueError(f"Silero не читает цифры и латиницу: {text[:60]}")
+
+    if "silero" not in _loaded:
+        _loaded["silero"], _ = silero_tts(language="ru", speaker=voice.get("model", "v5_ru"))
+    # Ударение: у нас знак U+0301 после гласной, у Silero «+» перед ней.
+    text = re.sub("(.)\u0301", r"+\1", text)
+    # Длинный абзац читаем по частям: у модели есть предел длины.
+    chunks, cur = [], ""
+    for sentence in re.split(r"(?<=[.!?…])\s+", text):
+        if cur and len(cur) + len(sentence) > 500:
+            chunks.append(cur)
+            cur = ""
+        cur = f"{cur} {sentence}".strip()
+    chunks.append(cur)
+    raw = out_wav.with_suffix(".raw.wav")
+    with wave.open(str(raw), "wb") as wf:
+        wf.setnchannels(1)
+        wf.setsampwidth(2)
+        wf.setframerate(48000)
+        for chunk in chunks:
+            audio = _loaded["silero"].apply_tts(text=chunk, speaker=voice["name"], sample_rate=48000,
+                                                put_accent=True, put_yo=True)
+            wf.writeframes((audio.clamp(-1, 1) * 32767).short().numpy().tobytes())
+    pitch, speed = float(voice.get("pitch", 1.0)), float(voice.get("speed", 1.0))
+    ff("-i", str(raw), "-af", f"asetrate={int(48000 * pitch)},aresample=24000,atempo={speed / pitch:.4f}",
+       "-ac", "1", "-c:a", "pcm_s16le", str(out_wav))
+    raw.unlink(missing_ok=True)
+
+
 def _edge(text: str, out_wav: Path, voice: dict):
     import edge_tts  # noqa: PLC0415
 
@@ -78,7 +114,7 @@ def speak(text: str, out_wav: Path, voice: dict):
     tries = 6 if engine == "edge" else 3
     for attempt in range(tries):
         try:
-            return (_piper if engine == "piper" else _edge)(text, out_wav, voice)
+            return {"piper": _piper, "silero": _silero}.get(engine, _edge)(text, out_wav, voice)
         except Exception as e:  # noqa: BLE001
             last = e
             print(f"  повтор озвучки ({type(e).__name__}: {e})")
