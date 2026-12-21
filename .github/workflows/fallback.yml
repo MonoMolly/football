@@ -13,11 +13,13 @@ jobs:
   fallback:
     runs-on: ubuntu-latest
     steps:
-      - name: Сейчас 06:xx по местному времени?
+      - name: Уже пора (с 05:45 до 12:00 по местному времени)?
         id: when
         run: |
-          H=$(TZ=Europe/London date +%H)
-          if [ "$H" = "06" ] || [ "${{ github.event_name }}" = "workflow_dispatch" ]; then echo "go=1" >> $GITHUB_OUTPUT; fi
+          # GitHub запускает расписание с опозданием до двух часов, поэтому ждём не ровно 06 часов,
+          # а любое время с 05:45 до полудня. Если выпуск уже есть, следующий шаг просто выйдет.
+          T=$((10#$(TZ=Europe/London date +%H%M)))
+          if { [ "$T" -ge 545 ] && [ "$T" -lt 1200 ]; } || [ "${{ github.event_name }}" = "workflow_dispatch" ]; then echo "go=1" >> $GITHUB_OUTPUT; fi
       - uses: actions/checkout@v4
         if: steps.when.outputs.go
       - uses: actions/cache@v4
