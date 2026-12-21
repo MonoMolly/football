@@ -33,6 +33,29 @@ STRESS = "\u0301"
 ENDINGS = ["а", "я", "у", "ю", "е", "и", "ы", "ом", "ем", "ой", "ей", "ам", "ям", "ами", "ями", "ах", "ях", "ов", "ев", "ою", "ью", "ь"]
 
 
+def replace_stems(text: str, rules: dict) -> str:
+    """Меняет основы слов на запись для голоса.
+
+    Основа совпадает только как целое слово или со стандартным падежным окончанием:
+    «Бенфик» -> «Бенфика», «Бенфике», но «Порту» не трогает «Португалии».
+    """
+    endings = "|".join(sorted(ENDINGS, key=len, reverse=True))
+    for plain in sorted(rules, key=len, reverse=True):
+        pattern = rf"(?<![\w\u0301-]){re.escape(plain)}(?=(?:{endings})?(?![\w\u0301]))"
+        text = re.sub(pattern, rules[plain], text)
+    return text
+
+
+def for_voice(text: str, engine: str) -> str:
+    """Запись для конкретного движка: уловки для Edge другим голосам только мешают."""
+    if engine == "edge":
+        return apply_pronunciation(text)
+    text = text.replace(STRESS, "")
+    if engine == "silero":  # понимает настоящие ударения из справочника
+        return replace_stems(text, json.loads((ROOT / "stress_reference.json").read_text(encoding="utf-8")))
+    return text
+
+
 def apply_pronunciation(text: str) -> str:
     """Готовит текст для голоса Edge (Светлана).
 
@@ -46,14 +69,7 @@ def apply_pronunciation(text: str) -> str:
     path = ROOT / "pronunciation.json"
     if not path.exists():
         return text
-    rules = json.loads(path.read_text(encoding="utf-8"))
-    # Основа совпадает только как целое слово или со стандартным падежным окончанием:
-    # «Бенфик» -> «Бенфика», «Бенфике», но «Порту» не трогает «Португалии».
-    endings = "|".join(sorted(ENDINGS, key=len, reverse=True))
-    for plain in sorted(rules, key=len, reverse=True):
-        pattern = rf"(?<![\w\u0301]){re.escape(plain)}(?=(?:{endings})?(?![\w\u0301]))"
-        text = re.sub(pattern, rules[plain], text)
-    return text
+    return replace_stems(text, json.loads(path.read_text(encoding="utf-8")))
 
 
 def parse_script(path: Path):
@@ -71,7 +87,6 @@ def parse_script(path: Path):
     text = re.sub(r"<!--.*?-->", "", text, flags=re.S)
     # Обращение к слушателю хранится в секрете CHILD_NAME, в публичных текстах только {ИМЯ}.
     text = text.replace("{ИМЯ}", os.environ.get("CHILD_NAME") or "дружище")
-    text = apply_pronunciation(text)
     return meta, text.strip()
 
 
@@ -119,7 +134,7 @@ def build_audio(segments, out_mp3: Path, voice: dict):
                 silence(val, p)
             else:
                 p = tmp / f"{i:03d}.wav"
-                speak(val, p, voice)
+                speak(for_voice(val, voice.get("engine", "piper")), p, voice)
             parts.append(p)
         if jingle.exists():
             parts.append(jingle)

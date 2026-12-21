@@ -85,7 +85,8 @@ def check(day):
             errors.append(f"«{word}» {low.count(word)} раза, можно не больше {limit}")
 
     prev = sorted(p for p in (ROOT / "episodes").glob("????-??-??.md") if p.stem < day)[-LOOKBACK:]
-    old = set().union(*(grams(words(body(p))) for p in prev)) if prev else set()
+    prev += [ROOT / "examples" / "vypusk.md"]  # образец можно читать, но не переписывать
+    old = set().union(*(grams(words(body(p))) for p in prev))
     for chunk in repeated(ws, old):
         errors.append(f"уже было в прошлых выпусках: «{chunk}»")
 
