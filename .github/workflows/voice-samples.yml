@@ -16,7 +16,7 @@ jobs:
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
       - run: |
           pip install -q torch --index-url https://download.pytorch.org/whl/cpu
-          pip install -q silero numpy -r requirements.txt
+          pip install -q silero numpy scipy -r requirements.txt
       - env:
           FILE: ${{ inputs.file }}
           VOICES: ${{ inputs.voices }}
