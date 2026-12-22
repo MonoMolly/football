@@ -93,7 +93,8 @@ def _silero(text: str, out_wav: Path, voice: dict):
                                                 put_accent=True, put_yo=True)
             wf.writeframes((audio.clamp(-1, 1) * 32767).short().numpy().tobytes())
     pitch, speed = float(voice.get("pitch", 1.0)), float(voice.get("speed", 1.0))
-    # speed = pitch значит «не растягивать вовсе».
+    # speed / pitch: 1 — звук не трогаем, больше 1 — слегка ускоряем x-slow (это чисто),
+    # меньше 1 — растягиваем, и слышны искажения.
     tempo = "" if abs(speed - pitch) < 1e-6 else f",atempo={speed / pitch:.4f}"
     ff("-i", str(raw), "-af", f"asetrate={int(48000 * pitch)},aresample=24000{tempo}",
        "-ac", "1", "-c:a", "pcm_s16le", str(out_wav))

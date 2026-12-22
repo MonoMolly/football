@@ -11,7 +11,7 @@ from datetime import date, timedelta
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-WORDS_MIN, WORDS_MAX = 500, 700
+WORDS_MIN, WORDS_MAX = 450, 600
 LOOKBACK = 5        # со сколькими прошлыми выпусками сравниваем фразы
 NGRAM = 5           # столько слов подряд считается повтором
 STARS = ("Роналду", "Месси", "Холанд", "Мбаппе", "Ямаль", "Луис Суарес")

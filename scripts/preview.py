@@ -15,14 +15,6 @@ VOICES = {
     "baya": {"engine": "silero", "name": "baya", "pitch": 1.15, "speed": 1.05},
     "kseniya": {"engine": "silero", "name": "kseniya", "pitch": 1.2, "speed": 1.05},
 }
-K = {"engine": "silero", "model": "v5_ru", "name": "kseniya"}
-VOICES |= {
-    "t1": {**K, "pitch": 1.2, "speed": 1.2, "rate": "slow"},
-    "t2": {**K, "pitch": 1.12, "speed": 1.12, "rate": "slow"},
-    "t3": {**K, "pitch": 1.2, "speed": 1.2, "rate": "x-slow"},
-    "t4": {**K, "pitch": 1.12, "speed": 1.12, "rate": "x-slow"},
-}
-
 
 def main():
     _, text = parse_script(Path(sys.argv[1]))
