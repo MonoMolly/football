@@ -18,10 +18,9 @@ VOICES = {
 K = {"engine": "silero", "model": "v5_ru", "name": "kseniya"}
 VOICES |= {
     "t1": {**K, "pitch": 1.2, "speed": 1.2, "rate": "slow"},
-    "t2": {**K, "pitch": 1.2, "speed": 1.2, "rate": "slow", "sentence_pause_ms": 350},
+    "t2": {**K, "pitch": 1.12, "speed": 1.12, "rate": "slow"},
     "t3": {**K, "pitch": 1.2, "speed": 1.2, "rate": "x-slow"},
-    "t4": {**K, "pitch": 1.2, "speed": 1.2, "rate": "x-slow", "sentence_pause_ms": 250},
-    "t5": {**K, "pitch": 1.12, "speed": 1.12, "rate": "slow", "sentence_pause_ms": 300},
+    "t4": {**K, "pitch": 1.12, "speed": 1.12, "rate": "x-slow"},
 }
 
 

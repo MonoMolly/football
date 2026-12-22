@@ -72,10 +72,10 @@ def _silero(text: str, out_wav: Path, voice: dict):
         _loaded["silero"], _ = silero_tts(language="ru", speaker=voice.get("model", "v5_ru"))
     # Ударение: у нас знак U+0301 после гласной, у Silero «+» перед ней.
     text = re.sub("(.)\u0301", r"+\1", text)
-    # Длинный абзац читаем по частям: у модели есть предел длины.
+    # Абзац читаем частями: у модели есть предел длины, и в медленном темпе он наступает раньше.
     chunks, cur = [], ""
     for sentence in re.split(r"(?<=[.!?…])\s+", text):
-        if cur and len(cur) + len(sentence) > 500:
+        if cur and len(cur) + len(sentence) > 200:
             chunks.append(cur)
             cur = ""
         cur = f"{cur} {sentence}".strip()
@@ -88,10 +88,7 @@ def _silero(text: str, out_wav: Path, voice: dict):
         for chunk in chunks:
             # Темп задаём самой модели (x-slow, slow, medium): она произносит слова медленнее,
             # а растягивание готового звука (atempo) даёт слышимые искажения.
-            gap = f' <break time="{voice.get("sentence_pause_ms", 0)}ms"/> '
-            sentences = [escape(s) for s in re.split(r"(?<=[.!?…])\s+", chunk)]
-            inner = (gap if voice.get("sentence_pause_ms") else " ").join(sentences)
-            ssml = f'<speak><prosody rate="{voice.get("rate", "medium")}">{inner}</prosody></speak>'
+            ssml = f'<speak><prosody rate="{voice.get("rate", "medium")}">{escape(chunk)}</prosody></speak>'
             audio = _loaded["silero"].apply_tts(ssml_text=ssml, speaker=voice["name"], sample_rate=48000,
                                                 put_accent=True, put_yo=True)
             wf.writeframes((audio.clamp(-1, 1) * 32767).short().numpy().tobytes())
