@@ -9,9 +9,9 @@
     "engine": "silero",
     "model": "v5_ru",
     "name": "kseniya",
-    "rate": "x-slow",
-    "pitch": 1.2,
-    "speed": 1.62
+    "rate": "slow",
+    "pitch": 1.12,
+    "speed": 1.12
   },
   "paragraph_pause": 0.6,
   "keep_days": 30,
