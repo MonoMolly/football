@@ -14,6 +14,7 @@ import time
 import urllib.request
 import wave
 from pathlib import Path
+from xml.sax.saxutils import escape
 
 ROOT = Path(__file__).resolve().parent.parent
 VOICES_DIR = ROOT / ".voices"
@@ -71,10 +72,10 @@ def _silero(text: str, out_wav: Path, voice: dict):
         _loaded["silero"], _ = silero_tts(language="ru", speaker=voice.get("model", "v5_ru"))
     # Ударение: у нас знак U+0301 после гласной, у Silero «+» перед ней.
     text = re.sub("(.)\u0301", r"+\1", text)
-    # Длинный абзац читаем по частям: у модели есть предел длины.
+    # Абзац читаем частями: у модели есть предел длины, и в медленном темпе он наступает раньше.
     chunks, cur = [], ""
     for sentence in re.split(r"(?<=[.!?…])\s+", text):
-        if cur and len(cur) + len(sentence) > 500:
+        if cur and len(cur) + len(sentence) > 200:
             chunks.append(cur)
             cur = ""
         cur = f"{cur} {sentence}".strip()
@@ -85,11 +86,17 @@ def _silero(text: str, out_wav: Path, voice: dict):
         wf.setsampwidth(2)
         wf.setframerate(48000)
         for chunk in chunks:
-            audio = _loaded["silero"].apply_tts(text=chunk, speaker=voice["name"], sample_rate=48000,
+            # Темп задаём самой модели (x-slow, slow, medium): она произносит слова медленнее,
+            # а растягивание готового звука (atempo) даёт слышимые искажения.
+            ssml = f'<speak><prosody rate="{voice.get("rate", "medium")}">{escape(chunk)}</prosody></speak>'
+            audio = _loaded["silero"].apply_tts(ssml_text=ssml, speaker=voice["name"], sample_rate=48000,
                                                 put_accent=True, put_yo=True)
             wf.writeframes((audio.clamp(-1, 1) * 32767).short().numpy().tobytes())
     pitch, speed = float(voice.get("pitch", 1.0)), float(voice.get("speed", 1.0))
-    ff("-i", str(raw), "-af", f"asetrate={int(48000 * pitch)},aresample=24000,atempo={speed / pitch:.4f}",
+    # speed / pitch: 1 — звук не трогаем, больше 1 — слегка ускоряем x-slow (это чисто),
+    # меньше 1 — растягиваем, и слышны искажения.
+    tempo = "" if abs(speed - pitch) < 1e-6 else f",atempo={speed / pitch:.4f}"
+    ff("-i", str(raw), "-af", f"asetrate={int(48000 * pitch)},aresample=24000{tempo}",
        "-ac", "1", "-c:a", "pcm_s16le", str(out_wav))
     raw.unlink(missing_ok=True)
 

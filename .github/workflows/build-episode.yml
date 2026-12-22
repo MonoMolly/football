@@ -17,26 +17,36 @@ jobs:
       - uses: actions/checkout@v4
         with: { ref: main, fetch-depth: 0 }
       - name: Забрать сценарий с ветки Claude
+        id: src
         if: github.ref != 'refs/heads/main' && github.event_name == 'push'
         run: |
           git fetch origin "${GITHUB_SHA}"
           git checkout "${GITHUB_SHA}" -- episodes
+          # Пуш ветки с кодом не должен пересобирать уже вышедший выпуск.
+          if git diff --cached --quiet HEAD -- episodes; then echo "Новых сценариев нет"; echo "skip=1" >> $GITHUB_OUTPUT; exit 0; fi
           git checkout "${GITHUB_SHA}" -- facts_used.txt 2>/dev/null || true
           git checkout "${GITHUB_SHA}" -- quiz_used.txt 2>/dev/null || true
           git checkout "${GITHUB_SHA}" -- jokes_used.txt 2>/dev/null || true
           git checkout "${GITHUB_SHA}" -- stress_reference.json 2>/dev/null || true
       - uses: actions/cache@v4
+        if: steps.src.outputs.skip != '1'
         with: { path: .voices, key: piper-voices-v1 }
       - uses: actions/setup-python@v5
+        if: steps.src.outputs.skip != '1'
         with: { python-version: "3.12" }
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+        if: steps.src.outputs.skip != '1'
       - uses: actions/cache@v4
+        if: steps.src.outputs.skip != '1'
         with: { path: "${{ env.pythonLocation }}/lib/python3.12/site-packages/silero/model", key: silero-v5-ru }
       - run: pip install torch --index-url https://download.pytorch.org/whl/cpu && pip install -r requirements.txt -r requirements-voice.txt
+        if: steps.src.outputs.skip != '1'
       - run: python scripts/build_episode.py ${{ inputs.date }}
+        if: steps.src.outputs.skip != '1'
         env:
           CHILD_NAME: ${{ secrets.CHILD_NAME }}
       - name: Опубликовать
+        if: steps.src.outputs.skip != '1'
         run: |
           git config user.name "podcast-bot"
           git config user.email "podcast-bot@users.noreply.github.com"

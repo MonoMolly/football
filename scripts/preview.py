@@ -16,7 +16,6 @@ VOICES = {
     "kseniya": {"engine": "silero", "name": "kseniya", "pitch": 1.2, "speed": 1.05},
 }
 
-
 def main():
     _, text = parse_script(Path(sys.argv[1]))
     for name in sys.argv[2:] or ["main"]:
