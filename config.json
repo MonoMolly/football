@@ -6,22 +6,22 @@
     "description": "Каждое утро пять минут о футболе: матчи Спортинга и Порту, Лига Португалии, Лига чемпионов, Лига Европы, сборные, викторина и интересный факт."
   },
   "voice": {
-    "engine": "silero",
-    "model": "v5_ru",
-    "name": "kseniya",
-    "rate": "slow",
-    "pitch": 1.12,
-    "speed": 1.12
+    "engine": "edge",
+    "name": "ru-RU-SvetlanaNeural",
+    "rate": "+8%",
+    "pitch": "+30Hz"
   },
   "paragraph_pause": 0.6,
   "keep_days": 30,
   "base_url": "",
   "fallback_voices": [
     {
-      "engine": "edge",
-      "name": "ru-RU-SvetlanaNeural",
-      "rate": "+8%",
-      "pitch": "+30Hz"
+      "engine": "silero",
+      "model": "v5_ru",
+      "name": "kseniya",
+      "rate": "slow",
+      "pitch": 1.12,
+      "speed": 1.12
     },
     {
       "engine": "piper",
