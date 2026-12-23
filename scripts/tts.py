@@ -118,7 +118,7 @@ def _edge(text: str, out_wav: Path, voice: dict):
 def speak(text: str, out_wav: Path, voice: dict):
     engine = voice.get("engine", "piper")
     last = None
-    tries = 6 if engine == "edge" else 3
+    tries = 10 if engine == "edge" else 3  # Edge часто обрывает связь, но обычно со второй-третьей попытки отвечает
     for attempt in range(tries):
         try:
             return {"piper": _piper, "silero": _silero}.get(engine, _edge)(text, out_wav, voice)

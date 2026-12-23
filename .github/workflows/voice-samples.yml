@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
     inputs:
       file: { description: "Сценарий", default: "examples/vypusk.md" }
-      voices: { description: "Голоса через пробел: main svetlana xenia baya kseniya", default: "main" }
+      voices: { description: "Голоса через пробел: main backup xenia baya kseniya", default: "main" }
 permissions: { contents: write }
 jobs:
   samples:
