@@ -1,0 +1,709 @@
+{
+  "episode_date": "2026-12-25",
+  "results_date": "2026-12-24",
+  "generated_at": "2026-12-25T02:58:42+00:00",
+  "favorites": [
+    "Sporting CP",
+    "FC Porto"
+  ],
+  "results": {
+    "espn": [],
+    "football_data": [],
+    "api_football": []
+  },
+  "upcoming": {
+    "football_data": [
+      {
+        "competition": "Primeira Liga",
+        "stage": "REGULAR_SEASON",
+        "matchday": 16,
+        "utc": "2026-12-29T20:45:00Z",
+        "status": "TIMED",
+        "home": "Sport Lisboa e Benfica",
+        "away": "Sporting Clube de Portugal",
+        "score": {
+          "home": null,
+          "away": null
+        },
+        "goals": []
+      },
+      {
+        "competition": "Primeira Liga",
+        "stage": "REGULAR_SEASON",
+        "matchday": 17,
+        "utc": "2027-01-02T20:30:00Z",
+        "status": "TIMED",
+        "home": "Sporting Clube de Portugal",
+        "away": "CD Santa Clara",
+        "score": {
+          "home": null,
+          "away": null
+        },
+        "goals": []
+      },
+      {
+        "competition": "Primeira Liga",
+        "stage": "REGULAR_SEASON",
+        "matchday": 16,
+        "utc": "2026-12-28T20:45:00Z",
+        "status": "TIMED",
+        "home": "FC Porto",
+        "away": "CD Nacional",
+        "score": {
+          "home": null,
+          "away": null
+        },
+        "goals": []
+      },
+      {
+        "competition": "Primeira Liga",
+        "stage": "REGULAR_SEASON",
+        "matchday": 17,
+        "utc": "2027-01-10T00:00:00Z",
+        "status": "SCHEDULED",
+        "home": "Sporting Clube de Braga",
+        "away": "FC Porto",
+        "score": {
+          "home": null,
+          "away": null
+        },
+        "goals": []
+      }
+    ],
+    "api_football": []
+  },
+  "next_days_espn": [
+    {
+      "competition": "Лига Португалии",
+      "local_time": "2026-12-27T15:30Z",
+      "status": "Scheduled",
+      "completed": false,
+      "home": "Santa Clara",
+      "away": "Estrela",
+      "score": {
+        "home": "0",
+        "away": "0"
+      },
+      "venue": "Estádio de São Miguel",
+      "events": []
+    },
+    {
+      "competition": "Лига Португалии",
+      "local_time": "2026-12-28T18:00Z",
+      "status": "Scheduled",
+      "completed": false,
+      "home": "Maritimo",
+      "away": "Braga",
+      "score": {
+        "home": "0",
+        "away": "0"
+      },
+      "venue": "Estádio do Marítimo",
+      "events": []
+    },
+    {
+      "competition": "Лига Португалии",
+      "local_time": "2026-12-28T18:45Z",
+      "status": "Scheduled",
+      "completed": false,
+      "home": "Gil Vicente",
+      "away": "Arouca",
+      "score": {
+        "home": "0",
+        "away": "0"
+      },
+      "venue": "Estádio Cidade de Barcelos",
+      "events": []
+    },
+    {
+      "competition": "Лига Португалии",
+      "local_time": "2026-12-28T20:45Z",
+      "status": "Scheduled",
+      "completed": false,
+      "home": "FC Porto",
+      "away": "C.D. Nacional",
+      "score": {
+        "home": "0",
+        "away": "0"
+      },
+      "venue": "Estádio do Dragão",
+      "events": []
+    },
+    {
+      "competition": "АПЛ (Англия)",
+      "local_time": "2026-12-26T12:30Z",
+      "status": "Scheduled",
+      "completed": false,
+      "home": "Aston Villa",
+      "away": "Leeds United",
+      "score": {
+        "home": "0",
+        "away": "0"
+      },
+      "venue": "Villa Park",
+      "events": []
+    },
+    {
+      "competition": "АПЛ (Англия)",
+      "local_time": "2026-12-26T15:00Z",
+      "status": "Scheduled",
+      "completed": false,
+      "home": "Everton",
+      "away": "Sunderland",
+      "score": {
+        "home": "0",
+        "away": "0"
+      },
+      "venue": "Hill Dickinson Stadium",
+      "events": []
+    },
+    {
+      "competition": "АПЛ (Англия)",
+      "local_time": "2026-12-26T15:00Z",
+      "status": "Scheduled",
+      "completed": false,
+      "home": "Fulham",
+      "away": "Brighton & Hove Albion",
+      "score": {
+        "home": "0",
+        "away": "0"
+      },
+      "venue": "Craven Cottage",
+      "events": []
+    },
+    {
+      "competition": "АПЛ (Англия)",
+      "local_time": "2026-12-26T15:00Z",
+      "status": "Scheduled",
+      "completed": false,
+      "home": "Ipswich Town",
+      "away": "Brentford",
+      "score": {
+        "home": "0",
+        "away": "0"
+      },
+      "venue": "Portman Road",
+      "events": []
+    },
+    {
+      "competition": "АПЛ (Англия)",
+      "local_time": "2026-12-26T15:00Z",
+      "status": "Scheduled",
+      "completed": false,
+      "home": "Tottenham Hotspur",
+      "away": "AFC Bournemouth",
+      "score": {
+        "home": "0",
+        "away": "0"
+      },
+      "venue": "Tottenham Hotspur Stadium",
+      "events": []
+    },
+    {
+      "competition": "АПЛ (Англия)",
+      "local_time": "2026-12-26T17:30Z",
+      "status": "Scheduled",
+      "completed": false,
+      "home": "Hull City",
+      "away": "Liverpool",
+      "score": {
+        "home": "0",
+        "away": "0"
+      },
+      "venue": "The MKM Stadium",
+      "events": []
+    },
+    {
+      "competition": "АПЛ (Англия)",
+      "local_time": "2026-12-26T20:00Z",
+      "status": "Scheduled",
+      "completed": false,
+      "home": "Newcastle United",
+      "away": "Manchester City",
+      "score": {
+        "home": "0",
+        "away": "0"
+      },
+      "venue": "St. James' Park",
+      "events": []
+    },
+    {
+      "competition": "АПЛ (Англия)",
+      "local_time": "2026-12-27T14:00Z",
+      "status": "Scheduled",
+      "completed": false,
+      "home": "Coventry City",
+      "away": "Chelsea",
+      "score": {
+        "home": "0",
+        "away": "0"
+      },
+      "venue": "Coventry Building Society Arena",
+      "events": []
+    },
+    {
+      "competition": "АПЛ (Англия)",
+      "local_time": "2026-12-27T16:30Z",
+      "status": "Scheduled",
+      "completed": false,
+      "home": "Manchester United",
+      "away": "Nottingham Forest",
+      "score": {
+        "home": "0",
+        "away": "0"
+      },
+      "venue": "Old Trafford",
+      "events": []
+    },
+    {
+      "competition": "АПЛ (Англия)",
+      "local_time": "2026-12-27T19:00Z",
+      "status": "Scheduled",
+      "completed": false,
+      "home": "Crystal Palace",
+      "away": "Arsenal",
+      "score": {
+        "home": "0",
+        "away": "0"
+      },
+      "venue": "Selhurst Park",
+      "events": []
+    }
+  ],
+  "standings": {
+    "Лига Португалии": [
+      {
+        "pos": 1,
+        "team": "FC Porto",
+        "played": 15,
+        "won": 14,
+        "draw": 1,
+        "lost": 0,
+        "gf": 38,
+        "ga": 12,
+        "points": 43
+      },
+      {
+        "pos": 2,
+        "team": "Sport Lisboa e Benfica",
+        "played": 15,
+        "won": 13,
+        "draw": 1,
+        "lost": 1,
+        "gf": 46,
+        "ga": 14,
+        "points": 40
+      },
+      {
+        "pos": 3,
+        "team": "Sporting Clube de Portugal",
+        "played": 15,
+        "won": 10,
+        "draw": 3,
+        "lost": 2,
+        "gf": 34,
+        "ga": 16,
+        "points": 33
+      },
+      {
+        "pos": 4,
+        "team": "CD Santa Clara",
+        "played": 15,
+        "won": 7,
+        "draw": 5,
+        "lost": 3,
+        "gf": 21,
+        "ga": 13,
+        "points": 26
+      },
+      {
+        "pos": 5,
+        "team": "Sporting Clube de Braga",
+        "played": 15,
+        "won": 7,
+        "draw": 3,
+        "lost": 5,
+        "gf": 22,
+        "ga": 19,
+        "points": 24
+      },
+      {
+        "pos": 6,
+        "team": "Gil Vicente FC",
+        "played": 15,
+        "won": 7,
+        "draw": 3,
+        "lost": 5,
+        "gf": 15,
+        "ga": 14,
+        "points": 24
+      },
+      {
+        "pos": 7,
+        "team": "FC Arouca",
+        "played": 15,
+        "won": 6,
+        "draw": 5,
+        "lost": 4,
+        "gf": 17,
+        "ga": 13,
+        "points": 23
+      },
+      {
+        "pos": 8,
+        "team": "Académico de Viseu FC",
+        "played": 15,
+        "won": 6,
+        "draw": 3,
+        "lost": 6,
+        "gf": 20,
+        "ga": 22,
+        "points": 21
+      },
+      {
+        "pos": 9,
+        "team": "FC Alverca",
+        "played": 15,
+        "won": 5,
+        "draw": 3,
+        "lost": 7,
+        "gf": 21,
+        "ga": 21,
+        "points": 18
+      },
+      {
+        "pos": 10,
+        "team": "FC Famalicão",
+        "played": 15,
+        "won": 4,
+        "draw": 5,
+        "lost": 6,
+        "gf": 23,
+        "ga": 25,
+        "points": 17
+      },
+      {
+        "pos": 11,
+        "team": "CD Nacional",
+        "played": 15,
+        "won": 5,
+        "draw": 2,
+        "lost": 8,
+        "gf": 15,
+        "ga": 25,
+        "points": 17
+      },
+      {
+        "pos": 12,
+        "team": "Moreirense FC",
+        "played": 15,
+        "won": 4,
+        "draw": 4,
+        "lost": 7,
+        "gf": 18,
+        "ga": 27,
+        "points": 16
+      },
+      {
+        "pos": 13,
+        "team": "Vitória SC",
+        "played": 15,
+        "won": 3,
+        "draw": 6,
+        "lost": 6,
+        "gf": 15,
+        "ga": 15,
+        "points": 15
+      },
+      {
+        "pos": 14,
+        "team": "CF Estrela da Amadora",
+        "played": 15,
+        "won": 3,
+        "draw": 6,
+        "lost": 6,
+        "gf": 22,
+        "ga": 27,
+        "points": 15
+      },
+      {
+        "pos": 15,
+        "team": "Rio Ave FC",
+        "played": 15,
+        "won": 3,
+        "draw": 3,
+        "lost": 9,
+        "gf": 15,
+        "ga": 32,
+        "points": 12
+      },
+      {
+        "pos": 16,
+        "team": "Casa Pia AC",
+        "played": 15,
+        "won": 2,
+        "draw": 5,
+        "lost": 8,
+        "gf": 10,
+        "ga": 25,
+        "points": 11
+      },
+      {
+        "pos": 17,
+        "team": "CS Marítimo",
+        "played": 14,
+        "won": 2,
+        "draw": 3,
+        "lost": 9,
+        "gf": 14,
+        "ga": 29,
+        "points": 9
+      },
+      {
+        "pos": 18,
+        "team": "GD Estoril Praia",
+        "played": 14,
+        "won": 1,
+        "draw": 3,
+        "lost": 10,
+        "gf": 9,
+        "ga": 26,
+        "points": 6
+      }
+    ],
+    "Саудовская Про-лига": [
+      {
+        "pos": 1,
+        "team": "Al Hilal",
+        "played": 16,
+        "won": 14,
+        "draw": 1,
+        "lost": 1,
+        "gf": 45,
+        "ga": 12,
+        "points": 43
+      },
+      {
+        "pos": 2,
+        "team": "Al Nassr",
+        "played": 16,
+        "won": 13,
+        "draw": 1,
+        "lost": 2,
+        "gf": 37,
+        "ga": 17,
+        "points": 40
+      },
+      {
+        "pos": 3,
+        "team": "Al Qadsiah",
+        "played": 16,
+        "won": 12,
+        "draw": 1,
+        "lost": 3,
+        "gf": 42,
+        "ga": 15,
+        "points": 37
+      },
+      {
+        "pos": 4,
+        "team": "Al Ahli",
+        "played": 16,
+        "won": 11,
+        "draw": 1,
+        "lost": 4,
+        "gf": 40,
+        "ga": 24,
+        "points": 34
+      },
+      {
+        "pos": 5,
+        "team": "Al Ittihad",
+        "played": 16,
+        "won": 9,
+        "draw": 6,
+        "lost": 1,
+        "gf": 31,
+        "ga": 18,
+        "points": 33
+      },
+      {
+        "pos": 6,
+        "team": "Al Shabab",
+        "played": 16,
+        "won": 6,
+        "draw": 6,
+        "lost": 4,
+        "gf": 31,
+        "ga": 23,
+        "points": 24
+      },
+      {
+        "pos": 7,
+        "team": "Neom SC",
+        "played": 16,
+        "won": 7,
+        "draw": 2,
+        "lost": 7,
+        "gf": 21,
+        "ga": 18,
+        "points": 23
+      },
+      {
+        "pos": 8,
+        "team": "Al Kholood",
+        "played": 16,
+        "won": 6,
+        "draw": 5,
+        "lost": 5,
+        "gf": 27,
+        "ga": 32,
+        "points": 23
+      },
+      {
+        "pos": 9,
+        "team": "Al Ettifaq",
+        "played": 16,
+        "won": 6,
+        "draw": 4,
+        "lost": 6,
+        "gf": 22,
+        "ga": 25,
+        "points": 22
+      },
+      {
+        "pos": 10,
+        "team": "Al Diriyah",
+        "played": 16,
+        "won": 5,
+        "draw": 5,
+        "lost": 6,
+        "gf": 18,
+        "ga": 20,
+        "points": 20
+      },
+      {
+        "pos": 11,
+        "team": "Al Khaleej",
+        "played": 16,
+        "won": 3,
+        "draw": 7,
+        "lost": 6,
+        "gf": 19,
+        "ga": 31,
+        "points": 16
+      },
+      {
+        "pos": 12,
+        "team": "Al Fayha",
+        "played": 16,
+        "won": 3,
+        "draw": 6,
+        "lost": 7,
+        "gf": 22,
+        "ga": 28,
+        "points": 15
+      },
+      {
+        "pos": 13,
+        "team": "Al Faisaly",
+        "played": 16,
+        "won": 3,
+        "draw": 5,
+        "lost": 8,
+        "gf": 19,
+        "ga": 31,
+        "points": 14
+      },
+      {
+        "pos": 14,
+        "team": "Al Hazem",
+        "played": 16,
+        "won": 3,
+        "draw": 4,
+        "lost": 9,
+        "gf": 22,
+        "ga": 31,
+        "points": 13
+      },
+      {
+        "pos": 15,
+        "team": "Al Riyadh",
+        "played": 16,
+        "won": 3,
+        "draw": 4,
+        "lost": 9,
+        "gf": 13,
+        "ga": 38,
+        "points": 13
+      },
+      {
+        "pos": 16,
+        "team": "Al Taawoun",
+        "played": 16,
+        "won": 2,
+        "draw": 6,
+        "lost": 8,
+        "gf": 11,
+        "ga": 24,
+        "points": 12
+      },
+      {
+        "pos": 17,
+        "team": "Al Fateh",
+        "played": 16,
+        "won": 2,
+        "draw": 3,
+        "lost": 11,
+        "gf": 14,
+        "ga": 32,
+        "points": 9
+      },
+      {
+        "pos": 18,
+        "team": "Abha",
+        "played": 16,
+        "won": 0,
+        "draw": 5,
+        "lost": 11,
+        "gf": 9,
+        "ga": 24,
+        "points": 5
+      }
+    ]
+  },
+  "top_scorers": {
+    "Лига Португалии": [
+      {
+        "player": "Vangelis Pavlidis",
+        "team": "Sport Lisboa e Benfica",
+        "goals": 18
+      },
+      {
+        "player": "Luis Suárez",
+        "team": "Sporting Clube de Portugal",
+        "goals": 9
+      },
+      {
+        "player": "Georgios Koutsias",
+        "team": "FC Famalicão",
+        "goals": 8
+      },
+      {
+        "player": "Barbero",
+        "team": "FC Arouca",
+        "goals": 8
+      },
+      {
+        "player": "Gianluca Prestianni",
+        "team": "Sport Lisboa e Benfica",
+        "goals": 8
+      }
+    ]
+  },
+  "errors": [],
+  "window": {
+    "from": "2026-12-24",
+    "to": "2027-01-01"
+  }
+}
