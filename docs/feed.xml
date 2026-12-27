@@ -14,6 +14,17 @@
     <itunes:block>Yes</itunes:block>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Удержали тигры крепость? Футбольное утро, 27 декабря</title>
+      <description>Чем кончилась битва тигров с Ливерпулем, подарок вратаря Манчестер Сити, осьминог в команде драконов, загадка про футболиста, игра «Правда или выдумка» и история про футбольное поле, которое плавает.</description>
+      <itunes:summary>Чем кончилась битва тигров с Ливерпулем, подарок вратаря Манчестер Сити, осьминог в команде драконов, загадка про футболиста, игра «Правда или выдумка» и история про футбольное поле, которое плавает.</itunes:summary>
+      <enclosure url="https://monomolly.github.io/football/episodes/2026-12-27.mp3?v=4214013" length="4214013" type="audio/mpeg"/>
+      <guid isPermaLink="false">futbolnoe-utro-2026-12-27-4214013</guid>
+      <pubDate>Sun, 27 Dec 2026 06:00:00 +0000</pubDate>
+      <itunes:duration>351</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
       <title>Тигры ждут Ливерпуль! Футбольное утро, 26 декабря</title>
       <description>Крепость тигров, которую никто не может взять, форвард с двадцатью пятью голами, как Роналду нырнул в ледяную воду, загадка про футболиста, игра «Угадай команду» и история про самый далёкий гол.</description>
       <itunes:summary>Крепость тигров, которую никто не может взять, форвард с двадцатью пятью голами, как Роналду нырнул в ледяную воду, загадка про футболиста, игра «Угадай команду» и история про самый далёкий гол.</itunes:summary>
@@ -329,17 +340,6 @@
       <guid isPermaLink="false">futbolnoe-utro-2026-11-28-4329683</guid>
       <pubDate>Sat, 28 Nov 2026 06:00:00 +0000</pubDate>
       <itunes:duration>360</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>Скоро дерби Порту — Спортинг! Пробный выпуск</title>
-      <description>Пробный выпуск: викторина про звезду Спортинга, итоги Лиги Европы, таблица Лиги Португалии и анонс дерби.</description>
-      <itunes:summary>Пробный выпуск: викторина про звезду Спортинга, итоги Лиги Европы, таблица Лиги Португалии и анонс дерби.</itunes:summary>
-      <enclosure url="https://monomolly.github.io/football/episodes/2026-11-27.mp3?v=2604347" length="2604347" type="audio/mpeg"/>
-      <guid isPermaLink="false">futbolnoe-utro-2026-11-27-2604347</guid>
-      <pubDate>Fri, 27 Nov 2026 06:00:00 +0000</pubDate>
-      <itunes:duration>216</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
