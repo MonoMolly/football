@@ -1,7 +1,7 @@
 {
   "episode_date": "2026-12-31",
   "results_date": "2026-12-30",
-  "generated_at": "2026-12-31T09:26:34+00:00",
+  "generated_at": "2026-12-31T11:29:42+00:00",
   "favorites": [
     "Sporting CP",
     "FC Porto"
@@ -456,7 +456,7 @@
     {
       "competition": "Кубок Португалии",
       "local_time": "2026-12-31T11:00Z",
-      "status": "Scheduled",
+      "status": "First Half",
       "completed": false,
       "home": "Felgueiras 1932",
       "away": "Estrela",
@@ -465,7 +465,15 @@
         "away": "0"
       },
       "venue": "Estádio Dr. Machado de Matos",
-      "events": []
+      "events": [
+        {
+          "minute": "17'",
+          "team": "Estrela",
+          "player": "Bénito",
+          "type": "Goal",
+          "detail": "Goal"
+        }
+      ]
     },
     {
       "competition": "Кубок Португалии",
