@@ -14,6 +14,17 @@
     <itunes:block>Yes</itunes:block>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Пять мячей в ответ! Футбольное утро, 31 декабря</title>
+      <description>Как Ливерпуль выбрался из большой беды, что львы делают в последний день года, куда завтра зовут всех болельщиков драконы, загадка про футболиста, игра «Угадай команду» и история про новые бутсы, которые спасли матч.</description>
+      <itunes:summary>Как Ливерпуль выбрался из большой беды, что львы делают в последний день года, куда завтра зовут всех болельщиков драконы, загадка про футболиста, игра «Угадай команду» и история про новые бутсы, которые спасли матч.</itunes:summary>
+      <enclosure url="https://monomolly.github.io/football/episodes/2026-12-31.mp3?v=4288618" length="4288618" type="audio/mpeg"/>
+      <guid isPermaLink="false">futbolnoe-utro-2026-12-31-4288618</guid>
+      <pubDate>Thu, 31 Dec 2026 06:00:00 +0000</pubDate>
+      <itunes:duration>357</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
       <title>Дзынь, дзынь, дзынь! Футбольное утро, 30 декабря</title>
       <description>Как мяч в большом дерби трижды попал в железо, кто забил на последней секунде, чем закончилась крепость тигров, загадка про футболиста, игра «Что было дальше?» и история про игрока, которого обменяли на креветок.</description>
       <itunes:summary>Как мяч в большом дерби трижды попал в железо, кто забил на последней секунде, чем закончилась крепость тигров, загадка про футболиста, игра «Что было дальше?» и история про игрока, которого обменяли на креветок.</itunes:summary>
@@ -329,17 +340,6 @@
       <guid isPermaLink="false">futbolnoe-utro-2026-12-02-4566352</guid>
       <pubDate>Wed, 02 Dec 2026 06:00:00 +0000</pubDate>
       <itunes:duration>380</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>Бенфика забила четыре гола. Футбольное утро, 1 декабря</title>
-      <description>Бенфика обыграла Фамаликан четыре — ноль, Брага спаслась в последнюю минуту, анонс матча Спортинга, викторина про Луиша Фигу и факт о футбольном мяче.</description>
-      <itunes:summary>Бенфика обыграла Фамаликан четыре — ноль, Брага спаслась в последнюю минуту, анонс матча Спортинга, викторина про Луиша Фигу и факт о футбольном мяче.</itunes:summary>
-      <enclosure url="https://monomolly.github.io/football/episodes/2026-12-01.mp3?v=4677007" length="4677007" type="audio/mpeg"/>
-      <guid isPermaLink="false">futbolnoe-utro-2026-12-01-4677007</guid>
-      <pubDate>Tue, 01 Dec 2026 06:00:00 +0000</pubDate>
-      <itunes:duration>389</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
