@@ -14,6 +14,17 @@
     <itunes:block>Yes</itunes:block>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Мяч, который летел целый год! Футбольное утро, 1 января</title>
+      <description>Кто впервые в жизни пробился в четвертьфинал и едет в гости ко львам, сколько предлагали за Суареса, в какой день Роналду никогда не забивал, загадка про футболиста, игра «Правда или выдумка» и история о докерах и учителях, которые дошли до финала.</description>
+      <itunes:summary>Кто впервые в жизни пробился в четвертьфинал и едет в гости ко львам, сколько предлагали за Суареса, в какой день Роналду никогда не забивал, загадка про футболиста, игра «Правда или выдумка» и история о докерах и учителях, которые дошли до финала.</itunes:summary>
+      <enclosure url="https://monomolly.github.io/football/episodes/2027-01-01.mp3?v=4206803" length="4206803" type="audio/mpeg"/>
+      <guid isPermaLink="false">futbolnoe-utro-2027-01-01-4206803</guid>
+      <pubDate>Fri, 01 Jan 2027 06:00:00 +0000</pubDate>
+      <itunes:duration>350</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
       <title>Пять мячей в ответ! Футбольное утро, 31 декабря</title>
       <description>Как Ливерпуль выбрался из большой беды, что львы делают в последний день года, куда завтра зовут всех болельщиков драконы, загадка про футболиста, игра «Угадай команду» и история про новые бутсы, которые спасли матч.</description>
       <itunes:summary>Как Ливерпуль выбрался из большой беды, что львы делают в последний день года, куда завтра зовут всех болельщиков драконы, загадка про футболиста, игра «Угадай команду» и история про новые бутсы, которые спасли матч.</itunes:summary>
@@ -329,17 +340,6 @@
       <guid isPermaLink="false">futbolnoe-utro-2026-12-03-4367926</guid>
       <pubDate>Thu, 03 Dec 2026 06:00:00 +0000</pubDate>
       <itunes:duration>363</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>Вечер больших матчей. Футбольное утро, 2 декабря</title>
-      <description>Два гола Томаса-Асанте за Ковентри, анонс матчей Спортинга и Порту, большой футбольный вечер в Англии и Испании, викторина про Месси и факт о жёлтых и красных карточках.</description>
-      <itunes:summary>Два гола Томаса-Асанте за Ковентри, анонс матчей Спортинга и Порту, большой футбольный вечер в Англии и Испании, викторина про Месси и факт о жёлтых и красных карточках.</itunes:summary>
-      <enclosure url="https://monomolly.github.io/football/episodes/2026-12-02.mp3?v=4566352" length="4566352" type="audio/mpeg"/>
-      <guid isPermaLink="false">futbolnoe-utro-2026-12-02-4566352</guid>
-      <pubDate>Wed, 02 Dec 2026 06:00:00 +0000</pubDate>
-      <itunes:duration>380</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
