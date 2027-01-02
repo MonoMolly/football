@@ -14,6 +14,17 @@
     <itunes:block>Yes</itunes:block>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Семь или восемь? Футбольное утро, 2 января</title>
+      <description>Кто едет к львам с далёких островов, как Роналду попал в перекладину, зачем двадцать семь тысяч человек пришли на тренировку, загадка про футболиста, игра «Вспомни выпуск» и история про матч, который откладывали пятнадцать раз.</description>
+      <itunes:summary>Кто едет к львам с далёких островов, как Роналду попал в перекладину, зачем двадцать семь тысяч человек пришли на тренировку, загадка про футболиста, игра «Вспомни выпуск» и история про матч, который откладывали пятнадцать раз.</itunes:summary>
+      <enclosure url="https://monomolly.github.io/football/episodes/2027-01-02.mp3?v=4265108" length="4265108" type="audio/mpeg"/>
+      <guid isPermaLink="false">futbolnoe-utro-2027-01-02-4265108</guid>
+      <pubDate>Sat, 02 Jan 2027 06:00:00 +0000</pubDate>
+      <itunes:duration>355</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
       <title>Мяч, который летел целый год! Футбольное утро, 1 января</title>
       <description>Кто впервые в жизни пробился в четвертьфинал и едет в гости ко львам, сколько предлагали за Суареса, в какой день Роналду никогда не забивал, загадка про футболиста, игра «Правда или выдумка» и история о докерах и учителях, которые дошли до финала.</description>
       <itunes:summary>Кто впервые в жизни пробился в четвертьфинал и едет в гости ко львам, сколько предлагали за Суареса, в какой день Роналду никогда не забивал, загадка про футболиста, игра «Правда или выдумка» и история о докерах и учителях, которые дошли до финала.</itunes:summary>
@@ -329,17 +340,6 @@
       <guid isPermaLink="false">futbolnoe-utro-2026-12-04-4427172</guid>
       <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
       <itunes:duration>368</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>Барселона обыграла Атлетико. Футбольное утро, 3 декабря</title>
-      <description>Победы Барселоны и Реала, гол Барколы в самом конце за Ливерпуль, анонс матчей Спортинга и Порту, викторина и факт о футбольной сетке.</description>
-      <itunes:summary>Победы Барселоны и Реала, гол Барколы в самом конце за Ливерпуль, анонс матчей Спортинга и Порту, викторина и факт о футбольной сетке.</itunes:summary>
-      <enclosure url="https://monomolly.github.io/football/episodes/2026-12-03.mp3?v=4367926" length="4367926" type="audio/mpeg"/>
-      <guid isPermaLink="false">futbolnoe-utro-2026-12-03-4367926</guid>
-      <pubDate>Thu, 03 Dec 2026 06:00:00 +0000</pubDate>
-      <itunes:duration>363</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
