@@ -1,0 +1,1113 @@
+{
+  "episode_date": "2027-01-02",
+  "results_date": "2027-01-01",
+  "generated_at": "2027-01-02T09:09:17+00:00",
+  "favorites": [
+    "Sporting CP",
+    "FC Porto"
+  ],
+  "results": {
+    "espn": [
+      {
+        "competition": "АПЛ (Англия)",
+        "local_time": "2027-01-01T20:00Z",
+        "status": "Full Time",
+        "completed": true,
+        "home": "Leeds United",
+        "away": "Everton",
+        "score": {
+          "home": "3",
+          "away": "1"
+        },
+        "venue": "Elland Road",
+        "events": [
+          {
+            "minute": "9'",
+            "team": "Leeds United",
+            "player": "Noah Okafor",
+            "type": "Goal",
+            "detail": "Goal"
+          },
+          {
+            "minute": "24'",
+            "team": "Leeds United",
+            "player": "Sean Longstaff",
+            "type": "Goal",
+            "detail": "Goal"
+          },
+          {
+            "minute": "45'",
+            "team": "Leeds United",
+            "player": "Dominic Calvert-Lewin",
+            "type": "Goal",
+            "detail": "Goal"
+          },
+          {
+            "minute": "80'",
+            "team": "Everton",
+            "player": "Charly Alcaraz",
+            "type": "Goal",
+            "detail": "Goal - Volley"
+          }
+        ]
+      },
+      {
+        "competition": "Саудовская Про-лига (там играет Роналду, Аль-Наср)",
+        "local_time": "2027-01-01T12:50Z",
+        "status": "Full Time",
+        "completed": true,
+        "home": "Abha",
+        "away": "Al Fateh",
+        "score": {
+          "home": "2",
+          "away": "0"
+        },
+        "venue": "Prince Sultan bin Abdulaziz Sports City Stadium",
+        "events": [
+          {
+            "minute": "5'",
+            "team": "Abha",
+            "player": "Michy Batshuayi",
+            "type": "Goal",
+            "detail": "Goal"
+          },
+          {
+            "minute": "12'",
+            "team": "Abha",
+            "player": "Michy Batshuayi",
+            "type": "Goal",
+            "detail": "Penalty - Scored (пенальти)"
+          }
+        ]
+      },
+      {
+        "competition": "Саудовская Про-лига (там играет Роналду, Аль-Наср)",
+        "local_time": "2027-01-01T14:00Z",
+        "status": "Full Time",
+        "completed": true,
+        "home": "Neom SC",
+        "away": "Al Ahli",
+        "score": {
+          "home": "2",
+          "away": "2"
+        },
+        "venue": "King Khalid Sport City Stadium",
+        "events": [
+          {
+            "minute": "9'",
+            "team": "Al Ahli",
+            "player": "Galeno",
+            "type": "Goal",
+            "detail": "Goal"
+          },
+          {
+            "minute": "45'+1'",
+            "team": "Neom SC",
+            "player": "Abubacarr Kinteh",
+            "type": "Goal",
+            "detail": "Own Goal (автогол)"
+          },
+          {
+            "minute": "49'",
+            "team": "Al Ahli",
+            "player": "Galeno",
+            "type": "Goal",
+            "detail": "Goal"
+          },
+          {
+            "minute": "90'+6'",
+            "team": "Neom SC",
+            "player": "Ahmed Al Anazi",
+            "type": "Goal",
+            "detail": "Goal"
+          }
+        ]
+      },
+      {
+        "competition": "Саудовская Про-лига (там играет Роналду, Аль-Наср)",
+        "local_time": "2027-01-01T16:30Z",
+        "status": "Full Time",
+        "completed": true,
+        "home": "Al Nassr",
+        "away": "Al Hilal",
+        "score": {
+          "home": "0",
+          "away": "1"
+        },
+        "venue": "Al-Awwal Park",
+        "events": [
+          {
+            "minute": "29'",
+            "team": "Al Hilal",
+            "player": "Sultan Mandash",
+            "type": "Goal",
+            "detail": "Goal"
+          }
+        ]
+      }
+    ],
+    "football_data": [],
+    "api_football": []
+  },
+  "upcoming": {
+    "football_data": [
+      {
+        "competition": "Primeira Liga",
+        "stage": "REGULAR_SEASON",
+        "matchday": 17,
+        "utc": "2027-01-02T20:30:00Z",
+        "status": "TIMED",
+        "home": "Sporting Clube de Portugal",
+        "away": "CD Santa Clara",
+        "score": {
+          "home": null,
+          "away": null
+        },
+        "goals": []
+      },
+      {
+        "competition": "Primeira Liga",
+        "stage": "REGULAR_SEASON",
+        "matchday": 18,
+        "utc": "2027-01-16T20:30:00Z",
+        "status": "TIMED",
+        "home": "Sporting Clube de Portugal",
+        "away": "CF Estrela da Amadora",
+        "score": {
+          "home": null,
+          "away": null
+        },
+        "goals": []
+      },
+      {
+        "competition": "Primeira Liga",
+        "stage": "REGULAR_SEASON",
+        "matchday": 17,
+        "utc": "2027-01-10T20:30:00Z",
+        "status": "TIMED",
+        "home": "Sporting Clube de Braga",
+        "away": "FC Porto",
+        "score": {
+          "home": null,
+          "away": null
+        },
+        "goals": []
+      },
+      {
+        "competition": "Primeira Liga",
+        "stage": "REGULAR_SEASON",
+        "matchday": 18,
+        "utc": "2027-01-15T20:15:00Z",
+        "status": "TIMED",
+        "home": "FC Alverca",
+        "away": "FC Porto",
+        "score": {
+          "home": null,
+          "away": null
+        },
+        "goals": []
+      }
+    ],
+    "api_football": []
+  },
+  "next_days_espn": [
+    {
+      "competition": "Лига Португалии",
+      "local_time": "2027-01-02T20:30Z",
+      "status": "Scheduled",
+      "completed": false,
+      "home": "Sporting CP",
+      "away": "Santa Clara",
+      "score": {
+        "home": "0",
+        "away": "0"
+      },
+      "venue": "Estádio José Alvalade",
+      "events": []
+    },
+    {
+      "competition": "Лига Португалии",
+      "local_time": "2027-01-03T15:30Z",
+      "status": "Scheduled",
+      "completed": false,
+      "home": "Moreirense",
+      "away": "Académico de Viseu",
+      "score": {
+        "home": "0",
+        "away": "0"
+      },
+      "venue": "Estádio Comendador Joaquim de Almeida Freitas",
+      "events": []
+    },
+    {
+      "competition": "Лига Португалии",
+      "local_time": "2027-01-03T20:30Z",
+      "status": "Scheduled",
+      "completed": false,
+      "home": "Vitória de Guimaraes",
+      "away": "Rio Ave",
+      "score": {
+        "home": "0",
+        "away": "0"
+      },
+      "venue": "Estádio D. Afonso Henriques",
+      "events": []
+    },
+    {
+      "competition": "Лига Португалии",
+      "local_time": "2027-01-04T20:15Z",
+      "status": "Scheduled",
+      "completed": false,
+      "home": "Estoril",
+      "away": "Maritimo",
+      "score": {
+        "home": "0",
+        "away": "0"
+      },
+      "venue": "Estádio António Coimbra da Mota",
+      "events": []
+    },
+    {
+      "competition": "Кубок Португалии",
+      "local_time": "2027-01-03T15:30Z",
+      "status": "Scheduled",
+      "completed": false,
+      "home": "SC Farense",
+      "away": "Académica de Coimbra",
+      "score": {
+        "home": "0",
+        "away": "0"
+      },
+      "venue": "Estádio de São Luís",
+      "events": []
+    },
+    {
+      "competition": "Кубок Португалии",
+      "local_time": "2027-01-03T18:00Z",
+      "status": "Scheduled",
+      "completed": false,
+      "home": "Gil Vicente",
+      "away": "Braga",
+      "score": {
+        "home": "0",
+        "away": "0"
+      },
+      "venue": "Estádio Cidade de Barcelos",
+      "events": []
+    },
+    {
+      "competition": "Ла Лига (Испания)",
+      "local_time": "2027-01-02T13:00Z",
+      "status": "Scheduled",
+      "completed": false,
+      "home": "Rayo Vallecano",
+      "away": "Atlético Madrid",
+      "score": {
+        "home": "0",
+        "away": "0"
+      },
+      "venue": "Estadio de Vallecas",
+      "events": []
+    },
+    {
+      "competition": "Ла Лига (Испания)",
+      "local_time": "2027-01-02T15:15Z",
+      "status": "Scheduled",
+      "completed": false,
+      "home": "Levante",
+      "away": "Valencia",
+      "score": {
+        "home": "0",
+        "away": "0"
+      },
+      "venue": "Estadi Ciutat de València",
+      "events": []
+    },
+    {
+      "competition": "Ла Лига (Испания)",
+      "local_time": "2027-01-02T17:30Z",
+      "status": "Scheduled",
+      "completed": false,
+      "home": "Real Sociedad",
+      "away": "Osasuna",
+      "score": {
+        "home": "0",
+        "away": "0"
+      },
+      "venue": "Reale Arena",
+      "events": []
+    },
+    {
+      "competition": "Ла Лига (Испания)",
+      "local_time": "2027-01-02T20:00Z",
+      "status": "Scheduled",
+      "completed": false,
+      "home": "Espanyol",
+      "away": "Barcelona",
+      "score": {
+        "home": "0",
+        "away": "0"
+      },
+      "venue": "RCDE Stadium",
+      "events": []
+    },
+    {
+      "competition": "Ла Лига (Испания)",
+      "local_time": "2027-01-03T13:00Z",
+      "status": "Scheduled",
+      "completed": false,
+      "home": "Villarreal",
+      "away": "Sevilla",
+      "score": {
+        "home": "0",
+        "away": "0"
+      },
+      "venue": "Estadio de la Cerámica",
+      "events": []
+    },
+    {
+      "competition": "Ла Лига (Испания)",
+      "local_time": "2027-01-03T15:15Z",
+      "status": "Scheduled",
+      "completed": false,
+      "home": "Real Madrid",
+      "away": "Getafe",
+      "score": {
+        "home": "0",
+        "away": "0"
+      },
+      "venue": "Santiago Bernabéu",
+      "events": []
+    },
+    {
+      "competition": "Ла Лига (Испания)",
+      "local_time": "2027-01-03T17:30Z",
+      "status": "Scheduled",
+      "completed": false,
+      "home": "Málaga",
+      "away": "Elche",
+      "score": {
+        "home": "0",
+        "away": "0"
+      },
+      "venue": "La Rosaleda",
+      "events": []
+    },
+    {
+      "competition": "Ла Лига (Испания)",
+      "local_time": "2027-01-03T17:30Z",
+      "status": "Scheduled",
+      "completed": false,
+      "home": "Racing Santander",
+      "away": "Athletic Club",
+      "score": {
+        "home": "0",
+        "away": "0"
+      },
+      "venue": "El Sardineros",
+      "events": []
+    },
+    {
+      "competition": "Ла Лига (Испания)",
+      "local_time": "2027-01-03T20:00Z",
+      "status": "Scheduled",
+      "completed": false,
+      "home": "Celta Vigo",
+      "away": "Deportivo",
+      "score": {
+        "home": "0",
+        "away": "0"
+      },
+      "venue": "Balaidos",
+      "events": []
+    },
+    {
+      "competition": "Ла Лига (Испания)",
+      "local_time": "2027-01-04T20:00Z",
+      "status": "Scheduled",
+      "completed": false,
+      "home": "Real Betis",
+      "away": "Alavés",
+      "score": {
+        "home": "0",
+        "away": "0"
+      },
+      "venue": "Estadio La Cartuja",
+      "events": []
+    },
+    {
+      "competition": "АПЛ (Англия)",
+      "local_time": "2027-01-02T12:30Z",
+      "status": "Scheduled",
+      "completed": false,
+      "home": "Brighton & Hove Albion",
+      "away": "Manchester United",
+      "score": {
+        "home": "0",
+        "away": "0"
+      },
+      "venue": "American Express Stadium",
+      "events": []
+    },
+    {
+      "competition": "АПЛ (Англия)",
+      "local_time": "2027-01-02T15:00Z",
+      "status": "Scheduled",
+      "completed": false,
+      "home": "Arsenal",
+      "away": "Ipswich Town",
+      "score": {
+        "home": "0",
+        "away": "0"
+      },
+      "venue": "Emirates Stadium",
+      "events": []
+    },
+    {
+      "competition": "АПЛ (Англия)",
+      "local_time": "2027-01-02T15:00Z",
+      "status": "Scheduled",
+      "completed": false,
+      "home": "Brentford",
+      "away": "Crystal Palace",
+      "score": {
+        "home": "0",
+        "away": "0"
+      },
+      "venue": "Gtech Community Stadium",
+      "events": []
+    },
+    {
+      "competition": "АПЛ (Англия)",
+      "local_time": "2027-01-02T15:00Z",
+      "status": "Scheduled",
+      "completed": false,
+      "home": "Liverpool",
+      "away": "Coventry City",
+      "score": {
+        "home": "0",
+        "away": "0"
+      },
+      "venue": "Anfield",
+      "events": []
+    },
+    {
+      "competition": "АПЛ (Англия)",
+      "local_time": "2027-01-02T15:00Z",
+      "status": "Scheduled",
+      "completed": false,
+      "home": "Nottingham Forest",
+      "away": "Fulham",
+      "score": {
+        "home": "0",
+        "away": "0"
+      },
+      "venue": "The City Ground",
+      "events": []
+    },
+    {
+      "competition": "АПЛ (Англия)",
+      "local_time": "2027-01-02T15:00Z",
+      "status": "Scheduled",
+      "completed": false,
+      "home": "Sunderland",
+      "away": "Hull City",
+      "score": {
+        "home": "0",
+        "away": "0"
+      },
+      "venue": "Stadium of Light",
+      "events": []
+    },
+    {
+      "competition": "АПЛ (Англия)",
+      "local_time": "2027-01-02T17:30Z",
+      "status": "Scheduled",
+      "completed": false,
+      "home": "AFC Bournemouth",
+      "away": "Aston Villa",
+      "score": {
+        "home": "0",
+        "away": "0"
+      },
+      "venue": "Vitality Stadium",
+      "events": []
+    },
+    {
+      "competition": "АПЛ (Англия)",
+      "local_time": "2027-01-03T14:00Z",
+      "status": "Scheduled",
+      "completed": false,
+      "home": "Chelsea",
+      "away": "Newcastle United",
+      "score": {
+        "home": "0",
+        "away": "0"
+      },
+      "venue": "Stamford Bridge",
+      "events": []
+    },
+    {
+      "competition": "АПЛ (Англия)",
+      "local_time": "2027-01-03T16:30Z",
+      "status": "Scheduled",
+      "completed": false,
+      "home": "Manchester City",
+      "away": "Tottenham Hotspur",
+      "score": {
+        "home": "0",
+        "away": "0"
+      },
+      "venue": "Etihad Stadium",
+      "events": []
+    },
+    {
+      "competition": "АПЛ (Англия)",
+      "local_time": "2027-01-05T19:30Z",
+      "status": "Scheduled",
+      "completed": false,
+      "home": "Arsenal",
+      "away": "Brentford",
+      "score": {
+        "home": "0",
+        "away": "0"
+      },
+      "venue": "Emirates Stadium",
+      "events": []
+    },
+    {
+      "competition": "АПЛ (Англия)",
+      "local_time": "2027-01-05T19:30Z",
+      "status": "Scheduled",
+      "completed": false,
+      "home": "Brighton & Hove Albion",
+      "away": "AFC Bournemouth",
+      "score": {
+        "home": "0",
+        "away": "0"
+      },
+      "venue": "American Express Stadium",
+      "events": []
+    },
+    {
+      "competition": "АПЛ (Англия)",
+      "local_time": "2027-01-05T19:30Z",
+      "status": "Scheduled",
+      "completed": false,
+      "home": "Everton",
+      "away": "Aston Villa",
+      "score": {
+        "home": "0",
+        "away": "0"
+      },
+      "venue": "Hill Dickinson Stadium",
+      "events": []
+    },
+    {
+      "competition": "АПЛ (Англия)",
+      "local_time": "2027-01-05T19:30Z",
+      "status": "Scheduled",
+      "completed": false,
+      "home": "Nottingham Forest",
+      "away": "Hull City",
+      "score": {
+        "home": "0",
+        "away": "0"
+      },
+      "venue": "The City Ground",
+      "events": []
+    },
+    {
+      "competition": "АПЛ (Англия)",
+      "local_time": "2027-01-05T20:15Z",
+      "status": "Scheduled",
+      "completed": false,
+      "home": "Sunderland",
+      "away": "Liverpool",
+      "score": {
+        "home": "0",
+        "away": "0"
+      },
+      "venue": "Stadium of Light",
+      "events": []
+    },
+    {
+      "competition": "Саудовская Про-лига (там играет Роналду, Аль-Наср)",
+      "local_time": "2027-01-02T13:30Z",
+      "status": "Scheduled",
+      "completed": false,
+      "home": "Al Faisaly",
+      "away": "Al Riyadh",
+      "score": {
+        "home": "0",
+        "away": "0"
+      },
+      "venue": "Al Majma'a Sport City Stadium",
+      "events": []
+    },
+    {
+      "competition": "Саудовская Про-лига (там играет Роналду, Аль-Наср)",
+      "local_time": "2027-01-02T14:55Z",
+      "status": "Scheduled",
+      "completed": false,
+      "home": "Al Diriyah",
+      "away": "Al Shabab",
+      "score": {
+        "home": "0",
+        "away": "0"
+      },
+      "venue": "Al-Awwal Park",
+      "events": []
+    },
+    {
+      "competition": "Саудовская Про-лига (там играет Роналду, Аль-Наср)",
+      "local_time": "2027-01-02T16:30Z",
+      "status": "Scheduled",
+      "completed": false,
+      "home": "Al Qadsiah",
+      "away": "Al Khaleej",
+      "score": {
+        "home": "0",
+        "away": "0"
+      },
+      "venue": "Aramco Stadium",
+      "events": []
+    }
+  ],
+  "standings": {
+    "Лига Португалии": [
+      {
+        "pos": 1,
+        "team": "FC Porto",
+        "played": 16,
+        "won": 15,
+        "draw": 1,
+        "lost": 0,
+        "gf": 41,
+        "ga": 13,
+        "points": 46
+      },
+      {
+        "pos": 2,
+        "team": "Sport Lisboa e Benfica",
+        "played": 16,
+        "won": 14,
+        "draw": 1,
+        "lost": 1,
+        "gf": 49,
+        "ga": 15,
+        "points": 43
+      },
+      {
+        "pos": 3,
+        "team": "Sporting Clube de Portugal",
+        "played": 16,
+        "won": 10,
+        "draw": 3,
+        "lost": 3,
+        "gf": 35,
+        "ga": 19,
+        "points": 33
+      },
+      {
+        "pos": 4,
+        "team": "CD Santa Clara",
+        "played": 16,
+        "won": 8,
+        "draw": 5,
+        "lost": 3,
+        "gf": 25,
+        "ga": 13,
+        "points": 29
+      },
+      {
+        "pos": 5,
+        "team": "Sporting Clube de Braga",
+        "played": 16,
+        "won": 8,
+        "draw": 3,
+        "lost": 5,
+        "gf": 24,
+        "ga": 19,
+        "points": 27
+      },
+      {
+        "pos": 6,
+        "team": "Gil Vicente FC",
+        "played": 16,
+        "won": 7,
+        "draw": 4,
+        "lost": 5,
+        "gf": 16,
+        "ga": 15,
+        "points": 25
+      },
+      {
+        "pos": 7,
+        "team": "FC Arouca",
+        "played": 16,
+        "won": 6,
+        "draw": 6,
+        "lost": 4,
+        "gf": 18,
+        "ga": 14,
+        "points": 24
+      },
+      {
+        "pos": 8,
+        "team": "Académico de Viseu FC",
+        "played": 15,
+        "won": 6,
+        "draw": 3,
+        "lost": 6,
+        "gf": 20,
+        "ga": 22,
+        "points": 21
+      },
+      {
+        "pos": 9,
+        "team": "FC Alverca",
+        "played": 16,
+        "won": 5,
+        "draw": 4,
+        "lost": 7,
+        "gf": 22,
+        "ga": 22,
+        "points": 19
+      },
+      {
+        "pos": 10,
+        "team": "FC Famalicão",
+        "played": 16,
+        "won": 4,
+        "draw": 6,
+        "lost": 6,
+        "gf": 25,
+        "ga": 27,
+        "points": 18
+      },
+      {
+        "pos": 11,
+        "team": "CD Nacional",
+        "played": 16,
+        "won": 5,
+        "draw": 2,
+        "lost": 9,
+        "gf": 16,
+        "ga": 28,
+        "points": 17
+      },
+      {
+        "pos": 12,
+        "team": "Moreirense FC",
+        "played": 15,
+        "won": 4,
+        "draw": 4,
+        "lost": 7,
+        "gf": 18,
+        "ga": 27,
+        "points": 16
+      },
+      {
+        "pos": 13,
+        "team": "Vitória SC",
+        "played": 15,
+        "won": 3,
+        "draw": 6,
+        "lost": 6,
+        "gf": 15,
+        "ga": 15,
+        "points": 15
+      },
+      {
+        "pos": 14,
+        "team": "CF Estrela da Amadora",
+        "played": 16,
+        "won": 3,
+        "draw": 6,
+        "lost": 7,
+        "gf": 22,
+        "ga": 31,
+        "points": 15
+      },
+      {
+        "pos": 15,
+        "team": "Casa Pia AC",
+        "played": 16,
+        "won": 2,
+        "draw": 6,
+        "lost": 8,
+        "gf": 12,
+        "ga": 27,
+        "points": 12
+      },
+      {
+        "pos": 16,
+        "team": "Rio Ave FC",
+        "played": 15,
+        "won": 3,
+        "draw": 3,
+        "lost": 9,
+        "gf": 15,
+        "ga": 32,
+        "points": 12
+      },
+      {
+        "pos": 17,
+        "team": "CS Marítimo",
+        "played": 15,
+        "won": 2,
+        "draw": 3,
+        "lost": 10,
+        "gf": 14,
+        "ga": 31,
+        "points": 9
+      },
+      {
+        "pos": 18,
+        "team": "GD Estoril Praia",
+        "played": 15,
+        "won": 1,
+        "draw": 4,
+        "lost": 10,
+        "gf": 10,
+        "ga": 27,
+        "points": 7
+      }
+    ],
+    "Саудовская Про-лига": [
+      {
+        "pos": 1,
+        "team": "Al Hilal",
+        "played": 17,
+        "won": 15,
+        "draw": 1,
+        "lost": 1,
+        "gf": 46,
+        "ga": 12,
+        "points": 46
+      },
+      {
+        "pos": 2,
+        "team": "Al Nassr",
+        "played": 17,
+        "won": 13,
+        "draw": 1,
+        "lost": 3,
+        "gf": 37,
+        "ga": 18,
+        "points": 40
+      },
+      {
+        "pos": 3,
+        "team": "Al Qadsiah",
+        "played": 16,
+        "won": 12,
+        "draw": 1,
+        "lost": 3,
+        "gf": 42,
+        "ga": 15,
+        "points": 37
+      },
+      {
+        "pos": 4,
+        "team": "Al Ahli",
+        "played": 17,
+        "won": 11,
+        "draw": 2,
+        "lost": 4,
+        "gf": 42,
+        "ga": 26,
+        "points": 35
+      },
+      {
+        "pos": 5,
+        "team": "Al Ittihad",
+        "played": 17,
+        "won": 9,
+        "draw": 7,
+        "lost": 1,
+        "gf": 33,
+        "ga": 20,
+        "points": 34
+      },
+      {
+        "pos": 6,
+        "team": "Al Ettifaq",
+        "played": 17,
+        "won": 7,
+        "draw": 4,
+        "lost": 6,
+        "gf": 24,
+        "ga": 26,
+        "points": 25
+      },
+      {
+        "pos": 7,
+        "team": "Al Shabab",
+        "played": 16,
+        "won": 6,
+        "draw": 6,
+        "lost": 4,
+        "gf": 31,
+        "ga": 23,
+        "points": 24
+      },
+      {
+        "pos": 8,
+        "team": "Neom SC",
+        "played": 17,
+        "won": 7,
+        "draw": 3,
+        "lost": 7,
+        "gf": 23,
+        "ga": 20,
+        "points": 24
+      },
+      {
+        "pos": 9,
+        "team": "Al Kholood",
+        "played": 17,
+        "won": 6,
+        "draw": 5,
+        "lost": 6,
+        "gf": 28,
+        "ga": 35,
+        "points": 23
+      },
+      {
+        "pos": 10,
+        "team": "Al Diriyah",
+        "played": 16,
+        "won": 5,
+        "draw": 5,
+        "lost": 6,
+        "gf": 18,
+        "ga": 20,
+        "points": 20
+      },
+      {
+        "pos": 11,
+        "team": "Al Hazem",
+        "played": 17,
+        "won": 4,
+        "draw": 4,
+        "lost": 9,
+        "gf": 25,
+        "ga": 32,
+        "points": 16
+      },
+      {
+        "pos": 12,
+        "team": "Al Khaleej",
+        "played": 16,
+        "won": 3,
+        "draw": 7,
+        "lost": 6,
+        "gf": 19,
+        "ga": 31,
+        "points": 16
+      },
+      {
+        "pos": 13,
+        "team": "Al Fayha",
+        "played": 17,
+        "won": 3,
+        "draw": 6,
+        "lost": 8,
+        "gf": 23,
+        "ga": 30,
+        "points": 15
+      },
+      {
+        "pos": 14,
+        "team": "Al Faisaly",
+        "played": 16,
+        "won": 3,
+        "draw": 5,
+        "lost": 8,
+        "gf": 19,
+        "ga": 31,
+        "points": 14
+      },
+      {
+        "pos": 15,
+        "team": "Al Taawoun",
+        "played": 17,
+        "won": 2,
+        "draw": 7,
+        "lost": 8,
+        "gf": 13,
+        "ga": 26,
+        "points": 13
+      },
+      {
+        "pos": 16,
+        "team": "Al Riyadh",
+        "played": 16,
+        "won": 3,
+        "draw": 4,
+        "lost": 9,
+        "gf": 13,
+        "ga": 38,
+        "points": 13
+      },
+      {
+        "pos": 17,
+        "team": "Al Fateh",
+        "played": 17,
+        "won": 2,
+        "draw": 3,
+        "lost": 12,
+        "gf": 14,
+        "ga": 34,
+        "points": 9
+      },
+      {
+        "pos": 18,
+        "team": "Abha",
+        "played": 17,
+        "won": 1,
+        "draw": 5,
+        "lost": 11,
+        "gf": 11,
+        "ga": 24,
+        "points": 8
+      }
+    ]
+  },
+  "top_scorers": {
+    "Лига Португалии": [
+      {
+        "player": "Vangelis Pavlidis",
+        "team": "Sport Lisboa e Benfica",
+        "goals": 19
+      },
+      {
+        "player": "Georgios Koutsias",
+        "team": "FC Famalicão",
+        "goals": 9
+      },
+      {
+        "player": "Gianluca Prestianni",
+        "team": "Sport Lisboa e Benfica",
+        "goals": 9
+      },
+      {
+        "player": "Borja Sainz",
+        "team": "FC Porto",
+        "goals": 9
+      },
+      {
+        "player": "Luis Suárez",
+        "team": "Sporting Clube de Portugal",
+        "goals": 9
+      }
+    ]
+  },
+  "errors": [],
+  "window": {
+    "from": "2027-01-01",
+    "to": "2027-01-09"
+  }
+}
